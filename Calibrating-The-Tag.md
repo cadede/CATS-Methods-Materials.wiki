@@ -3,7 +3,7 @@ _Finding Axis Conventions_
 Turn on the CATS tag WiFi using the methods outlined in Part 1 (swipe once and wait for a solid blue light) and .
 Once the tag has successfully connected, click the “Live view” button and wait for values to appear in the “Live data” box. 
 
-![](Photo%20Figures/Part%202%20-%20Calibration/CATS%20UI%20Live%20View.JPG)
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%202%20-%20Calibration/CATS%20UI%20Live%20View.JPG)
 
 These values correspond to each of the three axes of the tag (x-axis, y-axis, and z-axis). When the tag is on a flat surface in a horizontal position, the x and y axes of the accelerometer should be close to 0 m/s2 and the y axis should be close to -9.8 m/s2 to correspond with the pull of gravity upon the tag. These orientations are shown in Figure X.
 It is possible that the order of these values will be different from the images shown above. If this is the case, the axis conventions for your tag may be different from those described above and you will want to check by running a series of quick diagnostic tests.
