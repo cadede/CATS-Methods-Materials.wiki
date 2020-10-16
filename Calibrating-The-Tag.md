@@ -5,7 +5,10 @@ Once the tag has successfully connected, click the “Live view” button and wa
 
 ![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%202%20-%20Calibration/CATS%20UI%20Live%20View.JPG)
 
-These values correspond to each of the three axes of the tag (x-axis, y-axis, and z-axis). When the tag is on a flat surface in a horizontal position, the x and y axes of the accelerometer should be close to 0 m/s2 and the y axis should be close to -9.8 m/s2 to correspond with the pull of gravity upon the tag. These orientations are shown in Figure X.
+These values correspond to each of the three axes of the tag (x-axis, y-axis, and z-axis). When the tag is on a flat surface in a horizontal position, the x and y axes of the accelerometer should be close to 0 m/s2 and the y axis should be close to -9.8 m/s2 to correspond with the pull of gravity upon the tag. These orientations are shown in below.
+
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%202%20-%20Calibration/Tag%20Axis%20Conventions%20and%20Orientations%20(Better).png)
+
 It is possible that the order of these values will be different from the images shown above. If this is the case, the axis conventions for your tag may be different from those described above and you will want to check by running a series of quick diagnostic tests.
 1. Flip the tag onto its back and rest it flat on the table (Fig X; Bottom Left Image). This should constitute a change in the z-axis from negative to positive ~10 or vice versa, with no change in either the x or y axes.
 2. Pointing the nose of the tag upwards or downwards, perpendicular to the table, should constitute a change in the x and z axes of the tag, with no change in the y axis (Fig X; Center Images). The x-axis will shift from ~0 to either positive or negative ~10 and the z-axis will shift from either positive or negative ~10 to ~0.
