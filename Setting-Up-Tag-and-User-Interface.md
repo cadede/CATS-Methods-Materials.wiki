@@ -14,7 +14,7 @@ Navigate to the bottom of the screen and click the “Transmission Settings” t
 
 ![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%201%20-%20UI%20and%20Setup/my.wildlifecomputers.com%20Screengrab%202.JPG)
 
-For either mode, you must set a pattern of pinging that adds up to either 12 or 24 hours. To do this, you must “Add Steps” based upon the coverage of satellites found on the ArgosWeb website. You want the tag to be pinging the most when satellites (preferably multiple if possible) are overhead and not pinging when there are no satellites nearby. Satellite coverage for a given global location is denoted by colored parabolas on the ArgosWeb website (shown below).
+For either mode, you must set a pattern of pinging that adds up to either 12 or 24 hours. To do this, you must “Add Steps” based upon the coverage of satellites found on the ArgosWeb website. You want the tag to be pinging the most when satellites (preferably multiple if possible) are overhead and not pinging when there are no satellites nearby. Satellite coverage for a given global location is denoted by colored parabolas on the ArgosWeb website (shown below for the satellites over Hawaii).
 
 ![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%201%20-%20UI%20and%20Setup/Satellite%20Pass%20Graph.JPG)
 
