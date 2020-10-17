@@ -16,5 +16,6 @@ Click the "Run" button to start the importing process. You will be prompted to c
 
 Photo Here-------------------------------Import Duplicated File
 
-Once the import is complete, it will output a ".mat" file contains three variables: The accelerometer data at the original sample rate "A
+Once the import is complete, it will output a ".mat" file contains three variables: The accelerometer data at the original sample rate ("Adata"), the time stamps for each datapoint in "Adata" ("Atime), and a table of all data variables sampled at the highest non-accelerometer sample rate ("data"). The reason for this differentiation is that the accelerometers are typically sampled at 400 Hz while the other sensors are sampled at 50 Hz. The 400 Hz accelerometer data is used for a select few purposes throughout the data processing (the most important being the calculation of speed using the "jiggle" method; [Cade et al., 2018](https://jeb-biologists-org.stanford.idm.oclc.org/content/221/2/jeb170449)) while the 50 Hz sample rate is high enough for other purposes while keeping the file sizes and processing time low. Checking the "data" variable should show similar columns to those in the raw ".csv" data files. If there are any noticeable discripancies, you may need to rerun the import or manually adjust the code. Once you are happy that the data has imported properly, you are ready to move on to subsequent processing steps.
 
+Photo Here----------------------------------Import Output Mat File
