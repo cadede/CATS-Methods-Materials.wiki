@@ -1,0 +1,29 @@
+_**Preparing Audio**_
+
+Depending on the type of the camera used in the tag, there is a possibility that the camera will occasionally skip individual frames or change the frame rate of the video. If this occurs, it can become difficult to accurately line up the videos with the audio taken directly from the hydrophone. A mismatch of even 1-2 seconds over a video can be extremely difficult to fix since there is no reliable way to check which frames have been lost or when the frame rate has been changed. The following steps will use [VLC Media Player](https://www.videolan.org/vlc/index.html) to rewrite the videos with more stable audio so that we can perform the initial processing steps with perfectly aligned video and audio.
+
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/VLC1.JPG)
+
+Open VLC and select "Media" from the top bar and then "Convert/Save". In the resulting screen (shown in the image above) click th "Add..." button and select all of the ".mov" video files from your deployment. Once they are selected, the paths for each video should appear in the "File Selection" window (shown in the image below). Click the "Convert / Save" button at the bottom of the window.
+
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/VLC2.JPG)
+
+You should now be looking at the "Convert" window (shown in the image below) If this your first time performing this process on a given computer, you will have to create a profile for CATS. Once this is done, the profile can be used for subsequent deployments. In order to create this profile, you must select the navigate to the "new profile" icon that looks like a small spreadsheet with a yellow circle (next to the wrench and red X icons in the middle of the window).
+
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/VLC3.JPG)
+
+In the "Profile edition" window, select the "MP4/MOV" option in the "Encapsulation" box (see image below).
+
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/VLC4.JPG)
+
+Navigate to the "Video codec" box and check both of the options presented: "Video" and "Keep original video track" (see image below).
+
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/VLC5.JPG)
+
+Navigate to the "audio codec" box and check the top option ("Audio"). For the rest of the window, set the parameters as shown in the image below.
+
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/VLC6.JPG)
+
+Click the "Save" button and then click the "Start" button on the main menu window to begin the video rewrite. This process should work quickly and produce ".mp4" files in the same folder as the original ".mov" files. Move these ".mp4" files into a new folder called "for audio" (see image below). Once these videos have been created, you are ready to begin processing the videos and audio.
+
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/Folder%20Structure.JPG)
