@@ -6,7 +6,7 @@ Downloading data from a CATS tag should result in a number of ".csv" files (the 
 
 Open one of your ".csv" files and make sure that the data fields appear similar to the sample data below. There may be some changes to the column headers or there may be extra columns. Confirm that each column that you expect to contain data does, in fact, contain data. In particular, check the columns related to the accelerometers, gyroscopes, magnetometers, and depth (pressure).
 
-![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%203%20-%20Importing%20Data/Example%20Data.JPG)
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%203%20-%20Importing%20Data/Example%20Data.png)
 
 _Note:_ Missing data in any of these critical columns could lead to significant problems during later processing steps. If you are missing data, try re-downloading the data from the tag and see if that fixes the problem. If not, it might be necessary to come up with individualized work-arounds in the code. For example, missing pressure data would require the creation of a pseudo-tracked depth trace using the orientation data from the inertial sensors (accelerometers/gyroscopes/magnetometers).
 
