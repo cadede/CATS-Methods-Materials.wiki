@@ -1,6 +1,6 @@
 Creating Templates (Satellite Pinging Schedules) For SPOT Tags
 
-Go to my.wildlifecomputers.com and login with username: _________ and password: _________
+Go to the Wildlife Computers [web portal](https://my.wildlifecomputers.com/) and login with username: _________ and password: _________
 
 ![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%201%20-%20UI%20and%20Setup/my.wildlifecomputers.com%20Homescreen.JPG)
 
@@ -34,64 +34,88 @@ Scroll to the top of the page and save your template if you would like by clicki
 
 _Working with the Tag Agent Program and Setting Up Argos SPOT tags for Deployment_
 
-Navigate to the [Downloads](https://wildlifecomputers.com/support/downloads/) page of the Wildlife Computers website and download the SPOT Tag Agent software. Follow all installation instructions. If instructed at any point, download the USB Driver software from the website as well.
+Navigate to the [Downloads](https://wildlifecomputers.com/support/downloads/) page of the Wildlife Computers website and download the SPOT Tag Agent software. Follow all installation instructions. If instructed, download the USB Driver software from the website as well.
 
-Once installed, open the Tag Agent program and wait for the screen with the penguin to appear. Plug the USB cable into the computer at this time and the application should read that the USB is connected. Next, connect the other end of the USB cable to the butt end of the Argos SPOT tag. To do so, carefully remove the small black stopper with pliers. DO NOT LOSE THE STOPPER. IT IS WORTH MORE THAN GOLD. Once the connector is exposed, align the USB cable with the pins in the SPOT connector. Once the SPOT is connected, the Tag Agent application should read that the SPOT is connected and a new screen should appear that shows various data about the tag. 
-•	If you have pending pattern changes, you may be prompted to accept them at this point. You may also be asked to update the tag’s internal clock. It is a good idea to do so, provided that the clock on your computer has been recently calibrated to the correct time using time.gov or some other source.
-•	Once you have control, click the “Disconnect” button. If you are preparing a tag for deployment, click “standby” and disconnect the tag when prompted. This will put the tag into a standby mode and will cause it to be activated when it touches saltwater during deployment. If you are setting up SPOT tags for the first time on a field expedition, it is advised that you first turn the tags to “active” and set them outside for ~1 hour to calibrate to their new location before being deployed. After they are set to “active” and left outside in view of the sky for a period of time, they can be immediately switched to “standby” and are ready for deployment. When the SPOT tags are ready to be put away at the end of a field season, they should be set to “inactive” and stored in a secure location.
+Once installed, open the Tag Agent program and wait for the initial screen (with a penguin) to appear. Plug the included USB cable into the computer at this time and the application should read that the USB is connected. Next, connect the other end of the USB cable to the butt end of the Argos SPOT tag. To do so, carefully remove the small black stopper with pliers. Be careful not to lose the stopper. Once the connector is exposed, align the USB cable with the pins in the SPOT connector.
 
-Overview of the ArgosWeb website
+Once the SPOT is connected, the Tag Agent application should read that the SPOT is connected and a new screen should appear that shows various data about the tag. If you have pending pattern changes, you may be prompted to accept them at this point. You may also be asked to update the tag’s internal clock. It is a good idea to do so, provided that the clock on your computer has been recently calibrated to the correct time using time.gov or some accurate source. Once you have control, click the “Disconnect” button.
 
-Go to argos-system.clsamerica.com and login (username: HIWHALES and password: MARINETAG)
-•	From the home screen, click on the circle with the magnifying glass labeled “View your data”. 
-o	If you are trying to locate the satellite hits for a single SPOT tag, click on the dropdown menu next to “Selection” and select “By platform ID number(s)”. In the space below, type in the PTT / Argos ID number for your SPOT tag (should be six numbers long with no letters).
-o	Once you have entered that number, change “Time frame” to “For last days and hours” and set the number of days and hours into the past that you would like to look for satellite hits. Then press “Search”. A list of any available satellite hits should appear below.
-o	The important portion of each row is the “Loc. date”, Longitude and Latitude, and “Loc. quality”.
-	The loc. date is the time in UTC when the SPOT tag communicated with the satellite.
-	The longitude and latitude the position of the spot at that point in time.
-	The loc. quality denotes how good/accurate the satellite hit is.
-•	The scale ranges from B (worst) -> A -> 1 -> 2 -> 3 (best).
-•	If you are getting a series of 2’s and 3’s, that is a good position to start your search for your deployed tag. Lower quality hits are still useful if nothing better is available, but they should not be relied on as fully accurate and can occasionally be significantly off (e.g. 5 miles inland for a tag that was deployed on the water). Hits like those should be ignored.
-•	If you would like to check the satellite hits from your SPOT tag on a map, click on the circle with the map labeled “Mapping”. This will open up a map similar to google maps.
-o	To find the points for a single SPOT tag, click on the magnifying glass along the bar to the left labeled “Search criteria”.
-	Change “Most recent data” to “Last days and hours” and input the days and hours before present that you would like to search.
-	Change “All platforms” to “Selection of platforms” and choose the desired SPOT tag rom the drop-down list.
-	Press search and then double-click to zoom in to the points provided on the map
-	Hover over locations on the map and the latitude and longitude will be displayed in the top right-hand corner.
-	Clicking on individual points will bring up more information about that satellite hit, such as the location, time, and quality.
+If you are preparing a tag for deployment, click “standby” and physically disconnect the tag when prompted. This will put the tag into a standby mode and will cause it to be activated when it touches saltwater during the deployment.
 
-What To Look For When Using the CATS UI
+_Note:_ If you are setting up SPOT tags for the first time on a field expedition, it is advised that you first turn the tags to “active” and set them outside for ~1 hour to calibrate to their new location before being deployed. After they are set to “active” and left outside in view of the sky for a period of time, they can be immediately switched to “standby” and are ready for deployment.
 
-(Disclaimer: This is not an exhaustive list of all features contained in the CATS UI. Instead, it is meant to to give an overview of the options and features relevant to setup and deployment of a typical CATS tag.)
+When the SPOT tags are ready to be put away at the end of a field season, they should be set to “inactive” and stored in a secure location.
 
-Turn on the wifi for your CATS tag (more information on turning the tag and/or the wifi on and off is provided in another section), connect to the tag’s wifi network with your laptop (the wifi network should appear in the list of available networks), and open the UI for your tag (if the wrong UI is opened, a prompt will inform you that “The ‘6.X.XX’ is not supported!”. Open the ‘6.X.XX’ UI instead.) 
-•	See screenshot 1 for an overview of what the homescreen typically looks like for a tag that is ready to be deployed.
-o	General Information
-	The ID in the top left-hand corner is the name/number of the tag.
-	The “UTC offset [+/-hours]” must be changed at every new field-site to be accurate.
-	The “Module time (UTC)” must be set using the “set” button. Before you do this, set the time on your laptop using time.gov or some other source. It might take a few clicks of the “set” button to make the module time as accurate as possible. If you are within 1 second of your computer time, that is great.
-o	Sensor Configuration
-	Accelerometer: The frequency (Hz) should be set to 400. This will sample at 400 times per second. This is important for the “tag jiggle” speed method during the PRH processing.
-	Gyroscope: This frequency (Hz) should be set to 50. During PRH processing, this will be decimated down to 10Hz, but for initial data collection it is good to get more.
-	Magnetometer: Same as the gyroscope. Set the frequency (Hz) to 50.
-	Temperature (imu): The frequency (Hz) should be set to 10.
-	GPS: The frequency (Hz) should be set to 10.
-	Pitot: The frequency (Hz) should be set to “off”.
-	Temperature type K: The frequency (Hz) should be set to “off”.
-	Depth (100bar): The frequency (Hz) should be set to 10. This must be on in order to accurately determine the depth trace of the whale. In addition, any depth triggers for the camera require that the tag is measuring depth.
-	Light intensity: The frequency (Hz) should be set to 10. This must be on if you are trying to use a light trigger for the camera. It’s best to always leave it on either way.
-	Speed: The frequency (Hz) should be set to “off”. This speed method is not very accurate. Also, the speed of the animal is determined more accurately during the PRH processing through the “tag jiggle” method, so it is not necessary for the tag to measure it at this stage.
-o	Cam Config. (Click the “Cam Config.” Button in the bottom right-hand side of the CATS UI.)
-	General Tab (Screengrab X)
-•	Setting any time to 0 seconds is equal to no limit.
-•	Min. Recording time after Sensor Trigger: This will depend on the necessities and goals of the fieldwork. If the goal is to capture long sequences of video, it’s good to set the minimum length of each video to be slightly longer (here set to 900 seconds, or 15 minutes).
-•	Max. Recording time after Sensor Trigger: This will set the maximum length of each video. Setting the maximum length to 1800 seconds (or 30 minutes) will make processing the videos easier and keep file sizes down.
-•	Rec. Time after Log. Trigger: This should be set to 0 seconds / no limit.
-•	Forced Pause after Recording: This is the amount of time that the camera must remain off before starting a new video. We typically keep this set at 10 seconds.
-•	Max allowable recording duration: This sets the maximum amount of video that can be recorded during a deployment. If the fieldwork is focused on inertial sensing data and not video, the max allowable recording duration can be set low. Alternatively, if the goal is to record large quantities of video, this value can be set very high or at 0 seconds / no limit.
-•	The “Start trigger delay” sets the amount of time between turning the tag on and the camera turning on. This could be helpful if you think that the tag may be on the pole for a long time before deployment. In that case, you could click “Time” and set the numbers of minutes or hours to wait before turning on the camera.
-•	The “Camera duty cycle” determines the hours of the day (in local time) when the camera will be allowed to turn on. If you do not want the tag to turn on for any reason during nighttime hours, you can unclick those hours (out of 24 starting at midnight). In the screengrab, we have set the tag to be able to turn on at any hour (all 24 boxes are clicked with a yellow x).
-	Trigger Tab (Screengrab Y)
+_Overview of the ArgosWeb website_
+
+Go to Argos Systems [web portal](https://argos-system.clsamerica.com/argos-cwi2/login.html) and create an account or login using your username and password.
+
+Photo Here-----------------------------------------
+
+From the home screen, click on the circle with the magnifying glass labeled “View your data”.
+
+Photo Here----------------------------------------
+
+If you are trying to locate the satellite hits for a single SPOT tag, click on the dropdown menu next to “Selection” and select “By platform ID number(s)”. In the space below, type in the PTT / Argos ID number for your SPOT tag (this should be six numbers long with no letters). Once you have entered that number, change “Time frame” to “For last days and hours” and set the number of days and hours into the past that you would like to look for satellite hits. Then press “Search”. A list of any available satellite hits should appear below.
+
+Photo Here--------------------------------------
+
+When looking at the resulting satellite hit data, the important portion of each row is the “Loc. date”, Longitude and Latitude, and “Loc. quality”.
+* The loc. date is the time in UTC when the SPOT tag communicated with the satellite.
+* The longitude and latitude the position of the spot at that point in time.
+* The loc. quality denotes how good/accurate the satellite hit is. The scale ranges from B (worst) -> A -> 1 -> 2 -> 3 (best). If you are getting a series of 2’s and 3’s, that is a good position to start your search for your deployed tag. Lower quality hits are still useful if nothing better is available, but they should not be relied on as fully accurate and can be significantly off (e.g. 5 miles inland for a tag that was deployed on the water). Hits like those should be ignored.
+
+Photo Here------------------------------------
+
+If you would like to check the satellite hits from your SPOT tag on a map, click on the circle on the home screen with the map labeled “Mapping”. This will open up a map similar to google maps. To find the points for a single SPOT tag, click on the magnifying glass along the bar to the left labeled “Search criteria”. Change “Most recent data” to “Last days and hours” and input the days and hours before present that you would like to search. Change “All platforms” to “Selection of platforms” and choose the desired SPOT tag rom the drop-down list. Press search and then double-click to zoom in to the points provided on the map Hover over locations on the map and the latitude and longitude will be displayed in the top right-hand corner. Clicking on individual points will bring up more information about that satellite hit, such as the location, time, and quality.
+
+Photo Here-----------------------------------
+
+_What To Look For When Using the CATS UI_
+
+(_Disclaimer:_ This is not an exhaustive list of all features contained in the CATS UI. Instead, it is meant to to give an overview of the options and features relevant to setup and deployment of a typical CATS tag.)
+
+Turn on the wifi for your CATS tag, connect to the tag’s wifi network with your laptop (the wifi network should appear in the list of available networks), and open the UI for your tag (if the wrong UI is opened, a prompt will inform you that “The ‘X.X.XX’ is not supported!”. Open the ‘X.X.XX’ UI instead.). The following screenshot shows the UI of a tag which is ready to be deployed.
+
+Photo Here-----------------------------------------
+
+Here we will give some general information about the tag.
+* The ID in the top left-hand corner is the name/number of the tag.
+* The “UTC offset [+/-hours]” must be changed at every new field-site to be accurate.
+* The “Module time (UTC)” must be set using the “set” button. Before you do this, set the time on your laptop using time.gov or some other source. It might take a few clicks of the “set” button to make the module time as accurate as possible. If you are within 1 second of your computer time, that is great.
+
+This section will give a brief overview of each sensor as well as a general configuration.
+* Accelerometer: The frequency (Hz) should be set to 400. This will sample at 400 times per second. This is important for the “tag jiggle” speed method during the PRH processing.
+* Gyroscope: This frequency (Hz) should be set to 50. During PRH processing, this will be decimated down to 10Hz, but for initial data collection it is good to get more.
+* Magnetometer: Same as the gyroscope. Set the frequency (Hz) to 50.
+* Temperature (imu): The frequency (Hz) should be set to 10.
+* GPS: The frequency (Hz) should be set to 10.
+* Pitot: The frequency (Hz) should be set to “off”.
+* Temperature type K: The frequency (Hz) should be set to “off”.
+* Depth (100bar): The frequency (Hz) should be set to 10. This must be on in order to accurately determine the depth trace of the whale. In addition, any depth triggers for the camera require that the tag is measuring depth.
+* Light intensity: The frequency (Hz) should be set to 10. This must be on if you are trying to use a light trigger for the camera. It’s best to always leave it on either way.
+* Speed: The frequency (Hz) should be set to “off”. This speed method is not very accurate. Also, the speed of the animal is determined more accurately during the PRH processing through the “tag jiggle” method, so it is not necessary for the tag to measure it at this stage.
+
+The following screenshots will show aspects of the camera configuration menus that might be useful to a general user. To access the camera configuration, click the “Cam Config.” Button in the bottom right-hand side of the UI screen.
+
+Photo Here--------------------------------
+
+The "General" tab (pictured above) allows for manipulation of camera recording parameters. Here we present some general details about this process. 
+* Setting any time to 0 seconds is equal to no limit.
+* Min. Recording time after Sensor Trigger: This will depend on the necessities and goals of the fieldwork. If the goal is to capture long sequences of video, it’s good to set the minimum length of each video to be slightly longer (here set to 900 seconds, or 15 minutes).
+* Max. Recording time after Sensor Trigger: This will set the maximum length of each video. Setting the maximum length to 1800 seconds (or 30 minutes) will make processing the videos easier and keep file sizes down.
+* Rec. Time after Log. Trigger: This should be set to 0 seconds / no limit.
+* Forced Pause after Recording: This is the amount of time that the camera must remain off before starting a new video. We typically keep this set at 10 seconds.
+* Max allowable recording duration: This sets the maximum amount of video that can be recorded during a deployment. If the fieldwork is focused on inertial sensing data and not video, the max allowable recording duration can be set low. Alternatively, if the goal is to record large quantities of video, this value can be set very high or at 0 seconds / no limit.
+* The “Start trigger delay” sets the amount of time between turning the tag on and the camera turning on. This could be helpful if you think that the tag may be on the pole for a long time before deployment. In that case, you could click “Time” and set the numbers of minutes or hours to wait before turning on the camera.
+* The “Camera duty cycle” determines the hours of the day (in local time) when the camera will be allowed to turn on. If you do not want the tag to turn on for any reason during nighttime hours, you can unclick those hours (out of 24 starting at midnight). In the screengrab, we have set the tag to be able to turn on at any hour (all 24 boxes are clicked with a yellow x).
+
+The "Trigger" tab (pictured above) allows 
+
+
+
+
+ 
 •	Light visibly spectrum: This is the light trigger. The goal of having a light trigger is to decrease the amount of time where the camera is recording at depth or during the night when there is no light to see anything interesting. In the screengrab, we have the “Min. value” set to 5 so that the tag will turn on with essentially any amount of light more than none. The “Max. value” is set to the maximum amount of light that can be sensed by the camera (65535).
 •	Light infrared spectrum: This is set to the same as the light trigger.
 •	Depth range (m): This is a depth trigger. If you would like the tag to only turn on within a given depth range, you may set it here. We have the minimum depth set to 0 meters, which amounts to no minimum. The maximum is set to 400 meters, which will likely be deep enough to also be lightless.
