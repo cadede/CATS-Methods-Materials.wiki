@@ -75,7 +75,7 @@ _What To Look For When Using the CATS UI_
 
 (_Disclaimer:_ This is not an exhaustive list of all features contained in the CATS UI. Instead, it is meant to to give an overview of the options and features relevant to setup and deployment of a typical CATS tag.)
 
-Turn on the wifi for your CATS tag, connect to the tag’s wifi network with your laptop (the wifi network should appear in the list of available networks), and open the UI for your tag (if the wrong UI is opened, a prompt will inform you that “The ‘X.X.XX’ is not supported!”. Open the ‘X.X.XX’ UI instead.). The following screenshot shows the UI of a tag which is ready to be deployed.
+Turn on the Wifi for your CATS tag, connect to the tag’s Wifi network with your laptop (the Wifi network should appear in the list of available networks), and open the UI for your tag (if the wrong UI is opened, a prompt will inform you that “The ‘X.X.XX’ is not supported!”. Open the ‘X.X.XX’ UI instead.). The following screenshot shows the UI of a tag which is ready to be deployed.
 
 Photo Here-----------------------------------------
 
@@ -110,32 +110,35 @@ The "General" tab (pictured above) allows for manipulation of camera recording p
 * The “Start trigger delay” sets the amount of time between turning the tag on and the camera turning on. This could be helpful if you think that the tag may be on the pole for a long time before deployment. In that case, you could click “Time” and set the numbers of minutes or hours to wait before turning on the camera.
 * The “Camera duty cycle” determines the hours of the day (in local time) when the camera will be allowed to turn on. If you do not want the tag to turn on for any reason during nighttime hours, you can unclick those hours (out of 24 starting at midnight). In the screengrab, we have set the tag to be able to turn on at any hour (all 24 boxes are clicked with a yellow x).
 
-The "Trigger" tab (pictured above) allows 
+The "Trigger" tab (pictured above) allows you to activate/deactivate the camera based on various metrics such as light or depth.
+* Light visibly spectrum: This is the light trigger. The goal of having a light trigger is to decrease the amount of time where the camera is recording at depth or during the night when there is no light to see anything interesting. In the screengrab, we have the “Min. value” set to 5 so that the tag will turn on with essentially any amount of light more than none. The “Max. value” is set to the maximum amount of light that can be sensed by the camera (65535).
+* Light infrared spectrum: This is set to the same as the light trigger.
+* Depth range (m): This is a depth trigger. If you would like the tag to only turn on within a given depth range, you may set it here. We have the minimum depth set to 0 meters, which amounts to no minimum. The maximum is set to 400 meters, which will likely be deep enough to also be lightless.
 
+Photo Here-----------------------------------
 
+The settings in the "Video setting" (pictured above) and the "Audio setting" tabs typically do not change. The goal of the setup shown is to keep the camera and audio quality consistent. Some newer tags may have extra settings such as the ability to change the kHz of the audio. This can be set to 24 kHz or 48 kHz depending on how important the audio is to the fieldwork goals.
 
+Once you have chosen the settings that you want, click “Save & Close” in the top right-hand corner of the "Camera setup" window.
 
- 
-•	Light visibly spectrum: This is the light trigger. The goal of having a light trigger is to decrease the amount of time where the camera is recording at depth or during the night when there is no light to see anything interesting. In the screengrab, we have the “Min. value” set to 5 so that the tag will turn on with essentially any amount of light more than none. The “Max. value” is set to the maximum amount of light that can be sensed by the camera (65535).
-•	Light infrared spectrum: This is set to the same as the light trigger.
-•	Depth range (m): This is a depth trigger. If you would like the tag to only turn on within a given depth range, you may set it here. We have the minimum depth set to 0 meters, which amounts to no minimum. The maximum is set to 400 meters, which will likely be deep enough to also be lightless.
-	Video setting Tab (Screengrab Z)
-•	We do not typically change these settings. They are set in a way to keep the camera quality consistent.
-•	Audio setting Tab (Screengrab A)
-•	We do not typically change these settings either. Some newer tags may have a few extra settings such as the kHz of the audio. This can be set to 24 kHz or 48 kHz depending on how important the audio is to the fieldwork goals.
-	Once you have chosen the settings that you want, click “Save & Close” in the top right-hand corner of the Camera Setup window.
-•	If you are happy with the settings and there is no data on the tag or this is the initial setup, you can now click “Save config” and wait for the UI to tell you that it is safe to disconnect the wifi. Do so, then close the prompt window and UI window. You may then turn off the wifi of the tag.
-•	Downloading Data/Videos (If they are on the tag).
-o	Start by clicking the “Download” button in the top right-hand corner of the UI homescreen. Choose to “Split CSV output” to “128M” to split up the .csv files and keep them to manageable file sizes. Click “Download” and choose a file location.
-o	To download videos, click “Video downl.” Click or unclick any videos that you would like to download. Once you have your selection, you can click “Download selected” and choose a file location. Once your videos are downloaded (and you’re sure that they work), you can wipe the tag and get it ready for another deployment by clicking “Delete all”.
-o	Once you have downloaded your data and videos and you are sure that they downloaded properly (run the ImportCATSData matlab script from the CATS Tools folder), you can click “Save config” to wipe the data off of the tag. If you do not want to wipe the tag, do NOT click choose “Save config”. Instead, just exit out of the UI.
-Setting Up A CATS Tag
-•	Turning Tag On/Off
-o	To turn on the wifi network for a tag, swipe a weak magnet over a specific spot on the dorsal surface of the tag (shown in image X) until an orange (may be another color) light blinks once.
-	Turn off the wifi by swiping the same magnet once in the same location.
-	When the wifi is on, the tag will display a constant blue (may be another color) light.
-o	To turn on the tag (diary/camera), swipe a weak magnet over the same specific spot on the dorsal surface of the tag (shown in image X) until an orange light blinks once, then wait, then swipe the same location again when a second orange light blinks (approximate 1 second after the first blink).
-	If you successfully swiped the tag twice, the tag will run through a series of light blinks starting with 7-9 green blinks, a red + green blink, then a red + green long blink.
-•	When only the data is on (not the camera/audio), the tag will blink a green light once every 6-10 seconds.
-•	If the camera and/or audio is on, the tag will blink a green light once every 3-4 seconds.
-	Turn off the tag by swiping the same way (once until an orange light blinks, then wait, then again when a second orange light blinks). 
+If there are data/videos on the tag that you wish to download, please move on to the next segment _before_ trying to close the UI. If you are happy with the settings and you have successfully downloaded the data/videos or this is the initial setup of the tag, click “Save config” and wait for the UI to say that it is safe to disconnect the WiFi. Do so, then close the prompt window and UI window. You may then turn off the WiFi of the tag.
+
+_Downloading Data/Videos_
+
+Open the UI and click the “Download” button in the top right-hand corner of the UI homescreen. Choose to “Split CSV output” and select “128M” to split the data ".csv" files and keep them at a manageable file size for subsequent data processing steps. Click “Download” and choose a file location of your choice.
+
+To download videos, click “Video downl.”. Click or unclick any videos that you would like to download. Once you have made your selection, click “Download selected” and choose a file location of your choice. Once your videos are downloaded (and you are sure that they are working properly), you can wipe the videos from the tag and prepare it for another deployment by clicking “Delete all”.
+
+Once you have downloaded your data, you should import it and make sure that the download occured successfully (see section X for more information on how to import data). Once you are sure that the data has downloaded and imported successfully, click “Save config” to wipe the data off of the tag. If you would like to close the UI but not wipe the tag, simply click the red "x" in the top right-hand corner of the screen and do _not_ click “Save config”.
+
+_Setting Up A CATS Tag_
+
+To turn on the Wifi network for a tag, swipe a weak magnet over the specific spot on the dorsal surface of the tag (shown below) until an orange (could be another color, depending on the tag design) light blinks once. Turn off the Wifi by swiping the same magnet once in the same location. When the Wifi is on, the tag will display a constant blue (could be another color, depending on the tag design) light.
+
+Photo Here---------------------------------
+
+To turn on the tag (diary/camera), swipe a weak magnet over the the specific spot on the dorsal surface of the tag (shown in the image above) until an orange light blinks once, then wait, then swipe the same location again when a second orange light blinks (approximate 1 second after the first blink). If you successfully swiped the tag twice, the tag will run through a series of light blinks starting with 7-9 green blinks, a red + green blink, then a red + green long blink.
+
+When only the data is on (not the camera/audio), the tag will blink a green light once every 6-10 seconds. If the camera and/or audio is on, the tag will blink a green light once every 3-4 seconds.
+
+Turn off the tag by swiping the same way: once until an orange light blinks, then wait, then again when a second orange light blinks. You will see a light sequence and then the tag will stop displaying lights.
