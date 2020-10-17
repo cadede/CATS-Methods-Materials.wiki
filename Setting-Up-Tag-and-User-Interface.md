@@ -80,7 +80,7 @@ Once you have downloaded your data, you should import it and make sure that the 
 
 _**Creating Templates (Satellite Pinging Schedules) For SPOT Tags**_
 
-(_Disclaimer:_ Please skip the following segments if you are not planning on using the SPOT tags for tracking and/or recovery of the CATS tags. Newer tag designs may have a different recovery method.)
+(_Disclaimer:_ Please skip the following segments if you are not planning on using SPOT tags for tracking and/or recovery of the CATS tags. Newer tag designs may have a different recovery method.)
 
 If you would like to set up your SPOT tags, go to the Wildlife Computers [web portal](https://my.wildlifecomputers.com/) and login with username: _________ and password: _________
 
