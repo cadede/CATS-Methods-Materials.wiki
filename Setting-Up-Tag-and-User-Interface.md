@@ -14,7 +14,9 @@ Navigate to the bottom of the screen and click the “Transmission Settings” t
 
 ![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%201%20-%20UI%20and%20Setup/my.wildlifecomputers.com%20Screengrab%202.JPG)
 
-For either mode, you must set a pattern of pinging that adds up to either 12 or 24 hours. To do this, you must “Add Steps” based upon the coverage of satellites found on the ArgosWeb website. You want the tag to be pinging the most when satellites (preferably multiple if possible) are overhead and not pinging when there are no satellites nearby. Satellite coverage is denoted by colored parabolas on the ArgosWeb website (detailed below).
+For either mode, you must set a pattern of pinging that adds up to either 12 or 24 hours. To do this, you must “Add Steps” based upon the coverage of satellites found on the ArgosWeb website. You want the tag to be pinging the most when satellites (preferably multiple if possible) are overhead and not pinging when there are no satellites nearby. Satellite coverage for a given global location is denoted by colored parabolas on the ArgosWeb website (shown below).
+
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%201%20-%20UI%20and%20Setup/Satellite%20Pass%20Graph.JPG)
 
 _Note:_ The satellite pattern shown on the ArgosWeb website starts at UTC midnight, so it is imperative that you determine your local UTC offset and calculate how that compares to your boat schedule. When creating a pinging schedule, realize that these times also start at UTC midnight, e.g. if you first add a 2-hour step, it will encompass the time period from UTC midnight to UTC 2:00am.
 
@@ -50,26 +52,26 @@ _Overview of the ArgosWeb website_
 
 Go to Argos Systems [web portal](https://argos-system.clsamerica.com/argos-cwi2/login.html) and create an account or login using your username and password.
 
-Photo Here-----------------------------------------
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%201%20-%20UI%20and%20Setup/Argos%20Login%20Screen.JPG)
 
 From the home screen, click on the circle with the magnifying glass labeled “View your data”.
 
-Photo Here----------------------------------------
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%201%20-%20UI%20and%20Setup/Argos%20Screengrab%201.JPG)
 
 If you are trying to locate the satellite hits for a single SPOT tag, click on the dropdown menu next to “Selection” and select “By platform ID number(s)”. In the space below, type in the PTT / Argos ID number for your SPOT tag (this should be six numbers long with no letters). Once you have entered that number, change “Time frame” to “For last days and hours” and set the number of days and hours into the past that you would like to look for satellite hits. Then press “Search”. A list of any available satellite hits should appear below.
 
-Photo Here--------------------------------------
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%201%20-%20UI%20and%20Setup/Argos%20Screengrab%202.JPG)
 
 When looking at the resulting satellite hit data, the important portion of each row is the “Loc. date”, Longitude and Latitude, and “Loc. quality”.
 * The loc. date is the time in UTC when the SPOT tag communicated with the satellite.
 * The longitude and latitude the position of the spot at that point in time.
 * The loc. quality denotes how good/accurate the satellite hit is. The scale ranges from B (worst) -> A -> 1 -> 2 -> 3 (best). If you are getting a series of 2’s and 3’s, that is a good position to start your search for your deployed tag. Lower quality hits are still useful if nothing better is available, but they should not be relied on as fully accurate and can be significantly off (e.g. 5 miles inland for a tag that was deployed on the water). Hits like those should be ignored.
 
-Photo Here------------------------------------
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%201%20-%20UI%20and%20Setup/Argos%20Screengrab%203.JPG)
 
 If you would like to check the satellite hits from your SPOT tag on a map, click on the circle on the home screen with the map labeled “Mapping”. This will open up a map similar to google maps. To find the points for a single SPOT tag, click on the magnifying glass along the bar to the left labeled “Search criteria”. Change “Most recent data” to “Last days and hours” and input the days and hours before present that you would like to search. Change “All platforms” to “Selection of platforms” and choose the desired SPOT tag rom the drop-down list. Press search and then double-click to zoom in to the points provided on the map Hover over locations on the map and the latitude and longitude will be displayed in the top right-hand corner. Clicking on individual points will bring up more information about that satellite hit, such as the location, time, and quality.
 
-Photo Here-----------------------------------
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%201%20-%20UI%20and%20Setup/Argos%20Screengrab%204.JPG)
 
 _What To Look For When Using the CATS UI_
 
@@ -77,7 +79,7 @@ _What To Look For When Using the CATS UI_
 
 Turn on the Wifi for your CATS tag, connect to the tag’s Wifi network with your laptop (the Wifi network should appear in the list of available networks), and open the UI for your tag (if the wrong UI is opened, a prompt will inform you that “The ‘X.X.XX’ is not supported!”. Open the ‘X.X.XX’ UI instead.). The following screenshot shows the UI of a tag which is ready to be deployed.
 
-Photo Here-----------------------------------------
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%201%20-%20UI%20and%20Setup/CATS%20UI%20Homescreen.JPG)
 
 Here we will give some general information about the tag.
 * The ID in the top left-hand corner is the name/number of the tag.
@@ -98,7 +100,7 @@ This section will give a brief overview of each sensor as well as a general conf
 
 The following screenshots will show aspects of the camera configuration menus that might be useful to a general user. To access the camera configuration, click the “Cam Config.” Button in the bottom right-hand side of the UI screen.
 
-Photo Here--------------------------------
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%201%20-%20UI%20and%20Setup/CATS%20UI%20Cam%20Setup%20General.JPG)
 
 The "General" tab (pictured above) allows for manipulation of camera recording parameters. Here we present some general details about this process. 
 * Setting any time to 0 seconds is equal to no limit.
@@ -110,14 +112,18 @@ The "General" tab (pictured above) allows for manipulation of camera recording p
 * The “Start trigger delay” sets the amount of time between turning the tag on and the camera turning on. This could be helpful if you think that the tag may be on the pole for a long time before deployment. In that case, you could click “Time” and set the numbers of minutes or hours to wait before turning on the camera.
 * The “Camera duty cycle” determines the hours of the day (in local time) when the camera will be allowed to turn on. If you do not want the tag to turn on for any reason during nighttime hours, you can unclick those hours (out of 24 starting at midnight). In the screengrab, we have set the tag to be able to turn on at any hour (all 24 boxes are clicked with a yellow x).
 
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%201%20-%20UI%20and%20Setup/CATS%20UI%20Cam%20Setup%20Trigger.JPG)
+
 The "Trigger" tab (pictured above) allows you to activate/deactivate the camera based on various metrics such as light or depth.
 * Light visibly spectrum: This is the light trigger. The goal of having a light trigger is to decrease the amount of time where the camera is recording at depth or during the night when there is no light to see anything interesting. In the screengrab, we have the “Min. value” set to 5 so that the tag will turn on with essentially any amount of light more than none. The “Max. value” is set to the maximum amount of light that can be sensed by the camera (65535).
 * Light infrared spectrum: This is set to the same as the light trigger.
 * Depth range (m): This is a depth trigger. If you would like the tag to only turn on within a given depth range, you may set it here. We have the minimum depth set to 0 meters, which amounts to no minimum. The maximum is set to 400 meters, which will likely be deep enough to also be lightless.
 
-Photo Here-----------------------------------
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%201%20-%20UI%20and%20Setup/CATS%20UI%20Cam%20Setup%20Video%20Setting.JPG)
 
-The settings in the "Video setting" (pictured above) and the "Audio setting" tabs typically do not change. The goal of the setup shown is to keep the camera and audio quality consistent. Some newer tags may have extra settings such as the ability to change the kHz of the audio. This can be set to 24 kHz or 48 kHz depending on how important the audio is to the fieldwork goals.
+The settings in the "Video setting" tab (pictured above) and the "Audio setting" tab (pictured below) typically do not change. The goal of the setup shown is to keep the camera and audio quality consistent. Some newer tags may have extra settings such as the ability to change the kHz of the audio. This can be set to 24 kHz or 48 kHz depending on how important the audio is to the fieldwork goals.
+
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%201%20-%20UI%20and%20Setup/CATS%20UI%20Cam%20Setup%20Audio%20Setting.JPG)
 
 Once you have chosen the settings that you want, click “Save & Close” in the top right-hand corner of the "Camera setup" window.
 
@@ -125,9 +131,13 @@ If there are data/videos on the tag that you wish to download, please move on to
 
 _Downloading Data/Videos_
 
-Open the UI and click the “Download” button in the top right-hand corner of the UI homescreen. Choose to “Split CSV output” and select “128M” to split the data ".csv" files and keep them at a manageable file size for subsequent data processing steps. Click “Download” and choose a file location of your choice.
+Open the UI and click the “Download” button in the top right-hand corner of the UI homescreen. Choose to “Split CSV output” and select “128M” (see image below) to split the data ".csv" files and keep them at a manageable file size for subsequent data processing steps. Click “Download” and choose a file location of your choice.
 
-To download videos, click “Video downl.”. Click or unclick any videos that you would like to download. Once you have made your selection, click “Download selected” and choose a file location of your choice. Once your videos are downloaded (and you are sure that they are working properly), you can wipe the videos from the tag and prepare it for another deployment by clicking “Delete all”.
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%201%20-%20UI%20and%20Setup/CATS%20UI%20Download%20Config.JPG)
+
+To download videos, click “Video downl.”. Click or unclick any videos that you would like to download (see image below). Once you have made your selection, click “Download selected” and choose a file location of your choice. Once your videos are downloaded (and you are sure that they are working properly), you can wipe the videos from the tag and prepare it for another deployment by clicking “Delete all”.
+
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%201%20-%20UI%20and%20Setup/CATS%20UI%20Video%20Downloader.JPG)
 
 Once you have downloaded your data, you should import it and make sure that the download occured successfully (see section X for more information on how to import data). Once you are sure that the data has downloaded and imported successfully, click “Save config” to wipe the data off of the tag. If you would like to close the UI but not wipe the tag, simply click the red "x" in the top right-hand corner of the screen and do _not_ click “Save config”.
 
