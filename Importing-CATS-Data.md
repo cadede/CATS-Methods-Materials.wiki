@@ -12,7 +12,7 @@ _Note:_ Missing data in any of these critical columns could lead to significant 
 
 _**Code and Outputs**_
 
-Click the "Run" button to start the importing process. You will be prompted to choose the first ".csv" file in your dataset. Once you have done so, another prompt will ask for the ".txt" file (includes metadata) that downloaded with your data. Once these have been provided, you may watch the progress of the import by opening the folder with your ".csv" data files and looking for a new duplicated file that has the file type ".csv.csv" (the file with a visible ".csv" label in the image below). This file should be progressively created and deleted for each subsequent file in the dataset. If you have to stop the import for any reason, you _must_ delete this duplicated file before restarting the import.
+Open the "importCATSdata" Matlab sript and click the "Run" button to start the importing process. You will be prompted to choose the first ".csv" file in your dataset. Once you have done so, another prompt will ask for the ".txt" file (includes metadata) that downloaded with your data. Once these have been provided, you may watch the progress of the import by opening the folder with your ".csv" data files and looking for a new duplicated file that has the file type ".csv.csv" (the file with a visible ".csv" label in the image below). This file should be progressively created and deleted for each subsequent file in the dataset. If you have to stop the import for any reason, you _must_ delete this duplicated file before restarting the import.
 
 ![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%203%20-%20Importing%20Data/Import%20Duplicated%20File.JPG)
 
