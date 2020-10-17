@@ -1,4 +1,4 @@
-Creating Templates (Satellite Pinging Schedules) For SPOT Tags
+_**Creating Templates (Satellite Pinging Schedules) For SPOT Tags**_
 
 Go to the Wildlife Computers [web portal](https://my.wildlifecomputers.com/) and login with username: _________ and password: _________
 
@@ -34,7 +34,7 @@ Once you have created your pattern, check the “Transmission Parameters” tab 
 
 Scroll to the top of the page and save your template if you would like by clicking on the “Create” button next to “Create and online template from current settings”. Name your template something easily remembered such as Hawaii February 2020. Then scroll to the bottom of the page and click “Propose Changes”. The next time you enter the Tag Agent application and plug in this SPOT tag, your proposed changes can be accepted to the tag automatically and implemented on the next deployment.
 
-_Working with the Tag Agent Program and Setting Up Argos SPOT tags for Deployment_
+_**Working with the Tag Agent Program and Setting Up Argos SPOT tags for Deployment**_
 
 Navigate to the [Downloads](https://wildlifecomputers.com/support/downloads/) page of the Wildlife Computers website and download the SPOT Tag Agent software. Follow all installation instructions. If instructed, download the USB Driver software from the website as well.
 
@@ -48,7 +48,7 @@ _Note:_ If you are setting up SPOT tags for the first time on a field expedition
 
 When the SPOT tags are ready to be put away at the end of a field season, they should be set to “inactive” and stored in a secure location.
 
-_Overview of the ArgosWeb website_
+_**Overview of the ArgosWeb website**_
 
 Go to Argos Systems [web portal](https://argos-system.clsamerica.com/argos-cwi2/login.html) and create an account or login using your username and password.
 
@@ -73,7 +73,7 @@ If you would like to check the satellite hits from your SPOT tag on a map, click
 
 ![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%201%20-%20UI%20and%20Setup/Argos%20Screengrab%204.JPG)
 
-_What To Look For When Using the CATS UI_
+_**The CATS UI**_
 
 (_Disclaimer:_ This is not an exhaustive list of all features contained in the CATS UI. Instead, it is meant to to give an overview of the options and features relevant to setup and deployment of a typical CATS tag.)
 
@@ -129,7 +129,7 @@ Once you have chosen the settings that you want, click “Save & Close” in the
 
 If there are data/videos on the tag that you wish to download, please move on to the next segment _before_ trying to close the UI. If you are happy with the settings and you have successfully downloaded the data/videos or this is the initial setup of the tag, click “Save config” and wait for the UI to say that it is safe to disconnect the WiFi. Do so, then close the prompt window and UI window. You may then turn off the WiFi of the tag.
 
-_Downloading Data/Videos_
+_**Downloading Data/Videos**_
 
 Open the UI and click the “Download” button in the top right-hand corner of the UI homescreen. Choose to “Split CSV output” and select “128M” (see image below) to split the data ".csv" files and keep them at a manageable file size for subsequent data processing steps. Click “Download” and choose a file location of your choice.
 
@@ -141,11 +141,11 @@ To download videos, click “Video downl.”. Click or unclick any videos that y
 
 Once you have downloaded your data, you should import it and make sure that the download occured successfully (see section X for more information on how to import data). Once you are sure that the data has downloaded and imported successfully, click “Save config” to wipe the data off of the tag. If you would like to close the UI but not wipe the tag, simply click the red "x" in the top right-hand corner of the screen and do _not_ click “Save config”.
 
-_Setting Up A CATS Tag_
+_**Setting Up A CATS Tag**_
 
 To turn on the Wifi network for a tag, swipe a weak magnet over the specific spot on the dorsal surface of the tag (shown below) until an orange (could be another color, depending on the tag design) light blinks once. Turn off the Wifi by swiping the same magnet once in the same location. When the Wifi is on, the tag will display a constant blue (could be another color, depending on the tag design) light.
 
-Photo Here---------------------------------
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%201%20-%20UI%20and%20Setup/Swipe%20and%20Light.png)
 
 To turn on the tag (diary/camera), swipe a weak magnet over the the specific spot on the dorsal surface of the tag (shown in the image above) until an orange light blinks once, then wait, then swipe the same location again when a second orange light blinks (approximate 1 second after the first blink). If you successfully swiped the tag twice, the tag will run through a series of light blinks starting with 7-9 green blinks, a red + green blink, then a red + green long blink.
 
