@@ -27,3 +27,7 @@ Navigate to the "audio codec" box and check the top option ("Audio"). For the re
 This process should work quickly and produce ".mp4" files in the same folder as the original ".mov" files. Move these ".mp4" files into a new folder called "for audio" (see image below). Once these videos have been created, you are ready to begin processing the videos and audio.
 
 ![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/Folder%20Structure.JPG)
+
+_**Reading Video Time Stamps**_
+
+In order to process videos correctly, we must know the time stamps associated with each video frame. In order to do this, we will run cell 1 of the "CATSprh"
