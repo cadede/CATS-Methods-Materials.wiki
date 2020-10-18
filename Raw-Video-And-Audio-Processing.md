@@ -32,7 +32,7 @@ _**Reading Video Time Stamps**_
 
 In order to process videos correctly, we must determine the time stamps associated with each video frame. In order to do this, we will run cell 1 of the "CATSprh" script. This cell will ask you to provide some or all of the following files: the first video/audio file in the deployment, one of the auxiliary files downloaded with the data (".bin",".txt", or ".ubx") in order to get the deployment ID, and the last video before the tag fell off the animal. Once these files have been provided, the cell will begin to run and check every video frame individually for a time stamp that is typically visible in the bottom right-hand corner of the screen (see image below).
 
-Photo Here-------------------------------------------Time Stamp in Video
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/Vid%20Time%20Stamp%20Combined.png)
 
 The cell will display the progress of the analysis as it moves through each video in turn (see image below). It will also display any frames that where the time stamp was not clear and the time of the frame had to be interpolated instead.
 
