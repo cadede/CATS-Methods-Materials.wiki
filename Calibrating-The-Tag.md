@@ -44,7 +44,7 @@ In order to create calibration data for the magnetometers, you will have to head
 
 _**Performing Calibrations**_
 
-Now that you have a good dataset for calibration, head back inside, download this data (see section 1), and run it through the “importCATS” process (see section 3). 
+Now that you have a good dataset for calibration, head back inside, download this data (see section **X**), and run it through the “importCATS” process (see section **Y**). 
 
 Once you have imported the data and have a “.mat” file as well as a filled-out “Bench Cal.xls” file, open the “calibrateCATS” script in Matlab and run cell 1. This cell pertains to the accelerometer data and will ask for you to choose your “.mat” and “Bench Cal.xls” file. It will output the tag type (“tagtype”), the tag number (“tagnum”), the sample rate of the accelerometer (“fs”) and a 3x6 matrix (“A”) with values corresponding to the axis conventions of your tag. Each row corresponds a tag position (1-6 related to those in the “Bench Cal.xls” file) and should contain single approximate value of positive or negative 10, with the other two values being close to 0. This cell will also output a blue waveform showing the overall magnitude of the accelerometer signal. Check that the baseline value centers around 1 when the tag is stationary.
 
@@ -74,7 +74,7 @@ Run cell 4 and it will output a graph of the data as well as a black line corres
 
 Once you are happy with your calibrations, run cell 5 to save your calibration into a “.mat” file which will be used during the subsequent processing of deployment data. You may change the name of this “.mat” file by changing the variable “str” near the beginning of the cell from ‘CATS’ to something else.
 
-_What Can Go Wrong – Some Examples_
+_**What Can Go Wrong – Some Examples**_
 
 This will be a non-exhaustive list of some of the missteps or errors that you may encounter along the way.
 1. Be sure that you have accurately determined the axis conventions of your tag. If these are different from expected, they may cause significant problems throughout the calibration. If your axis conventions deviate from what we have described above, navigate to the “axisconventions” script in the “Tools” folder and follow the instructions given in that script to add in your tag’s axis conventions.
