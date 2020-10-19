@@ -38,7 +38,7 @@ The cell will display the progress of the analysis as it moves through each vide
 
 ![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/Movietimes%20Progress.JPG)
 
-Once a video has been completely analyzed, any large periods with inacurate times will be displayed and you will be able to fix these gaps and interpolate as necessary (see image below). **Needs Updated Information On How To Fix
+Once a video has been completely analyzed, any large periods with inacurate times will be displayed and you will be able to fix these gaps and interpolate as necessary (see image below). **Needs Updated Information On How To Fix**
 
 ![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/Movietimes%20Problem.png)
 
