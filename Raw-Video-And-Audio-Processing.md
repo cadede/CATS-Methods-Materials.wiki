@@ -38,4 +38,10 @@ The cell will display the progress of the analysis as it moves through each vide
 
 ![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/Movietimes%20Progress.JPG)
 
-Once a video has been completely analyzed, any large periods with innacurate times will be displayed and you will be able to fix these gaps and interpolate as necessary (see image below). **This section will be updated, I think**
+Once a video has been completely analyzed, any large periods with inacurate times will be displayed and you will be able to fix these gaps and interpolate as necessary (see image below). **Needs Updated Information On How To Fix
+
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/Movietimes%20Problem.png)
+
+Once you have fixed any inaccurate segments and each video has run completely, the cell will output a graph showing the times for each of the videos in the deployment (see image below). Check that each video increases in time (both within and between videos) and that there are no innacurate segments left. If you are happy with this result, you are ready to move on to the PRH creation process (starting in cell 2 of the "CATSprh" script).
+
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/Movietimes%20Output.png)
