@@ -36,6 +36,6 @@ In order to process videos correctly, we must determine the time stamps associat
 
 The cell will display the progress of the analysis as it moves through each video in turn (see image below). It will also display any frames that where the time stamp was not clear and the time of the frame had to be interpolated instead.
 
-Photo Here-------------------------------------------Command Window Movietimes Example
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/Movietimes%20Progress.JPG)
 
 Once a video has been completely analyzed, any large periods with innacurate times will be displayed and you will be able to fix these gaps and interpolate as necessary (see image below). **This section will be updated, I think**
