@@ -24,7 +24,7 @@ This section will describe how to create a short dataset that has calibration da
 
 ![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%202%20-%20Calibration/Bench%20Cal%20Excel.JPG)
 
-_Note:_ Accelerometers measure both stationary orientation as well as momentary “specific acceleration” caused by sudden motions. If you are not careful in your calibration, these two types of acceleration may become intertwined and difficult to parse out.
+_**Note**_ Excess battery draw from the camera tends is not typically a problem with newer model CATS tags, but could be significant for older tags or other non-CATS tag types.
 
 We will begin our calibration by turning on the tag, making sure that our record player (or other rotating device) is prepared, and having our Bench Cal.xls file open (shown below). Once the tag is on, you will place it upon the record player in one of the six orientations (as shown in Accelerometer/Gyroscope Calibration - Part 1 video) and let it sit stationary for 30 seconds.
 
@@ -38,9 +38,11 @@ Perform this process for each of the six tag orientations, using foam or other m
 
 [![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%202%20-%20Calibration/Youtube%20Lead-in%203.png)](https://www.youtube.com/watch?v=UHVD1tFVj1Y&list=PLpWbEMct2n2HI5JwCD7QIV6oHsDSdB_Hr&index=3)
 
-In order to create calibration data for the magnetometers, you will have to head outside and away from any major sources of magnetic interference. Be sure not to have your phone in your pocket, either. Once you are outside and safely away from interference, hold the tag at arm’s length and point it toward magnetic north. Depending on where you are on the globe, this point may be below the horizon. Slowly and smoothly rotate the tag along one axis 5-8 times, then switch and rotate back along the same axis in the opposite direction. Perform this action with each of the three axes (x, y, and z) facing towards magnetic north (see Magnetometer Calibration video). You will then want to wait until the time that you set for the camera state to change (from off to on or vice-versa) and then perform all of the rotations again. Enter the approximate times that you performed these rotations (with camera off and on) into the “Bench Cal” file in the magnetometer section (cells H18-I19).
+In order to create calibration data for the magnetometers (and the accelerometers), you will have to head outside and away from any major sources of magnetic interference. Be sure not to have your phone in your pocket, either. Once you are outside and safely away from interference, hold the tag at arm’s length and point it toward magnetic north. Depending on where you are on the globe, this point may be below the horizon. Slowly and smoothly rotate the tag along one axis 5-8 times. Perform this action with each of the three axes (x, y, and z) facing towards magnetic north (see Magnetometer Calibration video). You will then want to wait until the time that you set for the camera state to change (from off to on or vice-versa) and then perform all of the rotations again. Enter the approximate times that you performed these rotations (with camera off and on) into the “Bench Cal” file in the magnetometer section (cells H18-I19).
 
 [![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%202%20-%20Calibration/Youtube%20Lead-in%204.png)](https://www.youtube.com/watch?v=nqJF5UrGdB8&list=PLpWbEMct2n2HI5JwCD7QIV6oHsDSdB_Hr&index=4)
+
+_Note:_ Accelerometers measure both stationary orientation as well as momentary “specific acceleration” caused by sudden motions. If you are not careful in your calibration, these two types of acceleration may become intertwined and difficult to parse out. This is why you must perform your outdoor rotations as smoothly as possible.
 
 _**Performing Calibrations**_
 
