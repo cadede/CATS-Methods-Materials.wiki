@@ -5,7 +5,7 @@ Once the tag has successfully connected, click the “Live view” button and wa
 
 ![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%202%20-%20Calibration/CATS%20UI%20Live%20View.JPG)
 
-These values correspond to each of the three axes of the tag (x-axis, y-axis, and z-axis). When the tag is on a flat surface in a horizontal position, the x and y axes of the accelerometer should be close to 0 m/s2 and the y axis should be close to -9.8 m/s2 to correspond with the pull of gravity upon the tag. These orientations are shown in below.
+These values correspond to each of the three axes of the tag (x-axis, y-axis, and z-axis). When the tag is on a flat surface in a horizontal position, the x and y axes of the accelerometer should be close to 0 m/s2 and the z axis should be close to -9.8 m/s2 to correspond with the pull of gravity upon the tag. These orientations are shown in below.
 
 ![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%202%20-%20Calibration/Tag%20Axis%20Conventions%20and%20Orientations%20(Better).png)
 
