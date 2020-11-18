@@ -2,7 +2,14 @@ _**Preparing Audio**_
 
 Depending on the type of the camera used in the tag, there is a possibility that the camera will occasionally skip individual frames or change the frame rate of the video. If this occurs, it can become difficult to accurately line up the videos with the audio taken directly from the hydrophone. A mismatch of even 1-2 seconds over a video can be extremely difficult to fix since there is no reliable way to check which frames have been lost or when the frame rate has been changed. The following steps will use [VLC Media Player](https://www.videolan.org/vlc/index.html) to rewrite the videos with more stable audio so that we can perform the initial processing steps with perfectly aligned video and audio. Before you perform this process, we recommend that you watch each of the videos from your deployment and determine when the tag falls off of the animal. Any videos beyond this point should be moved into a separate folder within "raw" named "off whale" or something similar.
 
-![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/VLC1.JPG)
+```
+cd filepath\raw
+
+for %a in (*.mov) DO ffmpeg -i "%a" "AudioData\%~na.wav"
+
+move AudioData "filepath"
+
+```
 
 Open VLC and select "Media" from the top bar and then "Convert/Save". In the resulting screen (shown in the image above) click th "Add..." button and select all of the ".mov" video files from your deployment. Once they are selected, the paths for each video should appear in the "File Selection" window (shown in the image below). Click the "Convert / Save" button at the bottom of the window.
 
