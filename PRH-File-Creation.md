@@ -6,5 +6,5 @@ Once you have completed the video processing step (or if your deployment does no
 
 Once you have created the "header" file, run the second cell of the CATSprh script and it will request the ".mat" file from the data importation process and the "header" file that you just created. This cell should finish quickly and allow you to move on to the third cell.
 
-**_CATSprh Script Cell 3**_
+_**CATSprh Script Cell 3**_
 
