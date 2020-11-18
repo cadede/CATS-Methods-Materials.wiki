@@ -13,7 +13,6 @@ for %a in (*.mov) DO ffmpeg -i "%a" "AudioData\%~na.wav"
 Once you have successfully converted your videos into .wav files, run the following line of code to move the "AudioData" folder out of the "raw" folder by using the "deploy_filepath":
 ```
 move AudioData "deploy_filepath"
-
 ```
 You are now prepared to move onto the video processing steps of the CATSprh script.
 
