@@ -10,7 +10,7 @@ _**CATSprh Script Cell 3 - Truncation**_
 
 This cell will truncate the data in order to lower the file size and remove unnecessary segments (e.g. if the tag was turned/left on for a long period on the boat before/after the deployment). Run this cell and the following graph will appear with the depth and accelerometer data plotted. The data within the yellow box will be included and any white portions will be removed. If you are satisfied with the automatically generated period (some short amount of extra data is fine on both ends of the deployment), press enter twice to lock in your selection. If you would like to change the selection, follow the on-screen prompts (press enter, then press either the 1 or 2 keys to change the start or end of the selection, respectively.
 
-**Add in Truncation 1 Photo**
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/Truncation%201.jpg)
 
 Once you have locked in your selection, another graph will appear showing the new, truncated depth trace (shown below) and the command window will display the new "data start" and "data end" dates/times. You will also be asked to provide the calibration file for the tag being used. This will be important for later processing steps.
 
