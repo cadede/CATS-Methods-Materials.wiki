@@ -72,3 +72,6 @@ At this point in the processing, the At and Mt variables have been calibrated. O
 
 _**CATSprh Script Cell 8 - Whale Orientation Frame**_
 
+This cell transitions and calibrates the data into the orientation frame of the animal using surfacing and dive periods. If the tag slips at any point during the deployment, this cell allows you to find those instances and define multiple calibration periods to account for changing tag orientations relative to the animal. Run this cell and it will display a graph with two subplots (see figure below). The top subplot includes the depth trace with tag slips (black lines yellow boxes for longer duration slips) and camera periods (green horizontal lines) marked. These tag slips are taken from the "header" file that was provided in the second cell. The bottom subplot includes the values of each axis during surfacings. If all three of these lines are nearly horizontal with little deviation, that is a good sign that your tag did not slip or slipped only minorly. In the figure below, you can see some major deviations that correspond with tag slips.
+
+**Add 
