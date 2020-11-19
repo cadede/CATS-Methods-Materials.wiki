@@ -46,18 +46,29 @@ If you are satisfied with your boundaries and text output, move on to the sixth 
 
 _**CATSprh Script Cell 6 - Preliminary Calibrations**_
 
-This cell is the first time that the calibrated and decimated data variables for the gyroscope, accelerometer, and magnetometer (Gt, At, and Mt) are created. In this case, all three variables are created in the tag orientation frame (denoted by the "t"). This cell will also calibrate the depth (pressure) and display a plot of both the calibrated and uncalibrated pressure trace. Run the cell, then zoom in and click either 1 (uncalibrated) or 2 (calibrated) to choose which version has a baseline closer to zero (see figure below).
+This cell is the first time that the calibrated and decimated data variables for the gyroscope, accelerometer, and magnetometer (Gt, At, and Mt) are created. In this case, all three variables are created in the tag orientation frame (denoted by the "t") and calibrated using the bench calibrations that were created in advance and inputed earlier while running the fourth cell. This cell will also calibrate the depth (pressure) and display a plot of both the calibrated and uncalibrated pressure trace. Run the cell, then zoom in and click either 1 (uncalibrated) or 2 (calibrated) to choose which version has a baseline closer to zero (see figure below).
 
 _Note:_ If the following warning appears: _"wrldmagm.m" is not present or is throwing an error, input declination (deg), inclination (deg below horizon) and magnetic field strength (nanoTeslas)_, you will have to navigate to the website [linked](https://www.ngdc.noaa.gov/geomag/calculators/magcalc.shtml#igrfwmm) in the following line of code to manually choose your declination, inclination, and magnetic field strength based on your global position.
 
 ![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/InSituCal%201.jpg)
 
-Click enter to lock in your selection and a second graph will be created showing the magnetometer ("Mt bench cal"), accelerometer ("At bench cal"), and depth ("Temp bench cal") data. The field strength of the magnetometer should be the same at all times, so a good magnetometer calibration should have a consistent and relatively flat black line (overall field strength). For the accelerometer, we want the black line to remain near 1 whenever there are no specific acceleration spikes occuring. In the figure below, we can see that the magnetometer calibration is poor, but the accelerometer calibration is good. These will both be fixed or improved in subsequent processing steps using more robust _in situ_ calibrations.
+Click enter to lock in your selection and a second graph will be created showing the magnetometer ("Mt bench cal"), accelerometer ("At bench cal"), and depth ("Temp bench cal") data. The field strength of the magnetometer should be the same at all times, so a good magnetometer calibration should have a consistent and relatively flat black line (overall field strength). For the accelerometer, we want the black line to remain near 1 whenever there are no specific acceleration spikes occuring. In the figure below, we can see that the magnetometer calibration is poor, but the accelerometer calibration is good. These will both be improved in the subsequent processing steps using more robust _in situ_ calibrations.
 
 ![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/InSituCal%202.jpg)
 
-Check to make sure that there are no large spikes within the data or any long periods without data (flat lines). Once you are satisfied with your data, continue to the seventh cell.
+Check to make sure that there are no large spikes within the data or any long periods without data (flat lines). Once you are satisfied, continue to the seventh cell.
 
 _**CATSprh Script Cell 7a/b - In Situ Calibrations**_
 
-This cell...
+This is split into two cells that pertain to the _in situ_ calibrations of the accelerometer (7a) and the magnetometer (7b). Run the cell 7a and the command window will display two attempts at calibrating the accelerometer data (At): the first is unbounded and the second is bounded. The cell will also produce a graph with a top subplot showing all axes of the accelerometer data under two calibration conditions: the bench calibration output from the sixth cell and a new spherical calibration (see figure below). Zoom in and check this subplot to make sure that there are no drastic changes between the calibrations in each axis. To determine which calibration is more accurate, check the second subplot to see which overeall accelerometer signal has an average value that is closer to 1. Another option is to return to the command window and check the "At median" and "At_sphericalcal median" and see which value is closer to 1. Once you have decided on a calibration, click either 1 (bench cal) or 2 (spherical cal).
+
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/InSituCal%203.jpg)
+
+Once you are finished with cell 7a, move on and run cell 7b to calibrate the magnetometer. Similar to the previous cell, this cell will attempt to calibrate the magnetometer using two different methods (bound and unbound) and then display a graph showing the comparison. The top subplot shows the same bench calibration method used previously in the sixth cell while the bottom subplot shows the new spherical calibration method. In the figure below, the spherical calibration results in a much flatter and more even field strength (black line), suggesting that it is more accurate.
+
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/InSituCal%204.jpg)
+
+At this point in the processing, the At and Mt variables have been calibrated. Once you are satisfied with this process, move on to the eighth cell.
+
+_**CATSprh Script Cell 8 - Whale Orientation Frame**_
+
