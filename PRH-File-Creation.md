@@ -48,7 +48,7 @@ _**CATSprh Script Cell 6 - Tag Orientation Frame**_
 
 This cell is the first time that the calibrated and decimated data variables for the gyroscope, accelerometer, and magnetometer (Gt, At, and Mt) are created. In this case, all three variables are created in the tag orientation frame (denoted by the "t"). This cell will also calibrate (**in situ**) the depth (pressure) and display a plot of both the calibrated and uncalibrated pressure trace. Run the cell, then zoom in and click either 1 (uncalibrated) or 2 (calibrated) to choose which version has a baseline closer to zero (see figure below).
 
-**Note:** If the following warning appears: **"wrldmagm.m" is not present or is throwing an error, input declination (deg), inclination (deg below horizon) and magnetic field strength (nanoTeslas)**, you will have to navigate to the website [linked](https://www.ngdc.noaa.gov/geomag/calculators/magcalc.shtml#igrfwmm) in the following line of code to manually choose your declination, inclination, and magnetic field strength based on your global position.
+_Note:_ If the following warning appears: _"wrldmagm.m" is not present or is throwing an error, input declination (deg), inclination (deg below horizon) and magnetic field strength (nanoTeslas)_, you will have to navigate to the website [linked](https://www.ngdc.noaa.gov/geomag/calculators/magcalc.shtml#igrfwmm) in the following line of code to manually choose your declination, inclination, and magnetic field strength based on your global position.
 
 ![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/InSituCal%201.jpg)
 
