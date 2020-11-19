@@ -14,7 +14,7 @@ This cell will truncate the data in order to lower the file size and remove unne
 
 Once you have locked in your selection, another graph will appear showing the new, truncated depth trace (shown below) and the command window will display the new "data start" and "data end" dates/times. You will also be asked to provide the calibration file for the tag being used. This will be important for later processing steps.
 
-**Add in Truncation 2 Photo**
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/Truncation%202%20Output.jpg)
 
 Check both the graphical and text outputs and make sure that they align with your expectations and haven't truncated anything important from the time period on the whale. Once you are satisfied, move on to the fourth cell.
 
@@ -28,19 +28,18 @@ _**CATSprh Script Cell 5 - Tag On/Off Times**_
 
 This cell will allow you to choose the exact moments when the tag is deployed (tag on) and when the tag falls off of the animal (tag off). Run the cell and a graph will appear that looks similar to the previous graph in the third cell (choosing your truncation period) with the depth and acceleration plotted (see figure below). This time, however, the overlaid yellow box denotes the time that the tag is on the whale. 
 
-**Add in TagOnOff 1**
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/TagOnOff%201.jpg)
 
 Zoom in to the edges of the box (right clicking with the mouse will zoom) and left click to change the boundaries. For the starting boundary, you will typically be looking near for a large acceleration spike that directly proceeds a change in the overall magnitude and visual shape of the accelerometer signal (see figure below).
 
-**Add in TagOnOff 2** 
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/TagOnOff%202.jpg)
 
 For the ending boundary, you will typically be looking for a similarly large acceleration spike (and change in the magnitude/shape of the acceleromater signal) that corresponds to a shift in the depth trace from curving to a straight upward trend (if the tag fell off at depth and is floating towards the surface) or a period of zero depth (if the tag fell off at the surface or during a breach). See the figure below for an example of this ending boundary.
 
-**Add in TagOnOff 3**
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/TagOnOff%203.jpg)
 
 Once you have chosen your boundaries, press enter to lock in your selection. The command window will now display the "Tagon" and "Tagoff" date/times as well as the the total "Cam(era) Time" and "Aud(io) Time" (see figure below).
-
-**Add in TagOnOff 4**
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/TagOnOff%204.JPG)
 
 If you are satisfied with your boundaries and text output, move on to the sixth cell.
 
@@ -50,11 +49,11 @@ This cell is the first time that the calibrated and decimated data variables for
 
 **Note:** If the following warning appears: **"wrldmagm.m" is not present or is throwing an error, input declination (deg), inclination (deg below horizon) and magnetic field strength (nanoTeslas)**, you will have to navigate to the website [linked](https://www.ngdc.noaa.gov/geomag/calculators/magcalc.shtml#igrfwmm) in the following line of code to manually choose your declination, inclination, and magnetic field strength based on your global position.
 
-**Add in InSituCal 1**
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/InSituCal%201.jpg)
 
 Click enter to lock in your selection and a second graph will be created showing the magnetometer ("Mt bench cal"), accelerometer ("At bench cal"), and depth ("Temp bench cal") data (see figure below).
 
-**Add in InSituCal 2**
+![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/InSituCal%202.jpg)
 
 Once you are satisfied with your data, continue to the seventh cell.
 
