@@ -24,7 +24,7 @@ This section will describe how to create a short dataset that has calibration da
 
 ![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%202%20-%20Calibration/Bench%20Cal%20Excel.JPG)
 
-_**Note**_ Excess battery draw from the camera tends is not typically a problem with newer model CATS tags, but could be significant for older tags or other non-CATS tag types.
+_Note:_ Excess battery draw from the camera tends is not typically a problem with newer model CATS tags, but could be significant for older tags or other non-CATS tag types.
 
 We will begin our calibration by turning on the tag, making sure that our record player (or other rotating device) is prepared, and having our Bench Cal.xls file open (shown below). Once the tag is on, you will place it upon the record player in one of the six orientations (as shown in Accelerometer/Gyroscope Calibration - Part 1 video) and let it sit stationary for 30 seconds. These stationary segments are necessary to calibrate the accelerometers, so even if you do not have a gyroscope in your tag, you should perform these steps in their entirety.
 
