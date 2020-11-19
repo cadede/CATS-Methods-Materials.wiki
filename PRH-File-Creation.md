@@ -18,7 +18,7 @@ Once you have locked in your selection, another graph will appear showing the ne
 
 Check both the graphical and text outputs and make sure that they align with your expectations and haven't truncated anything important from the time period on the whale. Once you are satisfied, move on to the fourth cell.
 
-**Note:** This cell will also create an "...INFO.mat" file which will save all relevant variables and processing data and allow you to return to a later point in the prh creation process if you have to quit or restart for any reason.
+_Note:_ This cell will also create an "...INFO.mat" file which will save all relevant variables and processing data and allow you to return to a later point in the prh creation process if you have to quit or restart for any reason.
 
 _**CATSprh Script Cell 4 - Syncing Video and Data**_
 
