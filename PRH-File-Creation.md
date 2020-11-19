@@ -44,9 +44,9 @@ Once you have chosen your boundaries, press enter to lock in your selection. The
 
 If you are satisfied with your boundaries and text output, move on to the sixth cell.
 
-_**CATSprh Script Cell 6 - Tag Orientation Frame**_
+_**CATSprh Script Cell 6 - Preliminary Calibrations**_
 
-This cell is the first time that the calibrated and decimated data variables for the gyroscope, accelerometer, and magnetometer (Gt, At, and Mt) are created. In this case, all three variables are created in the tag orientation frame (denoted by the "t"). This cell will also calibrate (**in situ**) the depth (pressure) and display a plot of both the calibrated and uncalibrated pressure trace. Run the cell, then zoom in and click either 1 (uncalibrated) or 2 (calibrated) to choose which version has a baseline closer to zero (see figure below).
+This cell is the first time that the calibrated and decimated data variables for the gyroscope, accelerometer, and magnetometer (Gt, At, and Mt) are created. In this case, all three variables are created in the tag orientation frame (denoted by the "t"). This cell will also calibrate the depth (pressure) and display a plot of both the calibrated and uncalibrated pressure trace. Run the cell, then zoom in and click either 1 (uncalibrated) or 2 (calibrated) to choose which version has a baseline closer to zero (see figure below).
 
 _Note:_ If the following warning appears: _"wrldmagm.m" is not present or is throwing an error, input declination (deg), inclination (deg below horizon) and magnetic field strength (nanoTeslas)_, you will have to navigate to the website [linked](https://www.ngdc.noaa.gov/geomag/calculators/magcalc.shtml#igrfwmm) in the following line of code to manually choose your declination, inclination, and magnetic field strength based on your global position.
 
@@ -56,6 +56,8 @@ Click enter to lock in your selection and a second graph will be created showing
 
 ![](https://github.com/wgough/CATS-Methods-Materials/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/InSituCal%202.jpg)
 
-Once you are satisfied with your data, continue to the seventh cell.
+Check to make sure that there are no large spikes within the data or any long periods without data (flat lines). Once you are satisfied with your data, continue to the seventh cell.
 
-_**CATSprh Script Cell 7a/b - 
+_**CATSprh Script Cell 7a/b - In Situ Calibrations**_
+
+This cell...
