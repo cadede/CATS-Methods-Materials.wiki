@@ -114,8 +114,4 @@ For the pitch and roll, make sure that values average near 0 at the surface. Als
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/SlipOrient%208.jpg)
 
-If you are satisfied with your data, navigate to the command window and lock in your calibrations and move on to the next cell.
-
-_**CATSprh Script Cell 10 - Gyroscope Calibration**_
-
-
+If you are satisfied with your data, navigate to the command window and lock in your calibrations and move on to the tenth cell and the calculation and processing of swimming speed.
