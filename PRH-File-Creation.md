@@ -116,6 +116,6 @@ For the pitch and roll, make sure that values average near 0 at the surface. Als
 
 If you are satisfied with your data, navigate to the command window and lock in your calibrations and move on to the next cell.
 
-_**CATSprh Script Cell 10 - Whale Orientation Frame**_
+_**CATSprh Script Cell 10 - Gyroscope Calibration**_
 
 
