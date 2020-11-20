@@ -60,7 +60,7 @@ Check to make sure that there are no large spikes within the data or any long pe
 
 _**CATSprh Script Cell 7a/b - In Situ Calibrations**_
 
-This is split into two cells that pertain to the _in situ_ calibrations of the accelerometer (7a) and the magnetometer (7b). Run the cell 7a and the command window will display two attempts at calibrating the accelerometer data (At): the first is unbounded and the second is bounded. The cell will also produce a graph with a top subplot showing all axes of the accelerometer data under two calibration conditions: the bench calibration output from the sixth cell and a new spherical calibration (see figure below). Zoom in and check this subplot to make sure that there are no drastic changes between the calibrations in each axis. To determine which calibration is more accurate, check the second subplot to see which overeall accelerometer signal has an average value that is closer to 1. Another option is to return to the command window and check the "At median" and "At_sphericalcal median" and see which value is closer to 1. Once you have decided on a calibration, click either 1 (bench cal) or 2 (spherical cal).
+This portion of the process is split into two cells that pertain to the _in situ_ calibrations of the accelerometer (7a) and the magnetometer (7b). Run the cell 7a and the command window will display two attempts at calibrating the accelerometer data (At): the first is unbounded and the second is bounded. The cell will also produce a graph with a top subplot showing all axes of the accelerometer data under two calibration conditions: the bench calibration output from the sixth cell and a new spherical calibration (see figure below). Zoom in and check this subplot to make sure that there are no drastic changes between the calibrations in each axis. To determine which calibration is more accurate, check the second subplot to see which overeall accelerometer signal has an average value that is closer to 1. Another option is to return to the command window and check the "At median" and "At_sphericalcal median" and see which value is closer to 1. Once you have decided on a calibration, click either 1 (bench cal) or 2 (spherical cal).
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/InSituCal%203.jpg)
 
@@ -70,8 +70,52 @@ Once you are finished with cell 7a, move on and run cell 7b to calibrate the mag
 
 At this point in the processing, the At and Mt variables have been calibrated. Once you are satisfied with this process, move on to the eighth cell.
 
-_**CATSprh Script Cell 8 - Whale Orientation Frame**_
+_**CATSprh Script Cell 8/8.2 - Whale Orientation Frame**_
 
-This cell transitions and calibrates the data into the orientation frame of the animal using surfacing and dive periods. If the tag slips at any point during the deployment, this cell allows you to find those instances and define multiple calibration periods to account for changing tag orientations relative to the animal. Run this cell and it will display a graph with two subplots (see figure below). The top subplot includes the depth trace with tag slips (black lines yellow boxes for longer duration slips) and camera periods (green horizontal lines) marked. These tag slips are taken from the "header" file that was provided in the second cell. The bottom subplot includes the values of each axis during surfacings. If all three of these lines are nearly horizontal with little deviation, that is a good sign that your tag did not slip or slipped only minorly. In the figure below, you can see some major deviations that correspond with tag slips.
+Once again, this processing step is split into two cells that transition and calibrate the data into the orientation frame of the animal using surfacing and dive periods. If the tag slips at any point during the deployment, these cells allow you to find those instances and define multiple calibration periods to account for changing tag orientations relative to the animal. Run cell 8 and it will display a graph with two subplots (see figure below). The top subplot includes the depth trace with tag slips (black lines yellow boxes for longer duration slips) and camera periods (green horizontal lines) marked. These tag slips are taken from the "header" file that was provided in the second cell. The bottom subplot includes the values of each axis during surfacings. If all three of these lines are nearly horizontal with little deviation, that is a good sign that your tag did not slip or slipped only minorly. In the figure below, you can see some major deviations that correspond with tag slips.
 
-**Add 
+**Add SlipFind 1**
+
+If you would like to adjust a slip, left click on it. To add an additional slip that has not been automatically marked, left click on the location. Clicking in either of these situations will create a new graph with a zoomed-in view of the clicked location. This graph can be used to confirm your selection and more precisely choose the boundaries of the slip period. See the figure below for an example of a slip period that has been accurately marked. Note the large jerk (pink) signal in the uppermost subplot as well as the rapid shift in the orientation shown in the middle subplot.
+
+**Add SlipFind 2**
+
+Once you have checked all of your slips and are satisfied that you have found each one, you are ready for the next step. Cell 8.2 uses the slips as boundaries and allows you to use surfacings and dives to orient and calibrate the data segments between any two slips. Run this cell and you will be prompted to use previous calibration data (W & calperiodI) or start fresh. If this your first time running this cell, choose to start fresh (click 2). If you have performed the calibration step for some data periods but not all and would like to return to your partially-finished work, you can click to use your previous calibration data (click 1). After answering this question, you may asked to use newly created slip periods. Again, if you are running this cell for the first time, you will want to decline (click 2). If you have added in new slips (if you have rerun cell 8, for example), you should accept them here (click 1).
+
+Once you have answered these questions, the cell will produce a graph showing the depth trace and slip periods as well as the three orientation axes and the calibrated pitch and roll of the animal (see figure below). If this is your first time running this cell, the depth trace will be completely red with yellow boxes for slip periods. In this context, red segments are uncalibrated and white segments are calibrated. You must calibrate each segment before moving on to the next cell.
+
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/SlipOrient%201.jpg)
+
+To perform the calibrations, follow the on-screen prompts. The figure below shows the zoomed-in view for a single calibration segment.
+
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/SlipOrient%202.jpg)
+
+To zoom in farther, choose a location and either click a number 1-9 to create a zoomed window with a corresponding number of minutes to each side of the selected point or left click to create a window with 10 minutes to each side of the selected point (see figure below). If you would like to change your zoomed window, you can return to the full calibration window or the complete data by clicking enter once or twice, respectively.
+
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/SlipOrient%203.jpg)
+
+When you are satisfied with your zoomed window, you must choose the boundaries of a surfacing period and a dive period. The surfacing period will be used to define the pitch and roll of the animal during a level period with minimal orientaional deviations. To ensure the accuracy of this calibration, select a surfacing period that displays low variation and relatively flat lines for each of the three orientation axes. The dive portion is assumed to be a pure pitch change, meaning the animal is level and not rolled as it transitions from horizontal (breathing with blowhole close to the surface) into a pitched dive. For the dive period, choose a short period near the start of the dive that displays smooth and linear slopes for each of the three orientation axes (see figure below).
+
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/SlipOrient%204.jpg)
+
+Sometimes the animal may be actively swimming at the start of the dive and, as a result, there may not be a smooth period to use for the calibration. If this is the case, you may use the final ascent to the surface from the previous dive (see figure below). This period also fits the criteria for a pure pitch transition from an upward pitch to level and horizontal.
+
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/SlipOrient%205.jpg)
+
+As you can see in the figure below, calibrated segments will display the pitch and roll while uncalibrated segments will not display anything in the bottom subplot.
+
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/SlipOrient%206.jpg)
+
+Once you have calibrated every segment and locked in your calibrations, a series of graphs will be created which show 1) the calibrated accelerometer data in both the tag and whale orientation frames, 2) the calibrated pitch and roll of the whale, 3) the gyroscope data, and 4) the calibrated heading of the animal. Take your time and check each of these graphs to make sure that the data looks accurate. You may zoom in and out freely on any of these graphs. If there are any slip periods that are misaligned or missing, there may be spikes or changes in the overall shape of the data. For the whale orientation frame accelerometer data, make sure that the x-axis and y-axis average near 0 and the z-axis averages near -1 (see figure below).
+
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/SlipOrient%207.jpg)
+
+For the pitch and roll, make sure that values average near 0 at the surface. Also make sure that the pitch values are negative during dives and positive during ascents (see figure below).
+
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/SlipOrient%208.jpg)
+
+If you are satisfied with your data, navigate to the command window and lock in your calibrations and move on to the next cell.
+
+_**CATSprh Script Cell 10 - Whale Orientation Frame**_
+
+
