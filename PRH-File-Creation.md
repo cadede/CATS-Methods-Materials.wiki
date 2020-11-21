@@ -114,4 +114,12 @@ For the pitch and roll, make sure that values average near 0 at the surface. Als
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/SlipOrient%208.jpg)
 
-If you are satisfied with your data, navigate to the command window and lock in your calibrations and move on to the tenth cell and the calculation and processing of swimming speed.
+If you are satisfied with your data, navigate to the command window and lock in your calibrations and move on to the next portion of the prh process.
+
+_**CATSprh Script Cell 10a/b - Calculating Swimming Speed**_
+
+The calculation of swimming speed is split across two cells. The first calculates the speed from the intensity of the flow noise (hydrophone signal) while the second calculates the speed from the intensity of the tag jiggle (small-scale movements in the accelerometer signal). Run these two cells and then move on to the eleventh cell.
+
+_**CATSprh Script Cell 11 - Calibrating Swimming Speed**_
+
+This cell combines and regresses the methods from the previous two cells together and calibrates the swimming speed during each calibration period that was previously defined in the eighth cell. Run this cell and...
