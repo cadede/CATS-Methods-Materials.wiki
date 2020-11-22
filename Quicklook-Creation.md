@@ -15,4 +15,4 @@ The necessary columns (headers) include:
 * _Total Tag On Time HH:MM:SS_ - The total time that the tag spent on the animal (calculated during the prh creation process).
 * _Total Data Time_ - The total data time during the deployment (likely the same as the total time spent on the animal).
 * _Total Video Time_ - The total video time during the deployment. 
-* _Notes_ - Any descriptive/contextual notes about the deployment (e.g. "Tagged with one other whale", "Swam under boat then breached for 10 minutes").
+* _Notes_ - Any descriptive/contextual notes (e.g. "Tagged with one other whale", "Swam under boat then breached for 10 minutes").
