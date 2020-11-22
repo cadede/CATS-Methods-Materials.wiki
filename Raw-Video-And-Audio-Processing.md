@@ -1,8 +1,22 @@
 _**Preparing Audio**_
 
-Depending on the type of the camera used in the tag, there is a possibility that the camera will occasionally skip individual frames or change the frame rate of the video. If this occurs, it can become difficult to accurately line up the videos with the audio taken directly from the hydrophone. A mismatch of even 1-2 seconds over a video can be extremely difficult to fix since there is no reliable way to check which frames have been lost or when the frame rate has been changed. The following steps will use [ffmpeg](https://ffmpeg.org/) to convert the videos to .wav files with more stable audio so that we can perform the initial processing steps with perfectly aligned video and audio. Before you perform this process, we recommend that you watch each of the videos from your deployment and determine when the tag falls off of the animal. Any videos beyond this point should be moved into a separate folder within "raw" named "off whale" or something similar.
+Depending on the type of the camera used in the tag, there is a possibility that the camera will occasionally skip individual frames or change the frame rate of the video. If this occurs, it can become difficult to accurately line up the videos with the audio taken directly from the hydrophone. A mismatch of even 1-2 seconds over a video can be extremely difficult to fix since there is no reliable way to check which frames have been lost or when the frame rate has been changed. The following steps will use ffmpeg to convert the videos to .wav files with more stable audio so that we can perform the initial processing steps with perfectly aligned video and audio. Before you perform this process, we recommend that you watch each of the videos from your deployment and determine when the tag falls off of the animal. Any videos beyond this point should be moved into a separate folder within "raw" named "off whale" or something similar.
 
-Download ffmpeg and open up the command line prompt (type command prompt into the Start menu). For the following lines of code, assume that "deploy_filepath" refers to the filepath of the deployment folder. An example of a "deploy_filepath" would be "C:\Users\William Gough\Desktop\mn190720-55". Your first step will be to set the filepath one level deeper to the "raw" folder using the following line of code:
+Download ffmpeg by following this [link](https://ffmpeg.org/) and clicking the green "Download" button, then navigate over the blue button with the windows logo and click the link below named "Windows builds from gyan.dev" (see figure below).
+
+*Add ffmpeg 1*
+
+On the newly opened page, navigate down to the segment titled "release" and choose one of the options (see figure below). Typically, we choose a release build (more stable) in a ".zip" format. Click to download and extract the files from the zip folder once they have been successfully downloaded.
+
+*Add ffmpeg 2*
+
+Look for a "bin" folder within the downloaded file structure. Remove the three ".exe" files from this folder and place them within a folder in a known location on your computer (we typically place them within a folder labeled "ffmpeg" within the "Program Files" folder). In order to be able to access these executable files within the command prompt, you will have to add them to your computer's system environment. To do so, type "path" into your start menu and click "Edit the system environment variables" when it appears. In this menu, click the "Environmental Variables..." button (see figure below).
+
+*Add ffmpeg 3*
+
+
+
+Once you have downloaded ffmpeg, open the command prompt (type command prompt into the Start menu). For the following lines of code, assume that "deploy_filepath" refers to the filepath of the deployment folder. An example of a "deploy_filepath" would be "C:\Users\William Gough\Desktop\mn190720-55". Your first step will be to set the filepath one level deeper to the "raw" folder using the following line of code:
 ```
 cd deploy_filepath\raw
 ```
