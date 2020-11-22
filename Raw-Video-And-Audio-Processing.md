@@ -4,19 +4,27 @@ Depending on the type of the camera used in the tag, there is a possibility that
 
 Download ffmpeg by following this [link](https://ffmpeg.org/) and clicking the green "Download" button, then navigate over the blue button with the windows logo and click the link below named "Windows builds from gyan.dev" (see figure below).
 
-*Add ffmpeg 1*
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/ffmpeg%201.JPG)
 
 On the newly opened page, navigate down to the segment titled "release" and choose one of the options (see figure below). Typically, we choose a release build (more stable) in a ".zip" format. Click to download and extract the files from the zip folder once they have been successfully downloaded.
 
-*Add ffmpeg 2*
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/ffmpeg%202.JPG)
 
-Look for a "bin" folder within the downloaded file structure. Remove the three ".exe" files from this folder and place them within a folder in a known location on your computer (we typically place them within a folder labeled "ffmpeg" within the "Program Files" folder). In order to be able to access these executable files within the command prompt, you will have to add them to your computer's system environment. To do so, type "path" into your start menu and click "Edit the system environment variables" when it appears. In this menu, click the "Environmental Variables..." button (see figure below).
+Move this downloaded folder to a known location on your computer (typically within the "Program Files" folder) and rename it to "ffmpeg". In order to be able to access the ffmpeg executable files within the command prompt, you will have to add them to your computer's system environment. To do so, type "path" into your start menu and click "Edit the system environment variables" when it appears. In this menu, click the "Environmental Variables..." button (see figure below).
 
-*Add ffmpeg 3*
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/ffmpeg%203.JPG)
 
+In this new window, click on the "Path" variable in the lower box ("System variables") and choose to "Edit..." the path. (see figure below).
 
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/ffmpeg%204.JPG)
 
-Once you have downloaded ffmpeg, open the command prompt (type command prompt into the Start menu). For the following lines of code, assume that "deploy_filepath" refers to the filepath of the deployment folder. An example of a "deploy_filepath" would be "C:\Users\William Gough\Desktop\mn190720-55". Your first step will be to set the filepath one level deeper to the "raw" folder using the following line of code:
+In the "Edit enironmental variable" window, click to add a "New" path, then copy the filepath for your ffmpeg "bin" folder and click the "OK" button in the window and again to exit out of the "Environmental Variables" window (see figure below).
+
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/ffmpeg%205.JPG)
+
+_Note:_ If you are having trouble downloading ffmpeg, this Youtube [video](https://www.youtube.com/watch?v=r1AtmY-RMyQ) should provide a step-by-step tutorial for the process for downloading and path setting.
+
+Once you have downloaded ffmpeg and properly set up your path, open the command prompt (type command prompt into the Start menu). For the following lines of code, assume that "deploy_filepath" refers to the filepath of the deployment folder. An example of a "deploy_filepath" would be "C:\Users\William Gough\Desktop\mn190720-55". Your first step will be to set the filepath one level deeper to the "raw" folder using the following line of code:
 ```
 cd deploy_filepath\raw
 ```
