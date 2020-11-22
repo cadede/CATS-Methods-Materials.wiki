@@ -28,6 +28,14 @@ Once you have downloaded ffmpeg and properly set up your path, open the command 
 ```
 cd deploy_filepath\raw
 ```
+If you need to reset the filepath, use:
+```
+cd\
+```
+If you need to change the drive, type the letter of the desired drive followed by a colon:
+```
+x:
+```
 Once you have set the filepath properly, run the following line of code to use ffmpeg and convert all .mov video files in the current folder (should be "raw") into .wav files. This process should create a new folder called "AudioData" and will not overwrite or remove your existing video files.
 ```
 for %a in (*.mov) DO ffmpeg -i "%a" "AudioData\%~na.wav"
