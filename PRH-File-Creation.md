@@ -122,4 +122,12 @@ The calculation of swimming speed is split across two cells. The first calculate
 
 _**CATSprh Script Cell 11 - Calibrating Swimming Speed**_
 
-This cell combines and regresses the methods from the previous two cells together and calibrates the swimming speed during each calibration period that was previously defined in the eighth cell. Run this cell and...
+This cell combines and regresses the methods from the previous two cells together and calibrates the swimming speed during each calibration period that was previously defined in the eighth cell. Run this cell and a graph will appear with four subplots (see figure below). These subplots display regressions of speed (m/s) against amplitude (dB) for speed measurements and are color coded based on specific variables: roll rate, absolute pitch, depth, and calibration period.
+
+**Add Speed 2**
+
+Your goal is to threshold the data and create a strong regression while removing as few datapoints as possible. In order to set thresholds, click on the color bar next to each of the first three subplots (do not click on the color bar for the calibration period subplot). The absolute pitch and depth usually have the strongest relationships with speed, so focus your efforts on those subplots. Speed calculations use the orientation-corrected depth rate (OCDR) as a validation, so setting a higher threshold will typically result in more accurate data. If it is possible for your data, set a threshold of 60° or above. For the depth, lower and upper thresholds can be set by left or right clicking, respectively. Many behaviors and swimming speeds occur within specific depth ranges, so thresholding within or without those ranges can give a tighter regression. The figure below shows the four subplots with thresholds set.
+
+**Add Speed 3**
+
+Once you have locked in your thresholds, a graph will appear that show the depth and speed measurements as well as regressions for the tag jiggle and flow noise speed calculation methods. 
