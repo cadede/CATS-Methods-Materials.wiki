@@ -32,7 +32,7 @@ If you need to reset the filepath, use:
 ```
 cd\
 ```
-If you need to change the drive, type the letter of the desired drive followed by a colon:
+If you need to change the drive, type the letter of the desired drive (e.g. x) followed by a colon:
 ```
 x:
 ```
