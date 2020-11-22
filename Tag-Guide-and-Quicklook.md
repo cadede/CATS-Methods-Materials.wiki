@@ -26,15 +26,15 @@ Other (optional) columns related to data ownership or data/video auditing could 
 * _Biopsy_ - Yes/No if there was a biopsy sample taken from the tagged animal.
 * _Pregnant_ - Yes/No if the tagged animal was known to be pregnant.
 * _Tag Type_ - The specific model of tag used for the deployment (e.g. Wireless, 2K, 4K).
-* _Primary Camera View_ - The primary view from the tag camera throughout the deployment (e.g. Forward Left, Right Dorsal, Toward Tail).
+* _Primary Camera View_ - The primary view from the tag camera throughout the deployment (e.g. Forward Left, Right Dorsal).
 * _Feed_ - Yes/No if the tagged animal is foraging during the deployment period.
 * _Prey_ - The type of prey being eaten by a foraging animal (e.g. Krill, Anchovies, Sand Lance, Milk).
 * _Calls_ - Yes/No if the there are audible calls in the data.
 * _Other Whales_ - Yes/No if other whales are visible on the video.
 * _Breaches_ - Yes/No if the animal breaches during the deployment.
 * _Flukes_ - Yes/No if flukes are visible from the tagged animal or other animals.
-* _Short Description_ - A short overview of the deployment (e.g. "Bubble nets, lots of whales", "Dolphins bow-riding, fast pursuit")
-* _Location_ - The specific geographic area where the tag was deployed (e.g. "Santa Barbara Channel, "Andvord Bay", "In the Icefjord near Qulusuk")
+* _Short Description_ - A short overview of the deployment (e.g. "Bubble nets, lots of whales", "Dolphins bow-riding")
+* _Location_ - The specific geographic area where the tag was deployed (e.g. "Santa Barbara Channel, "Andvord Bay")
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%207%20-%20Quicklook%20and%20Tag%20Guide/Tag%20Guide%202.JPG)
 
