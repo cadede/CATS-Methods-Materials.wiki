@@ -5,7 +5,7 @@ The tag guide is a ".xls" file that includes extensive metadata pertaining to ea
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%207%20-%20Quicklook%20and%20Tag%20Guide/Tag%20Guide%201.JPG)
 
 The necessary columns (headers) include:
-* _ID_ - The specific identifier for a tag deployment given as the species (e.g. mn - humpback, bb - minke), date (DDMMYY), and tag number.
+* _ID_ - The specific identifier for a tag deployment (species, date, and tag number).
 * _Animal ID_ - The given name or identifying number for a specific animal.
 * _Tag_On_ - The date and time that the tag was deployed onto an animal.
 * _Tag_Off_ - The data and time that the tag was deployed onto an animal.
