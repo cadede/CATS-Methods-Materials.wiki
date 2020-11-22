@@ -2,7 +2,7 @@ _**Tag Guide**_
 
 The tag guide is a ".xls" file that includes extensive metadata pertaining to each tag deployment (see figure below). Much of this data can be added/removed/changed based on the specific needs of the user, but there are a number of columns (denoted by specific column headers) that are used in the creation of the quicklook file. All date/time combinations use the format MM/DD/YY HH:MM:SS and a 24-hour day. All latitude and longitude positions are given in decimal degrees.
 
-**Add Tag Guide 1**
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%207%20-%20Quicklook%20and%20Tag%20Guide/Tag%20Guide%201.JPG)
 
 The necessary columns (headers) include:
 * _Animal ID_ - The given name or identifying number for a specific animal.
@@ -26,4 +26,15 @@ Other (optional) columns related to data ownership or data/video auditing could 
 * _Pregnant_ - Yes/No if the tagged animal was known to be pregnant.
 * _Tag Type_ - The specific model of tag used for the deployment (e.g. Wireless, 2K, 4K).
 * _Primary Camera View_ - The primary view from the tag camera throughout the deployment (e.g. Forward Left, Right Dorsal, Toward Tail).
+* _Feed_ - Yes/No if the tagged animal is foraging during the deployment period.
+* _Prey_ - The type of prey being eaten by a foraging animal (e.g. Krill, Anchovies, Sand Lance, Milk).
+* _Calls_ - Yes/No if the there are audible calls in the data.
+* _Other Whales_ - Yes/No if other whales are visible on the video.
+* _Breaches_ - Yes/No if the animal breaches during the deployment.
+* _Flukes_ - Yes/No if flukes are visible from the tagged animal or other animals.
+* _Short Description_ - A short overview of the deployment (e.g. "Bubble nets, lots of whales", "Dolphins bow-riding, fast pursuit")
+* _Location_ - The specific geographic area where the tag was deployed (e.g. "Santa Barbara Channel, "Andvord Bay", "In the Icefjord near Qulusuk")
 
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%207%20-%20Quicklook%20and%20Tag%20Guide/Tag%20Guide%202.JPG)
+
+_**Creating Quicklook File**_
