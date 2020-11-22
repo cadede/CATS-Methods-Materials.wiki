@@ -5,6 +5,7 @@ The tag guide is a ".xls" file that includes extensive metadata pertaining to ea
 **Add Tag Guide 1**
 
 The necessary columns (headers) include:
+* _Animal ID_ - The given name or identifying number for a specific animal.
 * _Tag_On_ - The date and time that the tag was deployed onto an animal.
 * _Tag_Off_ - The data and time that the tag was deployed onto an animal.
 * _Lat_On_ - The latitude position where the tag was deployed onto an animal.
@@ -16,3 +17,13 @@ The necessary columns (headers) include:
 * _Total Data Time_ - The total data time during the deployment (likely the same as the total time spent on the animal).
 * _Total Video Time_ - The total video time during the deployment. 
 * _Notes_ - Any descriptive/contextual notes (e.g. "Tagged with one other whale", "Swam under boat then breached for 10 minutes").
+
+Other (optional) columns related to data ownership or data/video auditing could include:
+* _Study_Area_ - The general location of the deployment (e.g. Antarctic, Monterey, South Africa).
+* _Project_ - The project name or funding source (e.g. NSF, LTER).
+* _Drone_ - The animal's body length measured from a UAV drone.
+* _Biopsy_ - Yes/No if there was a biopsy sample taken from the tagged animal.
+* _Pregnant_ - Yes/No if the tagged animal was known to be pregnant.
+* _Tag Type_ - The specific model of tag used for the deployment (e.g. Wireless, 2K, 4K).
+* _Primary Camera View_ - The primary view from the tag camera throughout the deployment (e.g. Forward Left, Right Dorsal, Toward Tail).
+
