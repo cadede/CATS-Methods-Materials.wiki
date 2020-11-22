@@ -39,3 +39,4 @@ Other (optional) columns related to data ownership or data/video auditing could 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%207%20-%20Quicklook%20and%20Tag%20Guide/Tag%20Guide%202.JPG)
 
 _**Creating Quicklook File**_
+
