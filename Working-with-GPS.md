@@ -29,7 +29,7 @@ Once you have locked in your changes and selections on these screens, another gr
 
 At this point, the cell will ask you to find and load the "UTC location spreadsheet", a reference ".xls" file that includes the UTC time offset and latitude/longitude positions for multiple global locations (see figure below).
 
-![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%206%20-%20GPS%20and%20Pseudotrack/GPS%206.jpg)
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%206%20-%20GPS%20and%20Pseudotrack/GPS%206.JPG)
 
 Once you have loaded this file and the cell has finished running, continue and run the following cell to save your pseudo-track and related files. This cell will produce a graph of multiple prh variables: depth, pitch, roll, heading, and speed (see figure below).
 
