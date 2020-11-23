@@ -4,7 +4,7 @@ The following is a suggested file structure that will allow you to make a quickl
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%207%20-%20Quicklook%20and%20Tag%20Guide/File%20Struct%201.JPG)
 
-Within the "tag_data_raw" folder, create a folder for each tagging location (e.g. Alaska, Falklands, Hawaii) and within each location folder, create a folder for each year. So the file path for a raw tag deployment might be _"F:\CATS\tag_data_raw\Alaska\2019\mn190720-55"_. Within the "tag_data" folder, create a folder for each deployment that has the location in the file name, so a the file path looks like _"F:\CATS\tag_data\mn190720-55 (SE Alaska)"_. Place the finished prh file and any other files created by the CATSprh script into this folder (see figure below).
+Within the "tag_data_raw" folder, create a folder for each tagging location (e.g. Alaska, Falklands, Hawaii) and within each location folder, create a folder for each year. So the file path for a raw tag deployment might be: _"F:\CATS\tag_data_raw\Alaska\2019\mn190720-55"_. Within the "tag_data" folder, create a folder for each deployment that has the location in the file name, so a potential file path looks like: _"F:\CATS\tag_data\mn190720-55 (SE Alaska)"_. Place the finished prh file and any other files created by the CATSprh script into this folder (see figure below).
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%207%20-%20Quicklook%20and%20Tag%20Guide/File%20Struct%202.JPG)
 
