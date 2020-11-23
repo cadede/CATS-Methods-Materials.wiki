@@ -1,6 +1,6 @@
 _**Creating Position File**_
 
-(_Disclaimer:_ There are many different methods for working with GPS data. The process described in this tutorial relates to the most common format used by the CATS tags, but that format could change in future tag versions. Regardless of your GPS data format, or even if you do not have any GPS datapoints, be sure to work through this process and run the described CATSprh script cells as they create the pseudotrack of the animal's movement and allow for subsequent creation of the quicklook file.)
+(_Disclaimer:_ There are many different methods for working with GPS data. The process described in this tutorial relates to the most common format used by the CATS tags, but that format could change in future tag versions. Regardless of your GPS data format, or even if you do not have any GPS datapoints, be sure to work through this process and run the described CATSprh script cells as they create the pseudo-track of the animal's movement and allow for subsequent creation of the quicklook file.)
 
   
 The first step in the GPS processing and pseudo-track creation is to pull the GPS positions from the tag data into a separate ".pos" file. In order to do this, you must navigate to the "ublox_convert.exe" application file (contained within the "CATS Tools" folder) and run it to open the UI (see figure below).
