@@ -1,4 +1,4 @@
-_**Direct Download**_
+_**Direct Data Download**_
 
 From the main page of the Github repository, navigate to the green "Code" button (see figure below) and click it to bring up a menu with a few options for how to download the data in the repository (the CATS toolkit). You can: 1) choose to download directly as a .zip file or 2) download through Github Desktop (detailed in next section)
 
