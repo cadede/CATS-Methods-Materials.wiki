@@ -1,6 +1,6 @@
 Welcome to the CATS-Methods-Materials wiki!
 
-**If you are new to Github or Github Desktop, the "Introduction to Github" page will help you get started with downloading the data in this repository.**
+**If you are new to Github or Github Desktop, the "Downloading Toolkit With Github" page will help you get started with downloading the data in this repository.**
 
 This wiki is designed to give users an understanding of the processes required to take raw sensor data from a CATS tag (or similar multi-sensor biologging device) and turn it into a calibrated and workeable data packet that can be freely used for subsequent analyses.
 
