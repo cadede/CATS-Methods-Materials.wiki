@@ -1,5 +1,6 @@
-# Menu
 * [Home][Home]
+
+# Introductions
 * [Setting Up Tag And User Interface][TagAndUI]
 * [User manual][Calibration]
 
