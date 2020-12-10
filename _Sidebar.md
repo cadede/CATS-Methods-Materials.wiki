@@ -8,7 +8,7 @@
 # Processing CATS Data
 * [Importing CATS Data][ImportCATS]
 * [Raw Video/Audio Processing][VidAudio]
-* [PRH File Creation][PRHCreation]
+* [**PRH File Creation**][PRHCreation]
 * [Working with GPS][GPSMethod]
 * [Quicklook][QL]
 # Extras
