@@ -1,5 +1,3 @@
-_**Creating Quicklook File**_
-
 The quicklook file is a single ".jpg" that includes a snapshot of the data and metadata from a single tag deployment (see figure below).
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%207%20-%20Quicklook%20and%20Tag%20Guide/Quicklook.jpg)
