@@ -8,6 +8,9 @@
 # Processing CATS Data
 * [Importing CATS Data][ImportCATS]
 * [Raw Video/Audio Processing][VidAudio]
+* [PRH File Creation][PRHCreation]
+* [Working with GPS][GPSMethod]
+* [Tag Guide and Quicklook][TagGuideQL]
 
 [Home]: https://github.com/wgough/CATS-Methods-Materials/wiki
 [FileStruct]: https://github.com/wgough/CATS-Methods-Materials/wiki/Introduction-to-File-Structure
