@@ -11,6 +11,8 @@
 * [PRH File Creation][PRHCreation]
 * [Working with GPS][GPSMethod]
 * [Tag Guide and Quicklook][TagGuideQL]
+# Extras
+* [Spot Tag Setup][SPOT]
 
 [Home]: https://github.com/wgough/CATS-Methods-Materials/wiki
 [FileStruct]: https://github.com/wgough/CATS-Methods-Materials/wiki/Introduction-to-File-Structure
