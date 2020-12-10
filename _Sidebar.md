@@ -2,7 +2,7 @@
 * [Home][Home]
 * [Downloading Toolkit with Github][Github]
 * [Introduction to File Structures][FileStruct]
-# Working With CATS Tags
+# Preparing CATS Tag
 * [Setting Up Tag And User Interface][TagAndUI]
 * [Calibrating CATS Tag][Calibration]
 # Initial Processing Steps
