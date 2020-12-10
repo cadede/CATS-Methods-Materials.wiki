@@ -1,7 +1,7 @@
 # General Introductions
 * [Home][Home]
-* [Introduction to File Structures][FileStruct]
 * [Downloading Toolkit with Github][Github]
+* [Introduction to File Structures][FileStruct]
 # Working With CATS Tags
 * [Setting Up Tag And User Interface][TagAndUI]
 * [Calibrating CATS Tag][Calibration]
@@ -15,8 +15,8 @@
 * [Spot Tag Setup][SPOT]
 
 [Home]: https://github.com/wgough/CATS-Methods-Materials/wiki
-[FileStruct]: https://github.com/wgough/CATS-Methods-Materials/wiki/Introduction-to-File-Structure
 [Github]: https://github.com/wgough/CATS-Methods-Materials/wiki/Downloading-Toolkit-With-Github
+[FileStruct]: https://github.com/wgough/CATS-Methods-Materials/wiki/Introduction-to-File-Structure
 [TagAndUI]: https://github.com/wgough/CATS-Methods-Materials/wiki/Setting-Up-Tag-and-User-Interface
 [Calibration]: https://github.com/wgough/CATS-Methods-Materials/wiki/Calibrating-The-Tag
 [SPOT]: https://github.com/wgough/CATS-Methods-Materials/wiki/SPOT-Tag-Setup
