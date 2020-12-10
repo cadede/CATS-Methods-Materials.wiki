@@ -3,8 +3,8 @@
 * [Introduction to File Structures][FileStruct]
 * [Working with Github][Github]
 # Working With CATS Tags
-* [Setting Up Tag And User Interface][TagAndUI]
-* [User manual][Calibration]
+* [Introduction To CATS Tag And User Interface][TagAndUI]
+* [Calibrating CATS Tag][Calibration]
 
 [Home]: https://github.com/wgough/CATS-Methods-Materials/wiki
 [FileStruct]: https://github.com/wgough/CATS-Methods-Materials/wiki/Introduction-to-File-Structure
