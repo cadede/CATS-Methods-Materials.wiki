@@ -5,7 +5,7 @@
 # Working With CATS Tags
 * [Setting Up Tag And User Interface][TagAndUI]
 * [Calibrating CATS Tag][Calibration]
-# Initial CATS Data Steps
+# Initial Processing Steps
 * [Importing CATS Data][ImportCATS]
 * [Raw Video/Audio Processing][VidAudio]
 # Creating PRH File
