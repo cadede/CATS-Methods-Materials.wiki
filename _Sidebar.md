@@ -5,10 +5,11 @@
 # Working With CATS Tags
 * [Setting Up Tag And User Interface][TagAndUI]
 * [Calibrating CATS Tag][Calibration]
-# Processing CATS Data
+# Initial CATS Data Steps
 * [Importing CATS Data][ImportCATS]
 * [Raw Video/Audio Processing][VidAudio]
-* [_**PRH File Creation**_][PRHCreation]
+# Creating PRH File
+* [PRH File Creation][PRHCreation]
 * [Working with GPS][GPSMethod]
 * [Quicklook][QL]
 # Extras
