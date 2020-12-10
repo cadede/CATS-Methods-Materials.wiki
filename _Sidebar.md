@@ -10,9 +10,10 @@
 * [Raw Video/Audio Processing][VidAudio]
 * [PRH File Creation][PRHCreation]
 * [Working with GPS][GPSMethod]
-* [Tag Guide and Quicklook][TagGuideQL]
+* [Quicklook][QL]
 # Extras
 * [Spot Tag Setup][SPOT]
+* [Tag Guide][TagGuide]
 
 [Home]: https://github.com/wgough/CATS-Methods-Materials/wiki
 [Github]: https://github.com/wgough/CATS-Methods-Materials/wiki/Downloading-Toolkit-With-Github
@@ -24,4 +25,5 @@
 [VidAudio]: https://github.com/wgough/CATS-Methods-Materials/wiki/Raw-Video-And-Audio-Processing
 [PRHCreation]: https://github.com/wgough/CATS-Methods-Materials/wiki/PRH-File-Creation
 [GPSMethod]: https://github.com/wgough/CATS-Methods-Materials/wiki/Working-with-GPS
-[TagGuideQL]: https://github.com/wgough/CATS-Methods-Materials/wiki/Tag-Guide-and-Quicklook
+[QL]: https://github.com/wgough/CATS-Methods-Materials/wiki/Quicklook
+[TagGuide]: https://github.com/wgough/CATS-Methods-Materials/wiki/Tag-Guide
