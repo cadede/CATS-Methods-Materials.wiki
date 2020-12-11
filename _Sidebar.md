@@ -20,7 +20,7 @@
 [Github]: https://github.com/wgough/CATS-Methods-Materials/wiki/Downloading-Toolkit-With-Github
 [FileStruct]: https://github.com/wgough/CATS-Methods-Materials/wiki/Introduction-to-File-Structure
 [TagAndUI]: https://github.com/wgough/CATS-Methods-Materials/wiki/Setting-Up-Tag-and-User-Interface
-[Calibration]: https://github.com/wgough/CATS-Methods-Materials/wiki/Calibrating-The-Tag
+[Calibration]: https://github.com/wgough/CATS-Methods-Materials/wiki/Calibrating-CATS-Tag
 [SPOT]: https://github.com/wgough/CATS-Methods-Materials/wiki/SPOT-Tag-Setup
 [ImportCATS]: https://github.com/wgough/CATS-Methods-Materials/wiki/Importing-CATS-Data
 [VidAudio]: https://github.com/wgough/CATS-Methods-Materials/wiki/Raw-Video-And-Audio-Processing
