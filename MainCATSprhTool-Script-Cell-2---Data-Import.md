@@ -13,6 +13,6 @@ If your deployment has videos, you can run this after processing the video data 
 
 _Note:_ You will have an opportunity to add/remove/change your tag slip positions later on in the prh creation process, so do not worry if you miss a tag slip during this step.
 
-Once you have created the "header" file, run the second cell of the "MainCATSprhTool" script and it will request the ".mat" file from the data importation process and the "header" file that you just created. This cell should finish quickly and allow you to move on to the third cell.
+Once you have created the "header" file, run this cell and it will request the ".mat" file from the data importation process and the "header" file that you just created. This cell should finish quickly and allow you to move on to the next cell. It will also create an "...INFO.mat" file which will save all relevant variables and processing data and allow you to return to a later point in the prh creation process if you have to quit or restart for any reason.
 
-_Note:_ This cell will also create an "...INFO.mat" file which will save all relevant variables and processing data and allow you to return to a later point in the prh creation process if you have to quit or restart for any reason.
+In the you have to close Matlab and/or restart the prh processing partway through, you will run this cell (Cell 2) again and it will import the data and INFO file and indicate how far you are into the PRH process: "_Prhfile created through step number # (can start at subsequent step)._" You can then move forward to the subsequent step mentioned and keep processing from there.
