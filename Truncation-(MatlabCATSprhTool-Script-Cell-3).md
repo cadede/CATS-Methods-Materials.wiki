@@ -1,0 +1,19 @@
+**_Imports:_** 
+1) Data file (".mat") created by the "importCATSdata" script with variables: _Adata_, _Atime_, _data_
+2) Calibration file (".mat") created in by the "calibateCATS" script
+2) Variable outputs from previous cell.
+
+**_Outputs:_**
+1) Added variables to the INFO (".mat") file: _CellNum_(updated to the most recent cell worked on - 3 in this case), _CAL_(calibration data), _df_, _ofs_, _Afs_
+
+**_Tutorial:_** 
+ 
+This cell will truncate the data in order to lower the file size and remove unnecessary segments (e.g. if the tag was turned/left on for a long period on the boat before/after the deployment). Run this cell and the following graph will appear with the depth and accelerometer data plotted. The data within the yellow box will be included and any white portions will be removed. If you are satisfied with the automatically generated period (some short amount of extra data is fine on both ends of the deployment), press enter twice to lock in your selection. If you would like to change the selection, follow the on-screen prompts (press enter, then press either the 1 or 2 keys to change the start or end of the selection, respectively.
+
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/Truncation%201.jpg)
+
+Once you have locked in your selection, another graph will appear showing the new, truncated depth trace (shown below) and the command window will display the new "data start" and "data end" dates/times. You will also be asked to provide the calibration file for the tag being used. This will be important for later processing steps.
+
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/Truncation%202%20Output.jpg)
+
+Check both the graphical and text outputs and make sure that they align with your expectations and haven't truncated anything important from the time period on the whale. Once you are satisfied, move on to the fourth cell.
