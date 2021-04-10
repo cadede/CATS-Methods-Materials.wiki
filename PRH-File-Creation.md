@@ -4,6 +4,8 @@ Once you have completed the video processing step (or if your deployment does no
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/Header%20File.JPG)
 
+_Note:_ You will have an opportunity to add/remove/change your tag slip positions later on in the prh creation process, so do not worry if you miss a tag slip during this step.
+
 Once you have created the "header" file, run the second cell of the "MainCATSprhTool" script and it will request the ".mat" file from the data importation process and the "header" file that you just created. This cell should finish quickly and allow you to move on to the third cell.
 
 _**MainCATSprhTool Script Cell 3 - Truncation**_
