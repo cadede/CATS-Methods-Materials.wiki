@@ -1,0 +1,26 @@
+**_Imports:_** 
+1) Data file (".mat") created by the "importCATSdata" script with variables: _Adata_, _Atime_, _data_
+2) Variable outputs from previous cell
+
+**_Outputs:_**
+1) Added variables to the INFO (".mat") file: _CellNum_ (updated), _tagon_, _nopress_
+
+**_Tutorial:_** 
+
+This cell will allow you to choose the exact moments when the tag is deployed (tag on) and when the tag falls off of the animal (tag off). Run the cell and a graph will appear that looks similar to the previous graph in the third cell (choosing your truncation period) with the depth and acceleration plotted (see figure below). This time, however, the overlaid yellow box denotes the time that the tag is on the whale. 
+
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/TagOnOff%201.jpg)
+
+Zoom in to the edges of the box (right clicking with the mouse will zoom) and left click to change the boundaries. For the starting boundary, you will typically be looking near for a large acceleration spike that directly proceeds a change in the overall magnitude and visual shape of the accelerometer signal (see figure below).
+
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/TagOnOff%202.jpg)
+
+For the ending boundary, you will typically be looking for a similarly large acceleration spike (and change in the magnitude/shape of the acceleromater signal) that corresponds to a shift in the depth trace from curving to a straight upward trend (if the tag fell off at depth and is floating towards the surface) or a period of zero depth (if the tag fell off at the surface or during a breach). See the figure below for an example of this ending boundary.
+
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/TagOnOff%203.jpg)
+
+Once you have chosen your boundaries, press enter to lock in your selection. The command window will now display the "Tagon" and "Tagoff" date/times as well as the the total "Cam(era) Time" and "Aud(io) Time" (see figure below).
+
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/TagOnOff%204.JPG)
+
+If you are satisfied with your boundaries and text output, move on to the sixth cell.
