@@ -8,6 +8,8 @@ _Note:_ You will have an opportunity to add/remove/change your tag slip position
 
 Once you have created the "header" file, run the second cell of the "MainCATSprhTool" script and it will request the ".mat" file from the data importation process and the "header" file that you just created. This cell should finish quickly and allow you to move on to the third cell.
 
+_Note:_ This cell will also create an "...INFO.mat" file which will save all relevant variables and processing data and allow you to return to a later point in the prh creation process if you have to quit or restart for any reason.
+
 _**MainCATSprhTool Script Cell 3 - Truncation**_
 
 This cell will truncate the data in order to lower the file size and remove unnecessary segments (e.g. if the tag was turned/left on for a long period on the boat before/after the deployment). Run this cell and the following graph will appear with the depth and accelerometer data plotted. The data within the yellow box will be included and any white portions will be removed. If you are satisfied with the automatically generated period (some short amount of extra data is fine on both ends of the deployment), press enter twice to lock in your selection. If you would like to change the selection, follow the on-screen prompts (press enter, then press either the 1 or 2 keys to change the start or end of the selection, respectively.
@@ -19,8 +21,6 @@ Once you have locked in your selection, another graph will appear showing the ne
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/Truncation%202%20Output.jpg)
 
 Check both the graphical and text outputs and make sure that they align with your expectations and haven't truncated anything important from the time period on the whale. Once you are satisfied, move on to the fourth cell.
-
-_Note:_ This cell will also create an "...INFO.mat" file which will save all relevant variables and processing data and allow you to return to a later point in the prh creation process if you have to quit or restart for any reason.
 
 _**MainCATSprhTool Script Cell 4 - Syncing Video and Data**_
 
