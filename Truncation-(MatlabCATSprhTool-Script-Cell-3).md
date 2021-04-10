@@ -4,7 +4,7 @@
 2) Variable outputs from previous cell.
 
 **_Outputs:_**
-1) Added variables to the INFO (".mat") file: _CellNum_(updated to the most recent cell worked on - 3 in this case), _CAL_(calibration data), _df_, _ofs_, _Afs_
+1) Added variables to the INFO (".mat") file: _CellNum_ (updated to the most recent cell worked on - 3 in this case), _CAL_ (calibration data), _df_, _ofs_, _Afs_
 
 **_Tutorial:_** 
  
