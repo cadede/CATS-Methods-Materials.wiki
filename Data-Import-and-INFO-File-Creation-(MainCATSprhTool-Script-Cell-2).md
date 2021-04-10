@@ -5,9 +5,9 @@
 **_Outputs:_**
 1) Metadata "INFO" file (".mat") with variable: _CellNum_
 2) _filename_ and _fileloc_ variables with the location of the data file (".mat")
-3) A _decfac_ variable with the decimation factor of the data
-4) A _headers_ variable with a fully imported version of your "header" file
-5) A _tagnum_ variable with the tag number
+3) _decfac_ variable with the decimation factor of the data
+4) _headers_ variable with a fully imported version of your "header" file
+5) _tagnum_ variable with the tag number
 
 **_Tutorial:_** 
  
