@@ -4,7 +4,7 @@
 3) Variable outputs from previous cell
 
 **_Outputs:_**
-1) Added/saved variables to the INFO (".mat") file: _CellNum_, _CAL_, _df_, _ofs_, _Afs_
+1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, _CAL_, _df_, _ofs_, _Afs_
 2) Truncated data file (".mat")
 3) _CellNum_ variable updated with the last cell completed in the PRH creation process
 4) _CAL_ variable with calibration information from the provided calibration file (".mat").
