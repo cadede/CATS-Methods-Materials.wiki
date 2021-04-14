@@ -1,11 +1,12 @@
 **_Imports:_** 
 1) Data file (".mat") created by the "importCATSdata" script with variables: _Adata_, _Atime_, _data_
 2) Calibration file (".mat") created in by the "calibateCATS" script
-2) Variable outputs from previous cell
+3) Variable outputs from previous cell
 
 **_Outputs:_**
 1) Added variables to the INFO (".mat") file: _CellNum_ (updated), _CAL_ (calibration data), _df_, _ofs_, _Afs_
-1) Truncated data file (".mat") 
+2) Truncated data file (".mat")
+3) Sample rate structure variable (_Hzs_) and individual sample rate variables: _accHz_, _GPSHz_, _gyrHz_, _IHz_, _magHz_, _pHz_, _T1Hz_, _THz_
 
 **_Tutorial:_** 
  
