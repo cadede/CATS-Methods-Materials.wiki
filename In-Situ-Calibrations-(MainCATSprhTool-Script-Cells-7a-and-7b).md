@@ -3,7 +3,13 @@
 2) Variable outputs from previous cell
 
 **_Outputs:_**
-1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, 
+1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_,
+2) _Acal_ variable structure with accelerometer calibration metadata
+3) _At_bench_ variable with accelerometer data calibated with the bench calibration 
+4) _At_mag_ variable with accelerometer data calibrated with the spherical calibration
+5) _Mcal_ variable structure with magnetometer calibration metadata
+6) _Mt_ variable with a calibrated and decimated version of the magnetometer data
+7) _Mt_mag_ variable with magnetometer data calibrated with the spherical calibration
 
 **_Tutorial:_** 
 
