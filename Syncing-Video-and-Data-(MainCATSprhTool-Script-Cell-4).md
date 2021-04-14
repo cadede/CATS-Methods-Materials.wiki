@@ -12,10 +12,11 @@
 6) _GPS_ variable with preliminary GPS locations
 7) _whaleName_ variable with the tagged animal's identifying name
 8) _DNorig_ variable with timestamps for the truncated data
-9) _vidDN_ variable with the start timestamps for each video in the dataset
-10) _vidDurs_ variable with the durations for each video in the dataset
-11) _timedif_ variable with the offset between the tag time and the actual location time (should be zero)
-12) _nocam_ variable that determines if there is camera data in the dataset
+9) _viddata_ variable structure with metadata about camera data
+10) _vidDN_ variable with the start timestamps for each video in the dataset
+11) _vidDurs_ variable with the durations for each video in the dataset
+12) _timedif_ variable with the offset between the tag time and the actual location time (should be zero)
+13) _nocam_ variable that determines if there is camera data in the dataset
 
 **_Tutorial:_** 
 
