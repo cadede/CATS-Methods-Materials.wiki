@@ -4,7 +4,7 @@
 2) Variable outputs from previous cell
 
 **_Outputs:_**
-1) Added variables to the INFO (".mat") file: _CellNum_, _camon_, _audon_, _tagslip_, _GPS_, _whaleName_, _tagnum_, _DNorig_, _vidDN_, vidDurs_, _timedif_, _nocam_
+1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, _camon_, _audon_, _tagslip_, _GPS_, _whaleName_, _tagnum_, _DNorig_, _vidDN_, vidDurs_, _timedif_, _nocam_
 2) _CellNum_ variable updated with the last cell completed in the PRH creation process
 3) _camon_ variable with data for when the camera is on and off
 4) _audon_ variable with data for when the audio is on and off
