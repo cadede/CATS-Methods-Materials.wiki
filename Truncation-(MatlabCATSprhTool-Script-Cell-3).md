@@ -6,7 +6,6 @@
 **_Outputs:_**
 1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, _CAL_, _df_, _ofs_, _Afs_
 2) Truncated data file (".mat")
-3) _CellNum_ variable updated with the last cell completed in the PRH creation process
 4) _CAL_ variable with calibration information from the provided calibration file (".mat").
 5) _df_, _ofs_, and _Afs_ variables with sample rates for the truncated, original, and accelerometer data
 6) __Hzs_ variable with sample rate metadata and individual sample rate variables: _accHz_, _GPSHz_, _gyrHz_, _IHz_, _magHz_, _pHz_, _T1Hz_, _THz_
