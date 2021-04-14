@@ -3,7 +3,7 @@
 2) Variable outputs from previous cell
 
 **_Outputs:_**
-1) Added variables to the INFO (".mat") file: _CellNum_ (updated), _tagon_, _nopress_
+1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_ (updated), _tagon_, _nopress_
 2) _CellNum variable updated with the last cell completed in the PRH creation process
 3) _tagon_ variable with data for when the tag was attached to the animal
 4) _nopress_ variable that determines if there is pressure (depth) data in the dataset
