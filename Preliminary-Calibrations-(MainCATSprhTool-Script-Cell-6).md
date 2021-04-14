@@ -4,16 +4,16 @@
 
 **_Outputs:_**
 1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, _DN_, _fs_, _ofs_, _CAL_, _camondec_, _tagondec_, _audondec_, _tagslipdec_, _Temp_, _Light_, _inc_, _dec_, _b_
-3) _DN_ variable with timestamps for the truncated data
-4) _camondec_ variable with a decimated version of the camera data
-5) _tagondec_ variable with a decimated version of the tag on/off data
-6) _audondec_ variable with a decimated version of the audio data
-7) _tagslipdec_ variable with a decimated version of the tag slip data
-8) _Temp_ variable with the temperature data from the tag
-9) _Light_ variable with the light sensing data from the tag
-10) _inc_ variable with the inclination factor for the tagging time/date/location
-11) _dec_ variable with the declination factor for the tagging time/date/location
-12) _b_ variable with the total field strength for the tagging time/date/location
+2) _DN_ variable with timestamps for the truncated data
+3) _camondec_ variable with a decimated version of the camera data
+4) _tagondec_ variable with a decimated version of the tag on/off data
+5) _audondec_ variable with a decimated version of the audio data
+6) _tagslipdec_ variable with a decimated version of the tag slip data
+7) _Temp_ variable with the temperature data from the tag
+8) _Light_ variable with the light sensing data from the tag
+9) _inc_ variable with the inclination factor for the tagging time/date/location
+10) _dec_ variable with the declination factor for the tagging time/date/location
+11) _b_ variable with the total field strength for the tagging time/date/location
 
 **_Tutorial:_** 
 
