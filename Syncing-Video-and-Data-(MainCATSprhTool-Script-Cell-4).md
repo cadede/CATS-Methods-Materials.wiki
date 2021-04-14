@@ -17,6 +17,7 @@
 11) _vidDurs_ variable with the durations for each video in the dataset
 12) _timedif_ variable with the offset between the tag time and the actual location time (should be zero)
 13) _nocam_ variable that determines if there is camera data in the dataset
+14) _synchusingvidtimestamps_ variable that determines how the inertial data was synced with camera data
 
 **_Tutorial:_** 
 
