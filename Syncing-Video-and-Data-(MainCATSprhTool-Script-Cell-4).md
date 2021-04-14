@@ -11,7 +11,7 @@
 5) _tagslip_ variable with tag slip data positions
 6) _GPS_ variable with preliminary GPS locations
 7) _whaleName_ variable with the tagged animal's identifying name
-8) _DNorig_ variable with timestamps for the truncated data
+8) _DNorig_ variable with timestamps for the orignal data
 9) _viddata_ variable structure with metadata about camera data
 10) _vidDN_ variable with the start timestamps for each video in the dataset
 11) _vidDurs_ variable with the durations for each video in the dataset
