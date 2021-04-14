@@ -7,6 +7,10 @@
 1) Added variables to the INFO (".mat") file: _CellNum_ (updated), _CAL_ (calibration data), _df_, _ofs_, _Afs_
 2) Truncated data file (".mat")
 3) Sample rate structure variable (_Hzs_) and individual sample rate variables: _accHz_, _GPSHz_, _gyrHz_, _IHz_, _magHz_, _pHz_, _T1Hz_, _THz_
+4) _calfileloc_ and _cf_ variables with the file path for the calibration file folder
+5) _folder_ variable with file path for the raw tag data file folder
+6) _rootDIR_ variable with the root file path
+7) _ODN_ variable with the original (non-truncated) data start time and date 
 
 **_Tutorial:_** 
  
