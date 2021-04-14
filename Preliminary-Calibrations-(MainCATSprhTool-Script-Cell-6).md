@@ -11,8 +11,8 @@
 6) _tagslipdec_ variable with a decimated version of the tag slip data
 7) _Depth_ variable with a decimated version of the pressure (depth) data
 8) _At_ variable with a calibrated and decimated version of the accelerometer data
-9) _Mt_ variable with a calibrated and decimated version of the magnetometer data
-10) _Gt_ variable with a calibrated and decimated version of the gyroscope data
+9) _Gt_ variable with a calibrated and decimated version of the gyroscope data
+10) _Mt_bench_ variable with a calibrated and decimated version of the magnetometer data
 11) _Temp_ variable with the temperature data from the tag
 12) _Temp1_ variable with additional temperature data from the tag
 13) _Light_ variable with the light sensing data from the tag
