@@ -12,7 +12,8 @@
 6) _ODN_ variable with the original (non-truncated) data start time and date
 7) _calfileloc_ and _cf_ variables with the file path for the calibration file folder
 8) _folder_ variable with file path for the raw tag data file folder
-9) _rootDIR_ variable with the root file path 
+9) _rootDIR_ variable with the root file path
+10) _UTC_ variable with the UTC time offset for the tagging location
 
 **_Tutorial:_** 
  
