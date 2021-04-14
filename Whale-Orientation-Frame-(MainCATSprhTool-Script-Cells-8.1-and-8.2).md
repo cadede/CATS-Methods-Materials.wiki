@@ -4,12 +4,14 @@
 
 **_Outputs:_**
 1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, _slips_, _oldslips_, _W_, _calperiodI_, _Wchange_, _Wchangeend_, _tagprh_, _speedper_
-2) _
-3) _ 
-4) _
-5) _
-6) _
-7) _
+2) _slips_ variable with the newest set of tag slip locations
+3) _oldslips_ variable with a previously determined set of tag slip locations
+4) _W_ variable with an orientation matrix to convert the data from the tag frame to the animal frame
+5) _Wchange_ variable with metadata on changes to the orientation matrix
+6) _Wchangeend_ variable with additional metadata on changes to the orientation matrix
+7) _calperiodI_ variable with the indices of each surfacing/dive period
+8) _tagprh_ variable with matrix changes for each calibration period
+9) _speedper_ variable with calibration periods for speed data
 
 **_Tutorial:_**
 
