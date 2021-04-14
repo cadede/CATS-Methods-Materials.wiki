@@ -10,12 +10,15 @@
 5) _audondec_ variable with a decimated version of the audio data
 6) _tagslipdec_ variable with a decimated version of the tag slip data
 7) _Depth_ variable with a decimated version of the pressure (depth) data
-8) _Temp_ variable with the temperature data from the tag
-9) _Temp1_ variable with additional temperature data from the tag
-10) _Light_ variable with the light sensing data from the tag
-11) _inc_ variable with the inclination factor for the tagging time/date/location
-12) _dec_ variable with the declination factor for the tagging time/date/location
-13) _b_ variable with the total field strength for the tagging time/date/location
+8) _At_ variable with a calibrated and decimated version of the accelerometer data
+9) _Mt_ variable with a calibrated and decimated version of the magnetometer data
+10) _Gt_ variable with a calibrated and decimated version of the gyroscope data
+11) _Temp_ variable with the temperature data from the tag
+12) _Temp1_ variable with additional temperature data from the tag
+13) _Light_ variable with the light sensing data from the tag
+14) _inc_ variable with the inclination factor for the tagging time/date/location
+15) _dec_ variable with the declination factor for the tagging time/date/location
+16) _b_ variable with the total field strength for the tagging time/date/location
 
 **_Tutorial:_** 
 
