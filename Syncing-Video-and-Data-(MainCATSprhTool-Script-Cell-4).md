@@ -20,4 +20,4 @@
 
 **_Tutorial:_** 
 
-This cell will align the time stamps from the videos with the data and set up some variables necessary for subsequent steps in the processing. In order for this cell to work properly, make sure that your "...movietimes.mat" file is present in the folder with the rest of your files. If that is the case, run this cell and move on to the next.
+This cell will align the time stamps from the videos with the data and set up some variables necessary for subsequent steps in the processing. In order for this cell to work properly, make sure that your "...movietimes.mat" file is present in the folder with the rest of your files. If that is the case, run this cell and move on to the [next cell](https://github.com/wgough/CATS-Methods-Materials/wiki/Tag-On-and-Tag-Off-Times-(MainCATSprhTool-Script-Cell-5)).
