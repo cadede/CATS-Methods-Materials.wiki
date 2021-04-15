@@ -9,7 +9,10 @@
 * [Importing CATS Data][ImportCATS]
 * [Raw Video/Audio Processing][VidAudio]
 # Creating PRH File
-* [PRH File Creation][PRHCreation]
+* [Data Import and INFO File Creation][PRH Cell 2]
+* [Truncation][PRH Cell 3]
+* [Syncing Video and Data][PRH Cell 4]
+# PRH Extras
 * [Working with GPS][GPSMethod]
 * [Quicklook][QL]
 # Extras
