@@ -25,4 +25,4 @@ Once you have chosen your boundaries, press enter to lock in your selection. The
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/TagOnOff%204.JPG)
 
-If you are satisfied with your boundaries and text output, move on to the next cell.
+If you are satisfied with your boundaries and text output, move on to the [next cell](https://github.com/wgough/CATS-Methods-Materials/wiki/Preliminary-Calibrations-(MainCATSprhTool-Script-Cell-6)).
