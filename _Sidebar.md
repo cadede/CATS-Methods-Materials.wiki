@@ -17,7 +17,7 @@
 * [In Situ Calibrations][PRH Cell 7]
 * [Whale Orientation Frame][PRH Cell 8]
 * [Calculating Swimming Speed][PRH Cell 10]
-* [Speed Calibrations][PRH Cell 11]
+* [Calibrating Swimming Speed][PRH Cell 11]
 * [Saving PRH File][PRH Cell 12]
 # PRH Extras
 * [Working with GPS][GPSMethod]
