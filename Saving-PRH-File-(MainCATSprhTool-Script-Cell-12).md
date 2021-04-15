@@ -3,10 +3,12 @@
 2) Variable outputs from previous cell
 
 **_Outputs:_**
-1) _INFO_ variable structure with variables: _b_, _inc_, _dec_, _whaleName_, _tagnum_, _notes_, _timedif_, _CAL_, _W_, _tagprh_, _calperiod_, _calperiodI_, _Wchange_, _tagslip_, _TempInternal_, _NoPressure_, _UTC_, _prhcreated_, _creator_, _Hzs_, _aud_
-2) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, _prhfile_, _INFO_
-3) PRH (".mat") file with variables: _Aw_, _At_, _Gw_, _Gt_, _fs_, _pitch_, _roll_, _head_, _p_, _T_, _Light_, _Mt_, _Mw_, _GPS_, _DN_, _speed_, _speedstats_, _JigRMS_, _tagon_, _camon_, _vidDN_, _vidNam_, _vidDurs_, _viddeploy_, _flownoise_, _INFO_
-
+1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, _prhfile_, _INFO_
+2) PRH (".mat") file with variables: _Aw_, _At_, _Gw_, _Gt_, _fs_, _pitch_, _roll_, _head_, _p_, _T_, _Light_, _Mt_, _Mw_, _GPS_, _DN_, _speed_, _speedstats_, _JigRMS_, _tagon_, _camon_, _vidDN_, _vidNam_, _vidDurs_, _viddeploy_, _flownoise_, _INFO_
+3) _Aw_ variable with accelerometer data calibrated and converted into the animal's orientation frame
+4) _Gw_ variable with gyroscope data calibrated and converted into the animal's orientation frame
+5) _Mw_ variable with magnetometer data calibrated and converted into the animal's orientation frame
+6) _INFO_ variable structure with variables: _b_, _inc_, _dec_, _whaleName_, _tagnum_, _notes_, _timedif_, _CAL_, _W_, _tagprh_, _calperiod_, _calperiodI_, _Wchange_, _tagslip_, _TempInternal_, _NoPressure_, _UTC_, _prhcreated_, _creator_, _Hzs_, _aud_
 
 **_Tutorial:_** 
 
