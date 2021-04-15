@@ -25,4 +25,4 @@ Once you have locked in your selection, another graph will appear showing the ne
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/Truncation%202%20Output.jpg)
 
-Check both the graphical and text outputs and make sure that they align with your expectations and haven't truncated anything important from the time period on the whale. Once you are satisfied, move on to the next cell.
+Check both the graphical and text outputs and make sure that they align with your expectations and haven't truncated anything important from the time period on the whale. Once you are satisfied, move on to the [next cell](https://github.com/wgough/CATS-Methods-Materials/wiki/Syncing-Video-and-Data-(MainCATSprhTool-Script-Cell-4)).
