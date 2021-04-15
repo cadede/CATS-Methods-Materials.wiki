@@ -21,4 +21,4 @@ Once you are finished with cell 7a, move on and run cell 7b to calibrate the mag
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/InSituCal%204.jpg)
 
-At this point in the processing, the At and Mt variables have been calibrated. Once you are satisfied with this process, move on to the eighth cell.
+At this point in the processing, the At and Mt variables have been calibrated. Once you are satisfied with this process, move on to the [next cell](https://github.com/wgough/CATS-Methods-Materials/wiki/Whale-Orientation-Frame-(MainCATSprhTool-Script-Cells-8.1-and-8.2)).
