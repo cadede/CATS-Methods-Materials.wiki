@@ -22,7 +22,7 @@
 # PRH Extras
 * [Working with GPS][GPSMethod]
 * [Quicklook][QL]
-# Extras
+# Tag Extras
 * [Spot Tag Setup][SPOT]
 * [Tag Guide][TagGuide]
 
