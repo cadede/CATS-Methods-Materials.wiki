@@ -10,4 +10,4 @@
 
 **_Tutorial:_** 
 
-The calculation of swimming speed is split across two cells. The first calculates the speed from the intensity of the flow noise (hydrophone signal) while the second calculates the speed from the intensity of the tag jiggle (small-scale movements in the accelerometer signal). Run these two cells and then move on to the eleventh cell.
+The calculation of swimming speed is split across two cells. The first calculates the speed from the intensity of the flow noise (hydrophone signal) while the second calculates the speed from the intensity of the tag jiggle (small-scale movements in the accelerometer signal). Run these two cells and then move on to the [next cell](https://github.com/wgough/CATS-Methods-Materials/wiki/Calibrating-Swimming-Speed-(MainCATSprhTool-Script-Cell-11)).
