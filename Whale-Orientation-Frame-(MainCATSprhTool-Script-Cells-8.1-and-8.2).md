@@ -57,4 +57,4 @@ For the pitch and roll, make sure that values average near 0 at the surface. Als
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/SlipOrient%208.jpg)
 
-If you are satisfied with your data, navigate to the command window and lock in your calibrations and move on to the next portion of the prh process.
+If you are satisfied with your data, navigate to the command window and lock in your calibrations and move on to the [next cells](https://github.com/wgough/CATS-Methods-Materials/wiki/Calculating-Swimming-Speed-(MainCATSprhTool-Script-Cells-10a-and-10b)).
