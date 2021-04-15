@@ -34,4 +34,4 @@ Click enter to lock in your selection and a second graph will be created showing
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/InSituCal%202.jpg)
 
-Check to make sure that there are no large spikes within the data or any long periods without data (flat lines). Once you are satisfied, continue to the seventh cell.
+Check to make sure that there are no large spikes within the data or any long periods without data (flat lines). Once you are satisfied, continue to the [next cell](https://github.com/wgough/CATS-Methods-Materials/wiki/In-Situ-Calibrations-(MainCATSprhTool-Script-Cells-7a-and-7b)).
