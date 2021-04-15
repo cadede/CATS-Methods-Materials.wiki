@@ -1,0 +1,13 @@
+**_Imports:_** 
+1) Data file (".mat") created by the "importCATSdata" script with variables: _Adata_, _Atime_, _data_
+2) Variable outputs from previous cell
+
+**_Outputs:_**
+1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, _flownoise_, _AUD_, _Jig_
+2) _AUD_ variable structure with metadata about the audio data
+3) _flownoise_ variable with speed data calculated from flow noise
+4) _Jig_ variable with speed data calculated from tag jiggle
+
+**_Tutorial:_** 
+
+The calculation of swimming speed is split across two cells. The first calculates the speed from the intensity of the flow noise (hydrophone signal) while the second calculates the speed from the intensity of the tag jiggle (small-scale movements in the accelerometer signal). Run these two cells and then move on to the eleventh cell.
