@@ -24,7 +24,16 @@
 [SPOT]: https://github.com/wgough/CATS-Methods-Materials/wiki/SPOT-Tag-Setup
 [ImportCATS]: https://github.com/wgough/CATS-Methods-Materials/wiki/Importing-CATS-Data
 [VidAudio]: https://github.com/wgough/CATS-Methods-Materials/wiki/Raw-Video-And-Audio-Processing
-[PRHCreation]: https://github.com/wgough/CATS-Methods-Materials/wiki/PRH-File-Creation
+[PRH Cell 2]: https://github.com/wgough/CATS-Methods-Materials/wiki/Data-Import-and-INFO-File-Creation-(MainCATSprhTool-Script-Cell-2)
+[PRH Cell 3]: https://github.com/wgough/CATS-Methods-Materials/wiki/Truncation-(MatlabCATSprhTool-Script-Cell-3)
+[PRH Cell 4]: https://github.com/wgough/CATS-Methods-Materials/wiki/Syncing-Video-and-Data-(MainCATSprhTool-Script-Cell-4)
+[PRH Cell 5]: https://github.com/wgough/CATS-Methods-Materials/wiki/Tag-On-and-Tag-Off-Times-(MainCATSprhTool-Script-Cell-5)
+[PRH Cell 6]: https://github.com/wgough/CATS-Methods-Materials/wiki/Preliminary-Calibrations-(MainCATSprhTool-Script-Cell-6)
+[PRH Cell 7]: https://github.com/wgough/CATS-Methods-Materials/wiki/In-Situ-Calibrations-(MainCATSprhTool-Script-Cells-7a-and-7b)
+[PRH Cell 8]: https://github.com/wgough/CATS-Methods-Materials/wiki/Whale-Orientation-Frame-(MainCATSprhTool-Script-Cells-8.1-and-8.2)
+[PRH Cell 10]: https://github.com/wgough/CATS-Methods-Materials/wiki/Calculating-Swimming-Speed-(MainCATSprhTool-Script-Cells-10a-and-10b)
+[PRH Cell 11]: https://github.com/wgough/CATS-Methods-Materials/wiki/Calibrating-Swimming-Speed-(MainCATSprhTool-Script-Cell-11)
+[PRH Cell 12]: https://github.com/wgough/CATS-Methods-Materials/wiki/Saving-PRH-File-(MainCATSprhTool-Script-Cell-12)
 [GPSMethod]: https://github.com/wgough/CATS-Methods-Materials/wiki/Working-with-GPS
 [QL]: https://github.com/wgough/CATS-Methods-Materials/wiki/Quicklook
 [TagGuide]: https://github.com/wgough/CATS-Methods-Materials/wiki/Tag-Guide
