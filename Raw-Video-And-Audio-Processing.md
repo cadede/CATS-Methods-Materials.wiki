@@ -1,6 +1,6 @@
 _**Preparing Audio**_
 
-Depending on the type of the camera used in the tag, there is a possibility that the camera will occasionally skip individual frames or change the frame rate of the video. If this occurs, it can become difficult to accurately line up the videos with the audio taken directly from the hydrophone. A mismatch of even 1-2 seconds over a video can be extremely difficult to fix since there is no reliable way to check which frames have been lost or when the frame rate has been changed. The following steps will use ffmpeg to convert the videos to .wav files with more stable audio so that we can perform the initial processing steps with perfectly aligned video and audio. Before you perform this process, we recommend that you watch each of the videos from your deployment and determine when the tag falls off of the animal. Any videos beyond this point should be moved into a separate folder within "raw" named "off whale" or something similar.
+Various camera versions have had a variety of idiosyncrasies regarding variable frame rates, skipped frames and time offsets. If any of these errors occur, it can become difficult to accurately line up the videos with the data, as well as with the audio that is written on the video data. Newer CATS tags deal with this issue by having a completely separate audio stream from the videos, but here we present solutions if this is not the case. The following steps will use a third party software called ffmpeg to convert the videos to .wav files with more stable audio so that we can perform the initial processing steps with video and audio aligned. Before you perform this process, we recommend that you watch each of the videos from your deployment and determine when the tag falls off of the animal. Any videos beyond this point should be moved into a separate folder within "raw" named "off whale" or something similar so that they are not included in the processing steps below.
 
 Download ffmpeg by following this [link](https://ffmpeg.org/) and clicking the green "Download" button, then navigate over the blue button with the windows logo and click the link below named "Windows builds from gyan.dev" (see figure below).
 
@@ -18,7 +18,7 @@ In this new window, click on the "Path" variable in the lower box ("System varia
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/ffmpeg%204.JPG)
 
-In the "Edit enironmental variable" window, click to add a "New" path, then copy the filepath for your ffmpeg "bin" folder and click the "OK" button in the window and again to exit out of the "Environmental Variables" window (see figure below).
+In the "Edit environmental variable" window, click to add a "New" path, then copy the filepath for your ffmpeg "bin" folder and click the "OK" button in the window and again to exit out of the "Environmental Variables" window (see figure below).
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/ffmpeg%205.JPG)
 
