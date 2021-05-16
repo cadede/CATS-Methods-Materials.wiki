@@ -24,16 +24,16 @@ Here we will give some general information about the tag.
 * The “Module time (UTC)” must be set using the “set” button. Before you do this, set the time on your laptop using time.gov or some other source. It might take a few clicks of the “set” button to make the module time as accurate as possible. If you are within 1 second of your computer time, that is great.
 
 This section will give a brief overview of each sensor as well as a general configuration.
-* Accelerometer: The frequency (Hz) should be set to 400. This will sample at 400 times per second. This is important for the “tag jiggle” speed method during the PRH processing.
-* Gyroscope: This frequency (Hz) should be set to 50. During PRH processing, this will be decimated down to 10Hz, but for initial data collection it is good to get more.
-* Magnetometer: Same as the gyroscope. Set the frequency (Hz) to 50.
+* Accelerometer: We recommend setting this to 400 Hz for baleen whales. There is a small trade off between sampling frequency and battery use, but the benefits of high sample rate are: 1) more accurate speed from tag jiggle (needs > 50 Hz and generally above 200 Hz is sufficient) and 2) allows for the potential detection of baleen whales vocalizations.  
+* Gyroscope: Since the accelerometer is high, we recommend this be set to 50, but for most analytical purposes 10 Hz or so is sufficient.
+* Magnetometer: Same rationale as gyroscope
 * Temperature (imu): The frequency (Hz) should be set to 10.
 * GPS: The frequency (Hz) should be set to 10.
-* Pitot: The frequency (Hz) should be set to “off”.
-* Temperature type K: The frequency (Hz) should be set to “off”.
+* Pitot: Most CATS tags do not have this feature yet, so the sensor should be turned "off".
+* Temperature type K: Most CATS tags do not have this feature yet, so the sensor should be turned "off".
 * Depth (100bar): The frequency (Hz) should be set to 10. This must be on in order to accurately determine the depth trace of the whale. In addition, any depth triggers for the camera require that the tag is measuring depth.
 * Light intensity: The frequency (Hz) should be set to 10. This must be on if you are trying to use a light trigger for the camera. It’s best to always leave it on either way.
-* Speed: The frequency (Hz) should be set to “off”. This speed method is not very accurate. Also, the speed of the animal is determined more accurately during the PRH processing through the “tag jiggle” method, so it is not necessary for the tag to measure it at this stage.
+* Speed: Most CATS tags do not have this feature yet, so the sensor should be turned "off".
 
 The following screenshots will show aspects of the camera configuration menus that might be useful to a general user. To access the camera configuration, click the “Cam Config.” Button in the bottom right-hand side of the UI screen.
 
@@ -42,7 +42,7 @@ The following screenshots will show aspects of the camera configuration menus th
 The "General" tab (pictured above) allows for manipulation of camera recording parameters. Here we present some general details about this process. 
 * Setting any time to 0 seconds is equal to no limit.
 * Min. Recording time after Sensor Trigger: This will depend on the necessities and goals of the fieldwork. If the goal is to capture long sequences of video, it’s good to set the minimum length of each video to be slightly longer (here set to 900 seconds, or 15 minutes).
-* Max. Recording time after Sensor Trigger: This will set the maximum length of each video. Setting the maximum length to 1800 seconds (or 30 minutes) will make processing the videos easier and keep file sizes down.
+* Max. Recording time after Sensor Trigger: This will set the maximum length of each video. Setting the maximum length to 1800 seconds (or 30 minutes) will make processing the videos easier and keep file sizes down. For 4k tags, max video length desired will likely be closer to 10 minutes.
 * Rec. Time after Log. Trigger: This should be set to 0 seconds / no limit.
 * Forced Pause after Recording: This is the amount of time that the camera must remain off before starting a new video. We typically keep this set at 10 seconds.
 * Max allowable recording duration: This sets the maximum amount of video that can be recorded during a deployment. If the fieldwork is focused on inertial sensing data and not video, the max allowable recording duration can be set low. Alternatively, if the goal is to record large quantities of video, this value can be set very high or at 0 seconds / no limit.
@@ -54,7 +54,7 @@ The "General" tab (pictured above) allows for manipulation of camera recording p
 The "Trigger" tab (pictured above) allows you to activate/deactivate the camera based on various metrics such as light or depth.
 * Light visibly spectrum: This is the light trigger. The goal of having a light trigger is to decrease the amount of time where the camera is recording at depth or during the night when there is no light to see anything interesting. In the screengrab, we have the “Min. value” set to 5 so that the tag will turn on with essentially any amount of light more than none. The “Max. value” is set to the maximum amount of light that can be sensed by the camera (65535).
 * Light infrared spectrum: This is set to the same as the light trigger.
-* Depth range (m): This is a depth trigger. If you would like the tag to only turn on within a given depth range, you may set it here. We have the minimum depth set to 0 meters, which amounts to no minimum. The maximum is set to 400 meters, which will likely be deep enough to also be lightless.
+* Depth range (m): This is a depth trigger. If you would like the tag to only turn on within a given depth range, you may set it here. We have the minimum depth set to 0 meters, which amounts to no minimum, but often a depth trigger is desired to eliminate recordings on the boat. The maximum is set to 400 meters, which will likely be deep enough to also be lightless.
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%201%20-%20UI%20and%20Setup/CATS%20UI%20Cam%20Setup%20Video%20Setting.JPG)
 
