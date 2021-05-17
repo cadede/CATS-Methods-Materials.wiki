@@ -27,11 +27,11 @@ Once you have locked in your changes and selections on these screens, another gr
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%206%20-%20GPS%20and%20Pseudotrack/GPS%204.jpg)
 
-At this point, the cell will ask you to find and load the "UTC location spreadsheet", a reference ".xls" file that includes the UTC time offset and latitude/longitude positions for multiple global locations (see figure below).
+At this point, the cell will ask you to find and load the "UTC location spreadsheet", a reference ".xls" file that includes the UTC time offset and latitude/longitude positions for multiple global locations (see figure below). This file is in the templates folder, but is not regularly updated, so if it is not accurate for your data or if the file cannot be found, you can also enter the UTC offset manually.
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%206%20-%20GPS%20and%20Pseudotrack/GPS%206.JPG)
 
-Once you have loaded this file and the cell has finished running, continue and run the following cell to save your pseudo-track and related files. This cell will produce a graph of multiple prh variables: depth, pitch, roll, heading, and speed (see figure below).
+Once you have loaded this file and the cell has finished running, continue and run the following cell to save your pseudo-track and related files, including trackplot and netCDF (.nc) file structures. The netCDF creation process produces a graph of multiple prh variables: depth, pitch, roll, heading, and speed (see figure below).
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%206%20-%20GPS%20and%20Pseudotrack/Save%20GPS%201.jpg)
 
