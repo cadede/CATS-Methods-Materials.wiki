@@ -1,6 +1,6 @@
 _**File Structure**_
 
-The following is a suggested file structure that will allow you to make a quicklook file with all of the necessary information. If you are following this structure, the highest level should be a "CATS" folder. Within this, the important folders are "tag_data" (includes any files that are created through the tag data processing steps), "tag_data_raw" (includes the raw, unprocessed deployment data), "location data" (includes locational metadata such as identifying photos or videos of the deployment procedure), "Calibrations" (includes calibration files for each working tag), and the tag guide ".xls" file that will be described in the following section (see figure below).
+The following is a suggested file structure that will allow you to make a quicklook file with all of the necessary information. If you are following this structure, the highest level should be a "CATS" folder. Within this, the important folders are "tag_data" (includes any files that are created through the tag data processing steps), "tag_data_raw" (includes the raw, unprocessed deployment data), "location data" (includes locational metadata such as identifying photos or videos of the deployment procedure), "Calibrations" (includes calibration files for each working tag), and the tag guide ".xls" file ([described here](https://github.com/wgough/CATS-Methods-Materials/wiki/Tag-Guide)).
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%207%20-%20Quicklook%20and%20Tag%20Guide/File%20Struct%201.JPG)
 
