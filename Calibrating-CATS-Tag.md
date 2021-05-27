@@ -13,9 +13,15 @@ It is possible that the order of these values will be different from the images 
 2. Pointing the nose of the tag upwards or downwards, perpendicular to the table, should constitute a change in the x and z axes of the tag, with no change in the y axis (Fig X; Center Images). The x-axis will shift from ~0 to either positive or negative ~10 and the z-axis will shift from either positive or negative ~10 to ~0.
 3. Rolling the tag until one side is in the air will constitute a change in the y and z axes, with no change in the x-axis (Fig X; Right Images). The y-axis will shift from ~0 to either positive or negative ~10 and the z-axis will shift from either positive or negative ~10 to ~0.
 
-Take some time to experiment with these diagnostic motions and get a sense for the axes of the tag. If you would like to see these values in a graphical format, check the “Chart” box near the middle of UI screen next to the yellow graphical icon. This will produce a new window with three graphs showing a running waveform for each axis of the accelerometer, gyroscope, and magnetometer. Once you are confident that you know the axis conventions for your tag, you are ready to move on to the next step in the process.
+Take some time to experiment with these diagnostic motions and get a sense for the axes of the tag. If you would like to see these values in a graphical format, check the “Chart” box near the middle of UI screen next to the yellow graphical icon. This will produce a new window with three graphs showing a running waveform for each axis of the accelerometer, gyroscope, and magnetometer.
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%202%20-%20Calibration/CATS%20UI%20Live%20View%20Chart.JPG)
+
+Once you are sure of your axis conventions, open the "axisconventions" script and add in a tag type and x-y-z axis values for your accelerometer ("axAo"), magnetometer ("axMo"), and gyroscope ("axGo") following the examples currently listed in the script (shown below). Assume that [x y z] is the default convention using the the axis descriptions given earlier (shown for the tag type "Wireless"). If, instead, you find that x values are positive  when the tag is facing downward (center bottom image above), you would likely have an accelerometer axis convention of [-x y z]. If you found that the y values are negative and the x and z values are zero when the tag is sitting flat and horizontal on a surface (top left image above), and also found that the z values are negative and x and y values are zero when the tag is turned with its right side down (top right image above), you would know that the y and z axes are switched and you would likely have an axis convention of [x z y].
+
+Add in Axis Conventions Image
+
+Once you have figured out your axis conventions and added them into the "axisconventions" script, you are ready to move on to the next step and create your calibration dataset.
 
 _**Creating Calibration Data**_
 
