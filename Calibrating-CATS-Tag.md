@@ -29,7 +29,7 @@ Take some time to experiment with these diagnostics and get a sense for the axes
 
 Once you are sure of your axis conventions, open the "axisconventions" script and add in a tag type and x-y-z axis values for your accelerometer ("axAo"), magnetometer ("axMo"), and gyroscope ("axGo") following the examples currently listed in the script (shown below).
 
-Add in Axis Conventions Image
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%202%20-%20Calibration/Axis%20Conventions%20Script.PNG)
 
 Once you are happy with your axis conventions and have added them into the "axisconventions" script, you are ready to move on to the next step and create your calibration dataset.
 
