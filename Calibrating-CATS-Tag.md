@@ -10,11 +10,11 @@ These values correspond to each of the three axes of the tag (x-axis, y-axis, an
 
 For the magnetometer, the three axis will change in relation to magnetic north. When an axis is pointed towards the magnetic north pole (depending on your position on the globe, this point may be aimed downward and "inside" the earth), it will show its maximum (or minimum) value. See the image below for a compilation of these orientations.
 
-Magnetometer Orientation Image Here
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%202%20-%20Calibration/Mag%20Calibration.png)
 
 For the gyroscope, rotational movement of the tag will determine values. Direction of the rotation will determine if the values are positive or negative. A rightward roll from a horizontal resting position should display positive x values, while a leftward roll from the same starting position should display negative x values. Rolling the tag upward along its short axis (camera rolling towards the sky and over backwards) should display positive y values, with a roll downward displaying negative y values. Finally, yawing (spinning) the tag to the left from a horizontal resting position should display negative z values, while yawing the tag to the right should display positive z values. See the image velow for a schematic of these orientations.
 
-Gyroscope Orientation Image Here
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%202%20-%20Calibration/Gyro%20Orientations.png)
 
 It is possible that the order of these values will be different from the images shown above. If this is the case, the axis conventions for your tag may be different from those described above and you will want to check by running a series of quick diagnostic tests. For the accelerometer, some potential diagnostic movements include:
 1. Flipping the tag onto its back and resting it flat on the table (Fig X; Bottom Left Image). This should constitute a change in the z-axis from negative to positive ~10 or vice versa, with no change in either the x or y axes.
