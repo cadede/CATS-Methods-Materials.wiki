@@ -6,7 +6,7 @@ Within the "tag_data_raw" folder, create a folder for each tagging location (e.g
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%207%20-%20Quicklook%20and%20Tag%20Guide/File%20Struct%203%20(Raw%20After%20Import).JPG)
 
-Before running the first cell of the "MainCATSprhTool", you must create an "AudioData" folder within your deployment folder (file path example: _"F:\CATS\tag_data_raw\Alaska\2019\mn190720-55\AudioData"_) and fill this folder with the outputs from ffmpeg (as described in the [Raw Video and Audio Processing](https://github.com/wgough/CATS-Methods-Materials/wiki/Raw-Video-And-Audio-Processing) page of this wiki). The figure below shows an example of your deployment folder after running the first cell of the "MainCATSprhTool", with the AudioData folder present (and filled) and the "-movieTimes.mat" and "-movieTimesTEMP.mat" files created by the script.
+Before running the first cell of the "MainCATSprhTool", you must create an "AudioData" folder within your deployment folder (file path example: _"F:\CATS\tag_data_raw\Alaska\2019\mn190720-55\AudioData"_) and fill this folder with the outputs from ffmpeg ([described here](https://github.com/wgough/CATS-Methods-Materials/wiki/Raw-Video-And-Audio-Processing)). The figure below shows an example of your deployment folder after running the first cell of the "MainCATSprhTool", with the AudioData folder present (and filled) and the "-movieTimes.mat" and "-movieTimesTEMP.mat" files created by the script.
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%207%20-%20Quicklook%20and%20Tag%20Guide/File%20Struct%204%20(Raw%20After%20MovieTimes).JPG)
 
