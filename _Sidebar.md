@@ -2,6 +2,7 @@
 * [Home][Home]
 * [Downloading Toolkit with Github][Github]
 * [Introduction to File Structures][FileStruct]
+* [Tag Guide][TagGuide]
 # Preparing CATS Tags
 * [Set-Up And User Interface][TagAndUI]
 * [Calibrating CATS Tag][Calibration]
@@ -24,7 +25,6 @@
 * [Quicklook][QL]
 # Tag Extras
 * [Spot Tag Setup][SPOT]
-* [Tag Guide][TagGuide]
 
 [Home]: https://github.com/wgough/CATS-Methods-Materials/wiki
 [Github]: https://github.com/wgough/CATS-Methods-Materials/wiki/Downloading-Toolkit-With-Github
