@@ -9,3 +9,5 @@ These processes will be updated and expanded as necessary and should be thought 
 If you are working with a brand new, just-out-of-the-box CATS tag, we suggest that you work through the steps in order starting with the set up of the tag. If you have already set up the tag, calibrated it, and deployed it successfully, you should start with the fourth sheet ("Importing CATS Data") and work along from there.
 
 --Will Gough & Dave Cade
+
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Home%20Page/Home%20Page%20Connections.png)
