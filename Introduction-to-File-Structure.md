@@ -10,6 +10,6 @@ Before running the first cell of the "MainCATSprhTool", you must create an "Audi
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%207%20-%20Quicklook%20and%20Tag%20Guide/File%20Struct%204%20(Raw%20After%20MovieTimes).JPG)
 
-Within the "tag_data" folder, create a folder for each deployment that has the location in the file name, so a potential file path looks like: _"F:\CATS\tag_data\mn190720-55 (SE Alaska)"_. As you work your way through the "MainCATSprhTool", place all created files, including the finished prh file, into this folder (see figure below for an example set of files).
+For your processed data, you will want to create a folder for each deployment within the "tag_data" folder that has the location in the file name, so a potential file path looks like: _"F:\CATS\tag_data\mn190720-55 (SE Alaska)"_. As you work your way through the "MainCATSprhTool", place all created files, including the finished prh file, into this folder (see figure below for an example set of files).
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%207%20-%20Quicklook%20and%20Tag%20Guide/File%20Struct%202.JPG) 
