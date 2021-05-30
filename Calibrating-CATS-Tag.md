@@ -89,4 +89,4 @@ Run cell 4 and it will output a graph of the data as well as a black line corres
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%202%20-%20Calibration/calibrateCATS%20Section%204%20Added%20Spherical%20Cal.jpg)
 
-Once you are happy with your calibrations, run cell 5 to save your calibration into a “.mat” file which will be used during the subsequent processing of deployment data. You may change the name of this “.mat” file by changing the variable “str” near the beginning of the cell from ‘CATS’ to something else.
+Once you are happy with your calibrations, run cell 5 to save your calibration into a “.mat” file which will be used during the subsequent processing of deployment data. You may change the name of this “.mat” file by changing the variable “str” near the beginning of the cell from ‘CATS’ to something else. You will also want to place your calibration ".mat" file correctly within your file structure ([described here](https://github.com/wgough/CATS-Methods-Materials/wiki/Introduction-to-File-Structure))
