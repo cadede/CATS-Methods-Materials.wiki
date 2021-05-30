@@ -6,9 +6,9 @@ Within the "tag_data_raw" folder, create a folder for each tagging location (e.g
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%207%20-%20Quicklook%20and%20Tag%20Guide/File%20Struct%203%20(Raw%20After%20Import).JPG)
 
-Before running the first cell of the "MainCATSprhTool", you must create an "wavfiles" folder within your raw folder (file path example: _"F:\CATS\tag_data_raw\Alaska\2019\mn190720-55\raw\AudioData"_) and fill this folder with the outputs from ffmpeg ([described here](https://github.com/wgough/CATS-Methods-Materials/wiki/Raw-Video-And-Audio-Processing)). The figure below shows an example of your deployment folder after running the first cell of the "MainCATSprhTool", with the "-movieTimes.mat" and "-movieTimesTEMP.mat" files created by the script.
+Before running the first cell of the "MainCATSprhTool", you must create an "wavfiles" folder within your raw folder (file path example: _"F:\CATS\tag_data_raw\Alaska\2019\mn190720-55\raw\wavfiles"_) and fill this folder with the outputs from ffmpeg ([described here](https://github.com/wgough/CATS-Methods-Materials/wiki/Raw-Video-And-Audio-Processing)). The figure below shows an example of the raw data folder with the "wavfiles" folder present and raw downloaded data from the deployment.
 
-![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%207%20-%20Quicklook%20and%20Tag%20Guide/File%20Struct%204%20(Raw%20After%20MovieTimes).JPG)
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%207%20-%20Quicklook%20and%20Tag%20Guide/File%20Struct%205%20(Inside%20Raw%20Folder).JPG)
 
 For your processed data, you will want to create a folder for each deployment within the "tag_data" folder that has the location in the file name, so a potential file path looks like: _"F:\CATS\tag_data\mn190720-55 (SE Alaska)"_. As you work your way through the "MainCATSprhTool", place all created files, including the finished prh file, into this folder (see figure below for an example set of files).
 
