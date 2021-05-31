@@ -10,7 +10,7 @@ Github Desktop ([download for windows here](https://desktop.github.com/)) is a p
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%20Ex%20-%20Working%20with%20Github/Github%20Desktop%201.JPG)
 
-In the new window, click the "URL" option near the top and you will be asked to choose a "URL or username/repository" and a local file path. For the first choice, you can either 1) copy the URL of this repository from the website (under the green "Code" button menu) or 2) enter "wgough/CATS-Methods-Materials" as the username and repository. Next, choose a local file path for your cloned repository. Choose a location that will be easy to find (see figure below). Click the blue "Clone" button. and wait for the data to download to your local computer.
+In the new window, click the "URL" option near the top and you will be asked to choose a "URL or username/repository" and a local file path. For the first choice, you can either 1) copy the URL of this repository from the website (under the green "Code" button menu) or 2) enter "wgough/CATS-Methods-Materials" as the username and repository. Next, choose a local file path for your cloned repository. Choose a location that will be easy to find (see figure below). Click the blue "Clone" button and wait for the data to download to your local computer.
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%20Ex%20-%20Working%20with%20Github/Github%20Desktop%202.JPG)
 
