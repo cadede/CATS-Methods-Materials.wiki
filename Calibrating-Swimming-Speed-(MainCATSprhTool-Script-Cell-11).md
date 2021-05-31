@@ -6,7 +6,7 @@
 1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, _JigRMS_, _speedstats_
 2) Folder with images of each speed plot
 
-**_Variables Created:_**
+**_Important Variables Created:_**
 1) _speed_ variable with multiple streams of speed data
 2) _speedstats_ variable structure with metadata for speed data calculations
 3) _JigRMS_ variable with jiggle data for each axis
