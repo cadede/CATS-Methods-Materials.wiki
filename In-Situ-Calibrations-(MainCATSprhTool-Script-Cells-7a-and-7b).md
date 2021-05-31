@@ -5,7 +5,7 @@
 **_Primary Outputs:_**
 1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, _CAL_
 
-**_Variables Created:_**
+**_Important Variables Created:_**
 1) _Acal_ variable structure with accelerometer calibration metadata
 2) _At_bench_ variable with accelerometer data calibated with the bench calibration 
 3) _At_mag_ variable with accelerometer data calibrated with the spherical calibration
