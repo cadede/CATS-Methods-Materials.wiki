@@ -6,7 +6,7 @@
 **_Primary Outputs:_**
 1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, _camon_, _audon_, _tagslip_, _GPS_, _whaleName_, _tagnum_, _DNorig_, _vidDN_, vidDurs_, _timedif_, _nocam_
 
-**_Variables Created:_**
+**_Important Variables Created:_**
 1) _camon_ variable with data for when the camera is on and off
 2) _audon_ variable with data for when the audio is on and off
 3) _tagslip_ variable with tag slip data positions
