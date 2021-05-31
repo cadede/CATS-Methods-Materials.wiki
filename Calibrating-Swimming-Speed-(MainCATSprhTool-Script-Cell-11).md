@@ -2,12 +2,14 @@
 1) Data file (".mat") created by the "importCATSdata" script with variables: _Adata_, _Atime_, _data_
 2) Variable outputs from previous cell
 
-**_Outputs:_**
+**_Primary Outputs:_**
 1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, _JigRMS_, _speedstats_
 2) Folder with images of each speed plot
-3) _speed_ variable with multiple streams of speed data
-4) _speedstats_ variable structure with metadata for speed data calculations
-5) _JigRMS_ variable with jiggle data for each axis
+
+**_Variables Created:_**
+1) _speed_ variable with multiple streams of speed data
+2) _speedstats_ variable structure with metadata for speed data calculations
+3) _JigRMS_ variable with jiggle data for each axis
 
 **_Tutorial:_** 
 
