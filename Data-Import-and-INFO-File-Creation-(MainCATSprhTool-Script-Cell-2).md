@@ -3,7 +3,7 @@
 2) Metadata "header" file (".xls") created by user
 
 **_Primary Outputs:_**
-1) Metadata "INFO" file (".mat") with variable: _CellNum_
+1) Metadata "INFO" file (".mat")
 
 **_Variables Created:_**
 1) _CellNum_ variable detailing the last cell completed in the PRH creation process
