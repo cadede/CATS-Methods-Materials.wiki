@@ -1,4 +1,4 @@
-**_Imports:_** 
+[previous cell](https://github.com/wgough/CATS-Methods-Materials/wiki/Truncation-(MatlabCATSprhTool-Script-Cell-3))**_Imports:_** 
 1) Data file (".mat") created by the "importCATSdata" script with variables: _Adata_, _Atime_, _data_
 1) Movietimes files (".mat") created by Cell 1 of the "MainCATSprhTool" script
 2) Variable outputs from previous cell
