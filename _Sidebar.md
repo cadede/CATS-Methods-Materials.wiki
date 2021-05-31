@@ -45,7 +45,7 @@
 [PRH Cell 10]: https://github.com/wgough/CATS-Methods-Materials/wiki/Calculating-Swimming-Speed-(MainCATSprhTool-Script-Cells-10a-and-10b)
 [PRH Cell 11]: https://github.com/wgough/CATS-Methods-Materials/wiki/Calibrating-Swimming-Speed-(MainCATSprhTool-Script-Cell-11)
 [PRH Cell 12]: https://github.com/wgough/CATS-Methods-Materials/wiki/Saving-PRH-File-(MainCATSprhTool-Script-Cell-12)
-[GPSMethod]: https://github.com/wgough/CATS-Methods-Materials/wiki/Working-with-GPS
+[GPSMethod]: https://github.com/wgough/CATS-Methods-Materials/wiki/GPS,-pseudotracks,-netCDF-and-trackplot
 [QL]: https://github.com/wgough/CATS-Methods-Materials/wiki/Quicklook
 [TagGuide]: https://github.com/wgough/CATS-Methods-Materials/wiki/Tag-Guide
 [Beacon]: https://github.com/wgough/CATS-Methods-Materials/wiki/Beacon-Setup
