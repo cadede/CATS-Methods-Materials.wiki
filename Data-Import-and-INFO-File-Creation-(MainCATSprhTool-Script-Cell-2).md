@@ -1,14 +1,16 @@
-**_Inputss:_** 
+**_Inputs:_** 
 1) Data file (".mat") created by the "importCATSdata" script with variables: _Adata_, _Atime_, _data_
 2) Metadata "header" file (".xls") created by user
 
-**_Outputs:_**
+**_Primary Outputs:_**
 1) Metadata "INFO" file (".mat") with variable: _CellNum_
-2) _CellNum_ variable detailing the last cell completed in the PRH creation process
-3) _filename_ and _fileloc_ variables with the location of the data file (".mat")
-4) _decfac_ variable with the decimation factor of the data
-5) _headers_ variable with a fully imported version of your "header" file
-6) _tagnum_ variable with the tag number
+
+**_Variables Created:_**
+1) _CellNum_ variable detailing the last cell completed in the PRH creation process
+2) _filename_ and _fileloc_ variables with the location of the data file (".mat")
+3) _decfac_ variable with the decimation factor of the data
+4) _headers_ variable with a fully imported version of your "header" file
+5) _tagnum_ variable with the tag number
 
 **_Tutorial:_** 
  
