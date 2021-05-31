@@ -25,7 +25,7 @@
 * [Quicklook][QL]
 # Tag Extras
 * [Spot Tag Setup][SPOT]
-* [Beacon Tag Setup][Beacon]
+* [Beacon Setup (Coming Soon)][Beacon]
 
 [Home]: https://github.com/wgough/CATS-Methods-Materials/wiki
 [Github]: https://github.com/wgough/CATS-Methods-Materials/wiki/Downloading-Toolkit-With-Github
