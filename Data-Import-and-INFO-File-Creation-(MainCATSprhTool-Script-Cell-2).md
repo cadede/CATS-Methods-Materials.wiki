@@ -1,5 +1,5 @@
 **_Inputs:_** 
-1) Data file (".mat") created by the "importCATSdata" script with variables: _Adata_, _Atime_, _data_
+1) Data file (".mat") created by the "[importCATSdata](https://github.com/wgough/CATS-Methods-Materials/wiki/Importing-CATS-Data)" script with variables: _Adata_, _Atime_, _data_
 2) Metadata "header" file (".xls") created by user
 
 **_Primary Outputs:_**
