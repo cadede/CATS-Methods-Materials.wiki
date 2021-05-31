@@ -2,11 +2,13 @@
 1) Data file (".mat") created by the "importCATSdata" script with variables: _Adata_, _Atime_, _data_
 2) Variable outputs from previous cell
 
-**_Outputs:_**
+**_Primary Outputs:_**
 1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, _flownoise_, _AUD_, _Jig_
-2) _AUD_ variable structure with metadata about the audio data
-3) _flownoise_ variable with speed data calculated from flow noise
-4) _Jig_ variable with speed data calculated from tag jiggle
+
+**_Variables Created:_**
+1) _AUD_ variable structure with metadata about the audio data
+2) _flownoise_ variable with speed data calculated from flow noise
+3) _Jig_ variable with speed data calculated from tag jiggle
 
 **_Tutorial:_** 
 
