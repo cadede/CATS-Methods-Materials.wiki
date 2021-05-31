@@ -25,6 +25,7 @@
 * [Quicklook][QL]
 # Tag Extras
 * [Spot Tag Setup][SPOT]
+* [Beacon Tag Setup][Beacon]
 
 [Home]: https://github.com/wgough/CATS-Methods-Materials/wiki
 [Github]: https://github.com/wgough/CATS-Methods-Materials/wiki/Downloading-Toolkit-With-Github
@@ -47,3 +48,4 @@
 [GPSMethod]: https://github.com/wgough/CATS-Methods-Materials/wiki/Working-with-GPS
 [QL]: https://github.com/wgough/CATS-Methods-Materials/wiki/Quicklook
 [TagGuide]: https://github.com/wgough/CATS-Methods-Materials/wiki/Tag-Guide
+[Beacon]: https://github.com/wgough/CATS-Methods-Materials/wiki/Beacon-Setup
