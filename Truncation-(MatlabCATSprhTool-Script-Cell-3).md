@@ -1,7 +1,7 @@
 **_Imports:_** 
 1) Data file (".mat") created by the "importCATSdata" script with variables: _Adata_, _Atime_, _data_
 2) Calibration file (".mat") created in by the "calibateCATS" script
-3) Variable outputs from previous cell
+3) Variable outputs from [previous cell](https://github.com/wgough/CATS-Methods-Materials/wiki/Data-Import-and-INFO-File-Creation-(MainCATSprhTool-Script-Cell-2))
 
 **_Primary Outputs:_**
 1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, _CAL_, _df_, _ofs_, _Afs_
