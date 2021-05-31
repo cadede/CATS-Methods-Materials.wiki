@@ -2,16 +2,18 @@
 1) Data file (".mat") created by the "importCATSdata" script with variables: _Adata_, _Atime_, _data_
 2) Variable outputs from previous cell
 
-**_Outputs:_**
+**_Primary Outputs:_**
 1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, _slips_, _oldslips_, _W_, _calperiodI_, _Wchange_, _Wchangeend_, _tagprh_, _speedper_
-2) _slips_ variable with the newest set of tag slip locations
-3) _oldslips_ variable with a previously determined set of tag slip locations
-4) _W_ variable with an orientation matrix to convert the data from the tag frame to the animal frame
-5) _Wchange_ variable with metadata on changes to the orientation matrix
-6) _Wchangeend_ variable with additional metadata on changes to the orientation matrix
-7) _calperiodI_ variable with the indices of each surfacing/dive period
-8) _tagprh_ variable with matrix changes for each calibration period
-9) _speedper_ variable with calibration periods for speed data
+
+**_Variables Created:_**
+1) _slips_ variable with the newest set of tag slip locations
+2) _oldslips_ variable with a previously determined set of tag slip locations
+3) _W_ variable with an orientation matrix to convert the data from the tag frame to the animal frame
+4) _Wchange_ variable with metadata on changes to the orientation matrix
+5) _Wchangeend_ variable with additional metadata on changes to the orientation matrix
+6) _calperiodI_ variable with the indices of each surfacing/dive period
+7) _tagprh_ variable with matrix changes for each calibration period
+8) _speedper_ variable with calibration periods for speed data
 
 **_Tutorial:_**
 
