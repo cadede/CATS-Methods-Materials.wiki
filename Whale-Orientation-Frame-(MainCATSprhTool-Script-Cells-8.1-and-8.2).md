@@ -5,7 +5,7 @@
 **_Primary Outputs:_**
 1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, _slips_, _oldslips_, _W_, _calperiodI_, _Wchange_, _Wchangeend_, _tagprh_, _speedper_
 
-**_Variables Created:_**
+**_Important Variables Created:_**
 1) _slips_ variable with the newest set of tag slip locations
 2) _oldslips_ variable with a previously determined set of tag slip locations
 3) _W_ variable with an orientation matrix to convert the data from the tag frame to the animal frame
