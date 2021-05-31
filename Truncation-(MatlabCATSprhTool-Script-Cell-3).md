@@ -3,17 +3,19 @@
 2) Calibration file (".mat") created in by the "calibateCATS" script
 3) Variable outputs from previous cell
 
-**_Outputs:_**
+**_Primary Outputs:_**
 1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, _CAL_, _df_, _ofs_, _Afs_
 2) Truncated data file (".mat")
-3) _CAL_ variable with calibration information from the provided calibration file (".mat").
-4) _df_, _ofs_, and _Afs_ variables with sample rates for the truncated, original, and accelerometer data
-5) _Hzs_ variable with sample rate metadata and individual sample rate variables: _accHz_, _GPSHz_, _gyrHz_, _IHz_, _magHz_, _pHz_, _T1Hz_, _THz_
-6) _ODN_ variable with the original (non-truncated) data start time and date
-7) _calfileloc_ and _cf_ variables with the file path for the calibration file folder
-8) _folder_ variable with file path for the raw tag data file folder
-9) _rootDIR_ variable with the root file path
-10) _UTC_ variable with the UTC time offset for the tagging location
+
+**_Variables Created:_**
+1) _CAL_ variable with calibration information from the provided calibration file (".mat").
+2) _df_, _ofs_, and _Afs_ variables with sample rates for the truncated, original, and accelerometer data
+3) _Hzs_ variable with sample rate metadata and individual sample rate variables: _accHz_, _GPSHz_, _gyrHz_, _IHz_, _magHz_, _pHz_, _T1Hz_, _THz_
+4) _ODN_ variable with the original (non-truncated) data start time and date
+5) _calfileloc_ and _cf_ variables with the file path for the calibration file folder
+6) _folder_ variable with file path for the raw tag data file folder
+7) _rootDIR_ variable with the root file path
+8) _UTC_ variable with the UTC time offset for the tagging location
 
 **_Tutorial:_** 
  
