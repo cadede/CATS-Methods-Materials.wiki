@@ -2,23 +2,25 @@
 1) Data file (".mat") created by the "importCATSdata" script with variables: _Adata_, _Atime_, _data_
 2) Variable outputs from previous cell
 
-**_Outputs:_**
+**_Primary Outputs:_**
 1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, _DN_, _fs_, _ofs_, _CAL_, _camondec_, _tagondec_, _audondec_, _tagslipdec_, _Temp_, _Light_, _inc_, _dec_, _b_
-2) _DN_ variable with timestamps for the truncated data
-3) _camondec_ variable with a decimated version of the camera data
-4) _tagondec_ variable with a decimated version of the tag on/off data
-5) _audondec_ variable with a decimated version of the audio data
-6) _tagslipdec_ variable with a decimated version of the tag slip data
-7) _Depth_ variable with a decimated version of the pressure (depth) data
-8) _At_ variable with a calibrated and decimated version of the accelerometer data
-9) _Gt_ variable with a calibrated and decimated version of the gyroscope data
-10) _Mt_bench_ variable with a calibrated and decimated version of the magnetometer data
-11) _Temp_ variable with the temperature data from the tag
-12) _Temp1_ variable with additional temperature data from the tag
-13) _Light_ variable with the light sensing data from the tag
-14) _inc_ variable with the inclination factor for the tagging time/date/location
-15) _dec_ variable with the declination factor for the tagging time/date/location
-16) _b_ variable with the total field strength for the tagging time/date/location
+
+**_Variables Created:_**
+1) _DN_ variable with timestamps for the truncated data
+2) _camondec_ variable with a decimated version of the camera data
+3) _tagondec_ variable with a decimated version of the tag on/off data
+4) _audondec_ variable with a decimated version of the audio data
+5) _tagslipdec_ variable with a decimated version of the tag slip data
+6) _Depth_ variable with a decimated version of the pressure (depth) data
+7) _At_ variable with a calibrated and decimated version of the accelerometer data
+8) _Gt_ variable with a calibrated and decimated version of the gyroscope data
+9) _Mt_bench_ variable with a calibrated and decimated version of the magnetometer data
+10) _Temp_ variable with the temperature data from the tag
+11) _Temp1_ variable with additional temperature data from the tag
+12) _Light_ variable with the light sensing data from the tag
+13) _inc_ variable with the inclination factor for the tagging time/date/location
+14) _dec_ variable with the declination factor for the tagging time/date/location
+15) _b_ variable with the total field strength for the tagging time/date/location
 
 **_Tutorial:_** 
 
