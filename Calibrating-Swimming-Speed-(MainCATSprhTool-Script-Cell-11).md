@@ -1,6 +1,6 @@
 **_Imports:_** 
 1) Data file (".mat") created by the "importCATSdata" script with variables: _Adata_, _Atime_, _data_
-2) Variable outputs from previous cell
+2) Variable outputs from [previous cell](https://github.com/wgough/CATS-Methods-Materials/wiki/Calculating-Swimming-Speed-(MainCATSprhTool-Script-Cells-10a-and-10b))
 
 **_Primary Outputs:_**
 1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, _JigRMS_, _speedstats_
