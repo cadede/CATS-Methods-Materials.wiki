@@ -5,7 +5,7 @@
 **_Primary Outputs:_**
 1) Metadata "INFO" file (".mat")
 
-**_Variables Created:_**
+**_Important Variables Created:_**
 1) _CellNum_ variable detailing the last cell completed in the PRH creation process
 2) _filename_ and _fileloc_ variables with the location of the data file (".mat")
 3) _decfac_ variable with the decimation factor of the data
