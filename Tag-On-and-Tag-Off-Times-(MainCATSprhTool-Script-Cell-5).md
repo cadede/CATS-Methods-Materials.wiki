@@ -2,10 +2,12 @@
 1) Data file (".mat") created by the "importCATSdata" script with variables: _Adata_, _Atime_, _data_
 2) Variable outputs from previous cell
 
-**_Outputs:_**
+**_Primary Outputs:_**
 1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, _tagon_, _nopress_
-3) _tagon_ variable with data for when the tag was attached to the animal
-4) _nopress_ variable that determines if there is pressure (depth) data in the dataset
+
+**_Important Variables Created:_**
+1) _tagon_ variable with data for when the tag was attached to the animal
+2) _nopress_ variable that determines if there is pressure (depth) data in the dataset
 
 **_Tutorial:_** 
 
