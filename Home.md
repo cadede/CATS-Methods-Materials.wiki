@@ -6,7 +6,7 @@ This wiki is designed to give users an understanding of the processes required t
 
 These processes will be updated and expanded as necessary and should be thought of as a living document that works for a stereotypical tag deployment that does not contain any major data or structural issues (though some of these may be common enough that they are automatically accounted for). If you find any errors in these documents or find any segments to be particularly confusing, I welcome your feedback (wgough@stanford.edu).
 
-If you are working with a brand new, just-out-of-the-box CATS tag, we suggest that you work through the steps in order starting with the set up of the tag. If you have already set up the tag, calibrated it, and deployed it successfully, you should start with the fourth sheet ("Importing CATS Data") and work along from there.
+If you are working with a brand new, just-out-of-the-box CATS tag, we suggest that you work through the steps in order starting with the set up of the tag. If you have already set up the tag, calibrated it, and deployed it successfully, you should start with the initial processing steps ("Importing CATS Data") and work along from there.
 
 --Will Gough & Dave Cade
 
