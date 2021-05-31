@@ -5,7 +5,7 @@
 **_Primary Outputs:_**
 1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, _DN_, _fs_, _ofs_, _CAL_, _camondec_, _tagondec_, _audondec_, _tagslipdec_, _Temp_, _Light_, _inc_, _dec_, _b_
 
-**_Variables Created:_**
+**_Important Variables Created:_**
 1) _DN_ variable with timestamps for the truncated data
 2) _camondec_ variable with a decimated version of the camera data
 3) _tagondec_ variable with a decimated version of the tag on/off data
