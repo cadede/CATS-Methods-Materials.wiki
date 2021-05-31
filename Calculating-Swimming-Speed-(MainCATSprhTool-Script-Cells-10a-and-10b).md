@@ -5,7 +5,7 @@
 **_Primary Outputs:_**
 1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, _flownoise_, _AUD_, _Jig_
 
-**_Variables Created:_**
+**_Important Variables Created:_**
 1) _AUD_ variable structure with metadata about the audio data
 2) _flownoise_ variable with speed data calculated from flow noise
 3) _Jig_ variable with speed data calculated from tag jiggle
