@@ -1,6 +1,6 @@
 **_Imports:_** 
 1) Data file (".mat") created by the "importCATSdata" script with variables: _Adata_, _Atime_, _data_
-2) Variable outputs from previous cell
+2) Variable outputs from [previous cell](https://github.com/wgough/CATS-Methods-Materials/wiki/In-Situ-Calibrations-(MainCATSprhTool-Script-Cells-7a-and-7b))
 
 **_Primary Outputs:_**
 1) Added/adjusted and saved variables to the INFO (".mat") file: _CellNum_, _slips_, _oldslips_, _W_, _calperiodI_, _Wchange_, _Wchangeend_, _tagprh_, _speedper_
