@@ -1,3 +1,5 @@
+_**Raw Data**_
+
 Downloading data from a CATS tag should result in a number of ".csv" files (the number will depend on the length of your deployment and how you chose to split the data- we recommend splitting the file into files less than 250 MB), a ".txt" file that contains metadata about the data and deployment, a ".ubx" file that is related to the gps sensors on the tag, a ".bin" file, and potentially a ".cfg" file. If they are not grouped automatically during the download, these files should be placed together in a single folder (we recommend calling this folder "raw" to differentiate the data downloaded from the tag from future, processed data. Scripts are set up to look for raw data in this "raw" folder).
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%203%20-%20Importing%20Data/Raw%20Files.JPG)
