@@ -34,7 +34,7 @@ When you open Matlab for the first time, there will be a series of moveable wind
 
 4) The "Workspace" window to the right of the screen displays any variables that have been created from the scripts that have been run.
 
-1[](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%20Ex%202%20-%20Working%20with%20Matlab/Workspace%20Window.JPG)
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%20Ex%202%20-%20Working%20with%20Matlab/Workspace%20Window.JPG)
 
 5) The GUI along the top of the screen has an array of buttons for different purposes including: setting your file path (described above), opening/saving files (Under the Home or Editor tabs), running a script or cell (in the Run grouping of the Editor tab). In order to make the Editor, Publish, and View tabs appear, you may have to click somwhere on the text portion of the main script window. For the purposes of these data processing steps (especially within the "MainCATSprhTool" script) we recommend that you use the "Run Section" button to run the steps cell-by-cell, as opposed to the "Run" button which will try to run the entire script all at once. If you are encountering errors and would like to step through the code or stop at specific lines, you can use "Breakpoints" function list under the Editor tab or simply click on the small horizontal line next to a line of code to set up a breakpoint. This will cause the code to stop once it reaches that line, leaving everything (all variables created and altered up to that point) intact and allowing you to troubleshoot.
 
