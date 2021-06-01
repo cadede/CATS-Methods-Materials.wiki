@@ -2,15 +2,15 @@ _**Setting Up Matlab Path**_
 
 In order to properly use the CATSMatlabTools in Matlab, you will need to set up your path to find it on your local computer. To do this, open Matlab and click on the "Set Path" button in the Environment grouping within the Home tab (see figure below).
 
-Set Path Button Image
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%20Ex%202%20-%20Working%20with%20Matlab/Set%20Path%20Button.JPG)
 
 In the pop-up menu, you will see a list of all of the file paths that Matlab will search through on your computer while running scripts (see figure below). 
 
-Set Path 1 Image
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%20Ex%202%20-%20Working%20with%20Matlab/Setting%20Path%201.JPG)
 
 Click the "Add with Subfolders" button and navigate to your "CATS-Methods-Materials" folder (or whatever you have called your CATS toolkit folder) and select it. This should now populate the "MATLAB search path:" box with all of the folders and subfolders within your selected CATS toolkit folder (See figure below). Quickly scroll through and ensure that this is the case. If so, you are ready to "Save" your new paths.
 
-Set Path 2 Image
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%20Ex%202%20-%20Working%20with%20Matlab/Setting%20Path%202.JPG)
 
 _Note:_ If you are getting an error - either at this stage or in any of the other processing scripts - that mentions an "**Undefined function or variable...**", this suggests that you have not set up your Matlab environment/path correctly. Make sure that you have added _all_ of your CATS toolkit files and folders to the path by using the "Add with Subfolders" option at the highest level of your toolkit folder structure. To set up your folder structure automatically when you start Matlab, you could create or edit a "startup.m" file that is in the default Matlab directory on your local computer. This file should contain a line pointing to the CATS toolkit folder, e.g.: “addpath(genpath(‘C:\Users\Dave\Documents\GitHub\CATS-Methods-Materials\CATSMatlabTools’));”.
 
@@ -26,4 +26,4 @@ When you open Matlab for the first time, there will be a series of moveable wind
 4) The "Workspace" window to the right of the screen displays any variables that have been created from the scripts that have been run.
 5) The GUI along the top of the screen has an array of buttons for different purposes including: setting your file path (described above), opening/saving files (Under the Home or Editor tabs), running a script or cell (in the Run grouping of the Editor tab). In order to make the Editor, Publish, and View tabs appear, you may have to click somwhere on the text portion of the main script window. For the purposes of these data processing steps (especially within the "MainCATSprhTool" script) we recommend that you use the "Run Section" button to run the steps cell-by-cell, as opposed to the "Run" button which will try to run the entire script all at once. If you are encountering errors and would like to step through the code or stop at specific lines, you can use "Breakpoints" function list under the Editor tab or simply click on the small horizontal line next to a line of code to set up a breakpoint. This will cause the code to stop once it reaches that line, leaving everything (all variables created and altered up to that point) intact and allowing you to troubleshoot.
 
-Matlab Window Photo
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%20Ex%202%20-%20Working%20with%20Matlab/Matlab%20Windows.JPG)
