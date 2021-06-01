@@ -1,6 +1,6 @@
 _**Setting Up Matlab Path**_
 
-In order to properly use the CATSMatlabTools in Matlab, you will need to set up your path to find it on your local computer. To do this, open Matlab and click on the "Set Path" button in the "Environment" grouping within the "Home" tab (see figure below).
+In order to properly use the CATSMatlabTools in Matlab, you will need to set up your path to find it on your local computer. To do this, open Matlab and click on the "Set Path" button in the Environment grouping within the Home tab (see figure below).
 
 Set Path Button Image
 
@@ -16,12 +16,14 @@ _Note:_ If you are getting an error - either at this stage or in any of the othe
 
 _**A Few Matlab Tips**_
 
-This will not be an exhaustive set of instructions for matlab use, but rather a few tips to get you started if you have never used the program. If you would like a more in-depth tutorial, please see the [onboarding](https://www.mathworks.com/learn/tutorials/matlab-onramp.html) tutorial on the MathWorks website.
+This will not be an exhaustive set of instructions for matlab use, but rather a few tips to get you started if you have never used the program. If you would like a more in-depth tutorial, please see the [Onramp](https://www.mathworks.com/learn/tutorials/matlab-onramp.html) tutorial on the MathWorks website.
 
 When you open Matlab for the first time, there will be a series of moveable windows set up around the screen. Here we give brief descriptions of each window, as well as a diagram of each window below.
 
-1) The GUI along the top of the screen has an array of buttons for different purposes including: setting your file path (described above), opening/saving files, . As we have shown above, you can set your path
-2) To the left of the screen you will see the "Current Folder" window, which displays the current file directory that you are working from. To check that you have set-up your path correctly, make sure that the folder (and all subfolders) pertaining to your CATS toolkit are blackened, rather than grayed out. 
-3) In the center of the screen is the main script window displaying the currently script (multiple scripts can be open at the same time, with tabs near the top of the window). The yellowed area is the current cell that will be run if you decide to use the "Run Section" function (described below). If there is an asterisk next to the script name (in the tab near the top of the window), you have unsaved changes to the script that should be saved before running. If you try to run a script in an unsaved state, the script may try to run the previously saved version instead and give you errors or inaccurate/confusing results.
-4) The "Command Window" at the bottom of the screen is the place where you can give Matlab specific commands, such as "run importCATSdata;", which will run the "importCATSdata" script from start to finish. This window is also the place where any relevant results or specific display commands from the script will be output for you to view.
-5) The "Workspace" window to the right of the screen displays any variables that have been created from the scripts that have been run.
+1) To the left of the screen you will see the "Current Folder" window, which displays the current file directory that you are working from. To check that you have set-up your path correctly, make sure that the folder (and all subfolders) pertaining to your CATS toolkit are blackened, rather than grayed out. 
+2) In the center of the screen is the main script window displaying the currently script (multiple scripts can be open at the same time, with tabs near the top of the window). The yellowed area is the current cell that will be run if you decide to use the "Run Section" function (described below). If there is an asterisk next to the script name (in the tab near the top of the window), you have unsaved changes to the script that should be saved before running. If you try to run a script in an unsaved state, the script may try to run the previously saved version instead and give you errors or inaccurate/confusing results.
+3) The "Command Window" at the bottom of the screen is the place where you can give Matlab specific commands, such as "run importCATSdata;", which will run the "importCATSdata" script from start to finish. This window is also the place where any relevant results or specific display commands from the script will be output for you to view.
+4) The "Workspace" window to the right of the screen displays any variables that have been created from the scripts that have been run.
+5) The GUI along the top of the screen has an array of buttons for different purposes including: setting your file path (described above), opening/saving files (Under the Home or Editor tabs), running a script or cell (in the Run grouping of the Editor tab). In order to make the Editor, Publish, and View tabs appear, you may have to click somwhere on the text portion of the main script window. For the purposes of these data processing steps (especially within the "MainCATSprhTool" script) we recommend that you use the "Run Section" button to run the steps cell-by-cell, as opposed to the "Run" button which will try to run the entire script all at once. If you are encountering errors and would like to step through the code or stop at specific lines, you can use "Breakpoints" function list under the Editor tab or simply click on the small horizontal line next to a line of code to set up a breakpoint. This will cause the code to stop once it reaches that line, leaving everything (all variables created and altered up to that point) intact and allowing you to troubleshoot.
+
+Matlab Window Photo
