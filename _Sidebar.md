@@ -1,6 +1,7 @@
 # General Introductions
 * [Home][Home]
 * [Downloading Toolkit with Github][Github]
+* [Working With Matlab][Matlab]
 * [Introduction to File Structures][FileStruct]
 * [Tag Guide][TagGuide]
 # Preparing CATS Tags
@@ -29,6 +30,7 @@
 
 [Home]: https://github.com/wgough/CATS-Methods-Materials/wiki
 [Github]: https://github.com/wgough/CATS-Methods-Materials/wiki/Downloading-Toolkit-With-Github
+[Matlab]: https://github.com/wgough/CATS-Methods-Materials/wiki/Working-With-Matlab
 [FileStruct]: https://github.com/wgough/CATS-Methods-Materials/wiki/Introduction-to-File-Structure
 [TagAndUI]: https://github.com/wgough/CATS-Methods-Materials/wiki/Setting-Up-Tag-and-User-Interface
 [Calibration]: https://github.com/wgough/CATS-Methods-Materials/wiki/Calibrating-CATS-Tag
