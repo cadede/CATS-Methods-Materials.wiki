@@ -30,7 +30,7 @@ This cell is the first time that the calibrated and decimated data variables for
 
 _Note:_ If the following warning appears: _"wrldmagm.m" is not present or is throwing an error, input declination (deg), inclination (deg below horizon) and magnetic field strength (nanoTeslas)_, you will have to navigate to the website [linked](https://www.ngdc.noaa.gov/geomag/calculators/magcalc.shtml#igrfwmm) in the following line of code to manually choose your declination, inclination, and magnetic field strength based on your global position.
 
-*ADD IN SCREENGRAB OF NOAA WEBSITE*
+![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/New%20Version/Cell%206%20Input%201%20(NOAA%20Website).JPG)
 
 Click enter to lock in your selection and a second graph will be created showing the magnetometer ("Mt bench cal"), accelerometer ("At bench cal"), and depth ("Temp bench cal") data. The field strength of the magnetometer should be the same at all times, so a good magnetometer calibration should have a consistent and relatively flat black line (overall field strength). For the accelerometer, we want the black line to remain near 1 whenever there are no specific acceleration spikes occuring. In the figure below, we can see that the magnetometer calibration is poor, but the accelerometer calibration is good. These will both be improved in the subsequent processing steps using more robust _in situ_ calibrations.
 
