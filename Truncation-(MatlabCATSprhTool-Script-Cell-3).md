@@ -23,7 +23,7 @@ This cell will truncate the data in order to lower the file size and remove unne
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/Truncation%201.jpg)
 
-Once you have locked in your selection, another graph will appear showing the new, truncated depth trace (shown below) and the command window will display the new "data start" and "data end" dates/times. You will also be asked to provide the calibration file for the tag being used. This will create a _CAL_ variable structure in the INFO file that will be important for later processing steps.
+Once you have locked in your selection, another graph will appear showing the new, truncated depth trace (shown below) and the command window will display the new "data start" and "data end" dates/times. If the calibration files are not on your Matlab path, you may be asked to provide the calibration file for the tag being used. If the calibration files are on your Matlab path, the script will pull in your calibration file automatically. In either case, a _CAL_ variable structure will be created in the INFO file that will be important for later processing steps.
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%205%20-%20PRH%20Creation/Truncation%202%20Output.jpg)
 
