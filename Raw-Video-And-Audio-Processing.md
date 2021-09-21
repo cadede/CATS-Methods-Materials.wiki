@@ -52,6 +52,6 @@ The cell will display the progress of the analysis as it moves through each vide
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/Movietimes%20Progress.JPG)
 
-Once you have fixed any inaccurate segments and each video has run completely, the cell will output a graph showing the times for each of the videos in the deployment (see image below). Check that each video increases in time (both within and between videos) and that there are no innacurate segments left. If you are happy with this result, you are ready to move on to the PRH creation process (starting in cell 2 of the "MainCATSprhTool" script).
+Once you have fixed any inaccurate segments and each video has run completely, the cell will output a graph showing the times for each of the videos in the deployment (see image below). Check that each video increases in time (both within and between videos) and that there are no innacurate segments left. Small innacuracies or skips in time will be shown in the graph as red stars with vertical text describing the location of the skip. If these skips are minor (~0.1 seconds and only occuring in one place in a video) and you are happy with the result, you are ready to move on to the PRH creation process (starting in cell 2 of the "MainCATSprhTool" script).
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/Vid%20Time%20Output%20Updated%202.jpg)
