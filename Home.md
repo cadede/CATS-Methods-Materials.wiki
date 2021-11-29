@@ -1,6 +1,6 @@
 Welcome to the CATS-Methods-Materials wiki!
 
-Note: To cite these tools and for more information, see the accompanying open access manuscript: https://animalbiotelemetry.biomedcentral.com/articles/10.1186/s40317-021-00256-w.  For a video tutorial with step by step use instructions, see: https://www.dropbox.com/s/nfm01l0ixhxn3qx/CATS%20prh%20tools%20tutorial_BLS7.mp4?dl=0
+Note: To cite these tools and for more information, see the accompanying open access manuscript: https://animalbiotelemetry.biomedcentral.com/articles/10.1186/s40317-021-00256-w.  For a video tutorial with step by step instructions, see: https://www.dropbox.com/s/nfm01l0ixhxn3qx/CATS%20prh%20tools%20tutorial_BLS7.mp4?dl=0
 
 **If you are new to Github or Github Desktop, the "Downloading Toolkit With Github" page will help you get started with downloading the data in this repository.**
 
