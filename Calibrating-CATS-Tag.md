@@ -43,19 +43,17 @@ _Note:_ Excess battery draw from the camera tends is not typically a problem wit
 
 We will begin our calibration by turning on the tag, making sure that our record player (or other rotating device) is prepared, and having our "Bench Test Template.xls" file open (shown below). Once the tag is on, you will place it upon the record player in one of the six orientations and let it sit stationary for 30 seconds. These stationary segments are necessary to calibrate the accelerometers, so even if you do not have a gyroscope in your tag, you should perform these steps in their entirety.
 
+At the 30 second mark, turn on the record player to the slow speed setting. At the 1 minute mark, turn the record player to fast speed setting (as shown in CATS Calibration - Gyroscope + Accelerometer). Note the time that you began the stationary placement in column B on the "Bench Test Template.xls" sheet (the cells marked in green under “start” for the correct orientation [Position 1-6]). Once you have added the initial time, the following cells shown automatically enter the subsequent times. If those times are off for whatever reason, feel free to alter them manually.
+
 [![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%202%20-%20Calibration/Youtube%20Lead-in%201.png)](https://www.youtube.com/watch?v=P8KN2s6-y8w)
-
-At the 30 second mark, turn on the record player to the slow speed setting. At the 1 minute mark, turn the record player to fast speed setting (as shown in Accelerometer/ Gyroscope Calibration - Part 2 video). Note the time that you began the stationary placement in column B on the "Bench Test Template.xls" sheet (the cells marked in green under “start” for the correct orientation [Position 1-6]). Once you have added the initial time, the following cells shown automatically enter the subsequent times. If those times are off for whatever reason, feel free to alter them manually.
-
-[![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%202%20-%20Calibration/Youtube%20Lead-in%202.png)](https://www.youtube.com/watch?v=FXtVpYBs4Eo)
 
 Perform this process for each of the six tag orientations, using foam or other materials to hold the tag stationary in the more precarious orientations (see CATS Calibration - Gyroscope + Accelerometer [Part 2]). This process will create data for us to subsequently calibrate both the accelerometers and the gyroscopes.
 
-[![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%202%20-%20Calibration/Youtube%20Lead-in%203.png)](https://www.youtube.com/watch?v=pGI5WuBZVPw)
+[![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%202%20-%20Calibration/Youtube%20Lead-in%202.png)](https://www.youtube.com/watch?v=FXtVpYBs4Eo)
 
 In order to create calibration data for the magnetometers (and the accelerometers), you will have to head outside and away from any major sources of magnetic interference. Be sure not to have your phone in your pocket, either. Once you are outside and safely away from interference, hold the tag at arm’s length and point it toward magnetic north. Depending on where you are on the globe, this point may be below the horizon. Slowly and smoothly rotate the tag along one axis 5-8 times. Perform this action with each of the three axes (x, y, and z) facing towards magnetic north (see Magnetometer Calibration video). You will then want to wait until the time that you set for the camera state to change (from off to on or vice-versa) and then perform all of the rotations again. Enter the approximate times that you performed these rotations (with camera off and on) into the “Bench Test Template.xls” file in the magnetometer section (cells H18-I19).
 
-[![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%202%20-%20Calibration/Youtube%20Lead-in%204.png)](https://www.youtube.com/watch?v=nqJF5UrGdB8&list=PLpWbEMct2n2HI5JwCD7QIV6oHsDSdB_Hr&index=4)
+[![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%202%20-%20Calibration/Youtube%20Lead-in%204.png)](https://www.youtube.com/watch?v=pGI5WuBZVPw)
 
 _Note:_ Accelerometers measure both stationary orientation as well as momentary “specific acceleration” caused by sudden motions. If you are not careful in your calibration, these two types of acceleration may become intertwined and difficult to parse out. This is why you must perform your outdoor rotations as smoothly as possible.
 
