@@ -6,7 +6,7 @@ Within the "tag_data_raw" folder, create a folder for each tagging location (e.g
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%207%20-%20Quicklook%20and%20Tag%20Guide/File%20Struct%203%20(Raw%20After%20Import).JPG)
 
-Before running the first cell of the "MainCATSprhTool", you must create an "wavfiles" folder within your raw folder (file path example: _"F:\CATS\tag_data_raw\Alaska\2019\mn190720-55\raw\wavfiles"_) and fill this folder with the outputs from ffmpeg ([described here](https://github.com/wgough/CATS-Methods-Materials/wiki/Raw-Video-And-Audio-Processing)). The figure below shows an example of the raw data folder with the "wavfiles" folder present and raw downloaded data from the deployment.
+If you are working with an older version CATS tag that outputs audio data as ".raw" files, you must create a "wavfiles" folder within your raw folder (file path example: _"F:\CATS\tag_data_raw\Alaska\2019\mn190720-55\raw\wavfiles"_) and fill this folder with the outputs from ffmpeg ([described here](https://github.com/wgough/CATS-Methods-Materials/wiki/Raw-Video-And-Audio-Processing)) before running the first cell of the "MainCATSprhTool". The figure below shows an example of the raw data folder with the "wavfiles" folder present and raw downloaded data from the deployment. If you are working with a newer CATS tag that outputs your audio as ".wav" files, you may skip this step entirely.
 
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%207%20-%20Quicklook%20and%20Tag%20Guide/File%20Struct%205%20(Inside%20Raw%20Folder).JPG)
 
