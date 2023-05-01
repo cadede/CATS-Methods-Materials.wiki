@@ -1,4 +1,4 @@
-_**Preparing Audio**_
+_**Downloading ffmpeg Software**_
 
 Various camera versions have had a variety of idiosyncrasies regarding variable frame rates, skipped frames and time offsets. If any of these errors occur, it can become difficult to accurately line up the videos with the data, as well as with the audio that is written on the video data. Newer CATS tags deal with this issue by having a completely separate audio stream from the videos, but here we present solutions if this is not the case. The following steps will use a third party software called ffmpeg to convert the videos to .wav files with more stable audio so that we can perform the initial processing steps with video and audio aligned. Before you perform this process, we recommend that you watch each of the videos from your deployment and determine when the tag falls off of the animal. Any videos beyond this point should be moved into a separate folder within "raw" named "off whale" or something similar so that they are not included in the processing steps below.
 
@@ -23,6 +23,8 @@ In the "Edit environmental variable" window, click to add a "New" path, then cop
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%204%20-%20Video%20and%20Audio/ffmpeg%205.JPG)
 
 _Note:_ If you are having trouble downloading ffmpeg, this Youtube [video](https://www.youtube.com/watch?v=r1AtmY-RMyQ) should provide a step-by-step tutorial for the process for downloading and path setting.
+
+_**Preparing Audio**_
 
 Once you have downloaded ffmpeg and properly set up your path, open the command prompt (type command prompt into the Start menu). For the following lines of code, assume that "deploy_filepath" refers to the filepath of the deployment folder. An example of a "deploy_filepath" would be "C:\Users\William Gough\Desktop\mn190720-55". Your first step will be to set the filepath one level deeper to the "raw" folder using the following line of code:
 ```
