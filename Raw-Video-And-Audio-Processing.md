@@ -44,6 +44,26 @@ for %a in (*.mov) DO ffmpeg -i "%a" "wavfiles\%~na.wav"
 ```
 Once you have successfully converted your videos into .wav files, you are prepared to move onto the video processing steps of the "MainCATSprhTool" Matlab script.
 
+_**Converting Files To ".mov"**_
+
+Open the command prompt (type command prompt into the Start menu). For the following lines of code, assume that "deploy_filepath" refers to the filepath of the deployment folder. An example of a "deploy_filepath" would be "C:\Users\William Gough\Desktop\mn190720-55". Your first step will be to set the filepath one level deeper to the "raw" folder using the following line of code:
+```
+cd deploy_filepath\raw
+```
+If you need to reset the filepath, use:
+```
+cd\
+```
+If you need to change the drive, type the letter of the desired drive (e.g. x) followed by a colon:
+```
+x:
+```
+Once you have set the filepath properly, create a folder inside of your "raw" folder called "VidMOV" and then run the following line of code to use ffmpeg and convert all ".h265" video files in the current folder (should be "raw") into ".mov" files. This process will not overwrite or remove your existing video files.
+```
+for %a in (*.h265) DO ffmpeg -i "%a" "VidMOV//%~na.mov"
+```
+Once you have successfully converted your videos into ".mov" files, you are prepared to move onto the video processing steps of the "MainCATSprhTool" Matlab script.
+
 _**Reading Video Time Stamps**_
 
 In order to process videos correctly, we must determine the time stamps associated with each video frame. In order to do this, we will run cell 1 of the "MainCATSprhTool" script. This cell will ask you to provide some or all of the following files: the first video/audio file in the deployment (".raw" files are typically audio and ".mov" files are video, so choose whichever one comes first), one of the auxiliary files downloaded with the data (".bin",".txt", or ".ubx") in order to get the deployment ID, and the last video before the tag fell off the animal. Once these files have been provided, the cell will begin to run and check every video frame individually for a time stamp that is typically visible in the bottom right-hand corner of the screen (see image below).
