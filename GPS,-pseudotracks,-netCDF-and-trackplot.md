@@ -36,3 +36,5 @@ Once you have loaded this file and the cell has finished running, continue and r
 ![](https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Part%206%20-%20GPS%20and%20Pseudotrack/Save%20GPS%201.jpg)
 
 Check this graph for any noticeable errors and, if it looks accurate, move on to the final cell (quicklook file creation).
+
+NOTE: MAKE SURE THAT YOUR LAST POINT IS MOVED TO BE A TIME WHERE THE TAG IS ON THE WHALE
