@@ -25,7 +25,7 @@
 * [Working with GPS][GPSMethod]
 * [Quicklook][QL]
 # Fieldwork Tips
-* [Spot Tag Setup][SPOT]
+* [ARGOS Spot Tag Setup][SPOT]
 * [Beacon Setup (Coming Soon)][Beacon]
 
 [Home]: https://github.com/wgough/CATS-Methods-Materials/wiki
