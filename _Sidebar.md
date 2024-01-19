@@ -24,7 +24,7 @@
 # PRH Extras
 * [Working with GPS][GPSMethod]
 * [Quicklook][QL]
-# Tag Extras
+# Fieldwork Tips
 * [Spot Tag Setup][SPOT]
 * [Beacon Setup (Coming Soon)][Beacon]
 
