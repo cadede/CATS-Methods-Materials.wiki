@@ -26,7 +26,7 @@
 * [Quicklook][QL]
 # Fieldwork Tips
 * [ARGOS SPOT Tag Setup][SPOT]
-* [Sample Equipment List]
+* [Sample Equipment List][Equipment List]
 * [Beacon Setup (Coming Soon)][Beacon]
 
 [Home]: https://github.com/wgough/CATS-Methods-Materials/wiki
@@ -51,4 +51,5 @@
 [GPSMethod]: https://github.com/wgough/CATS-Methods-Materials/wiki/GPS,-pseudotracks,-netCDF-and-trackplot
 [QL]: https://github.com/wgough/CATS-Methods-Materials/wiki/Quicklook
 [TagGuide]: https://github.com/wgough/CATS-Methods-Materials/wiki/Tag-Guide
+[Equipment List]: https://github.com/cadede/CATS-Methods-Materials/wiki/Sample-Equipment-List
 [Beacon]: https://github.com/wgough/CATS-Methods-Materials/wiki/Beacon-Setup
