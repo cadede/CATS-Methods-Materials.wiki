@@ -1,0 +1,1 @@
+Here is where we will include a sample list of equipment necessary for a CATS tagging field expedition.
