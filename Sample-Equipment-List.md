@@ -13,4 +13,5 @@ CATS Tags (D)
 VHF Transmitter (M)
 </h1>
 
-The very-high frequency (VHF) transmitters that we typically package in our CATS tags for deployment are the Advanced Telemetry Systems (ATS) model [F1840B](https://atstrack.com/tracking-products/transmitters/product-transmitters.aspx?serie=F1800).
+The very-high frequency (VHF) transmitters that we typically package in our CATS tags for deployment are the Advanced Telemetry Systems (ATS) model [F1840B](https://atstrack.com/tracking-products/transmitters/product-transmitters.aspx?serie=F1800). These transmitters include their specific VHF frequency written on the side of the device. We typically ask ATS to set the frequency of our transmitters to be between 148-160 MHz to align with our VHF receiver, but this can be changed based on range of your receiver.
+
