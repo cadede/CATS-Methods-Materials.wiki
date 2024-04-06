@@ -13,3 +13,4 @@ CATS Tags (D)
 VHF Transmitter (M)
 </h1>
 
+The very-high frequency (VHF) transmitters that we typically package in our CATS tags for deployment are the Advanced Telemetry Systems (ATS) model [F1840B](https://atstrack.com/tracking-products/transmitters/product-transmitters.aspx?serie=F1800).
