@@ -13,5 +13,10 @@ CATS Tags (D)
 VHF Transmitter (M)
 </h1>
 
-The very-high frequency (VHF) transmitters that we typically package in our CATS tags for deployment are the Advanced Telemetry Systems (ATS) model [F1840B](https://atstrack.com/tracking-products/transmitters/product-transmitters.aspx?serie=F1800). These transmitters include their specific VHF frequency written on the side of the device. We typically ask ATS to set the frequency of our transmitters to be between 148-160 MHz to align with our VHF receiver, but this can be changed based on range of your receiver.
+The very-high frequency (VHF) transmitters that we typically package in our CATS tags for deployment are the Advanced Telemetry Systems (ATS) model [F1840B](https://atstrack.com/tracking-products/transmitters/product-transmitters.aspx?serie=F1800). These transmitters include their specific VHF frequency written on the side of the device. We typically ask ATS to set the frequency of our transmitters between 148-160 MHz to align with our VHF receiver, but this can be changed based on range of your receiver. These transmitters default to an "on" state of consistent pinging, but can be turned off by affixing a magnet to the side of the device (typically shipped with the transmitter from ATS). As transmitters age, their frequency may shift slightly. The amount of time spent in an "on" state must be tracked manually, as there is no indication on the device of its age or status. Older transmitters should be retired after 300-400 hours of use or once the frequency starts to shift significantly.
 
+<h1 align="center">
+R1000 VHF Radio (G)
+</h1>
+
+The R1000 handheld VHF radio was developed by [Communication Specialists](https://www.com-spec.com/index.html) as a receiving platform for VHF transmitters such as the ATS F1840B described above. The [R1000](https://www.telonics.com/products/vhfReceivers/R-1000A.pdf) was discontinued ~5 years ago, with the company switching over to the [R5000](https://www.com-spec.com/RX-150/manual/R-5000_flyer_2021.pdf) receiver. This receiver has also been discontinued in the intervening years, so researchers will have to borrow one of these devices from a collaborating group, or find an alternative receiver that works in the 148-160 Mhz range.
