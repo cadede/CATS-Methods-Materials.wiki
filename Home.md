@@ -6,7 +6,7 @@ Note: To cite these tools and for more information, see the accompanying open ac
 
 This wiki is designed to give users an understanding of the processes required to take raw sensor data from a CATS tag (or similar multi-sensor biologging device) and turn it into a calibrated and workable data packet that can be freely used for subsequent analyses.
 
-There is also a (fast-paced) video tutorial available  [here](https://www.dropbox.com/s/nfm01l0ixhxn3qx/CATS%20prh%20tools%20tutorial_BLS7.mp4?dl=0). (first presented at the International Bio-logging Symposium).
+There is also a (fast-paced) video tutorial available [here](https://www.dropbox.com/s/nfm01l0ixhxn3qx/CATS%20prh%20tools%20tutorial_BLS7.mp4?dl=0). (first presented at the International Bio-logging Symposium).
 
 These processes will be updated and expanded as necessary and should be thought of as a living document that works for a stereotypical tag deployment that does not contain any major data or structural issues (though some of these may be common enough that they are automatically accounted for). If you find any errors in these documents or find any segments to be particularly confusing, I welcome your feedback (wgough@stanford.edu).
 
