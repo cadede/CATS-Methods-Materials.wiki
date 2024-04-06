@@ -7,6 +7,6 @@ This page is meant to give a non-exhaustive overview of the equipment that might
 CATS Tags
 </h1>
 
-<img src="https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Fieldwork%20-%20Equipment%20List/New_CATS_Tags.jpeg" width="400" height="400" align="center">
+<img src="https://github.com/wgough/CATS-Methods-Materials-Photos/blob/master/Photo%20Figures/Fieldwork%20-%20Equipment%20List/New_CATS_Tags.jpeg" width="400" height="400" align="center"> This is a test to see where this text will go in relation to the image
 
 
