@@ -25,7 +25,7 @@
 # PRH Extras
 * [Working with GPS][GPSMethod]
 * [Quicklook][QL]
-* [Creating Videos with Data Overlay] [VideoOverlay]
+* [Creating Videos with Data Overlay][VideoOverlay]
 # Fieldwork Tips
 * [Sample Equipment List][Equipment List]
 * [ARGOS SPOT Tag Setup][SPOT]
