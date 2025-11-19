@@ -1,5 +1,8 @@
 This process will create a video that has data from the PRH synced with the video from the onboard tags. The success of this step is dependent on the hardware (computer/monitor/gpu) that you use. In addition it will need to run for several hours/days straight and your computer won’t be usable during this time. It is recommended that you set aside a computer that is capable of running this step, you tweak the settings in the program to ensure that you get a good video output, and then you run all of the video overlays on that dedicated computer. 
 
+![Figure 6 video](https://github.com/user-attachments/assets/43365dbe-9d71-4519-9c57-523f1b34517a)
+
+
 **Hardware, Software, and Files Needed **
 You will need either two monitors or a very large monitor (~2500 pixels wide). If you use multiple monitors, you have to set the desktop to ‘extended’ and not ‘mirrored’. You will also need to make sure that both monitors are scaled to 100% size (the default in Windows is usually 150%). Make sure that your computer can run for several days without going to sleep or running out of space (you will probably need 1-2TB free). You will need Adobe Media Encoder (or a similar program) to stitch the videos together. You will need the converted and renamed videos (see previous section on Raw Video and Audio Processing), the completed prh, and the movietimes file.
  
