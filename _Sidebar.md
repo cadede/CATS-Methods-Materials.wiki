@@ -25,6 +25,7 @@
 # PRH Extras
 * [Working with GPS][GPSMethod]
 * [Quicklook][QL]
+* [Creating Videos with Data Overlay] [VideoOverlay]
 # Fieldwork Tips
 * [Sample Equipment List][Equipment List]
 * [ARGOS SPOT Tag Setup][SPOT]
@@ -52,6 +53,7 @@
 [PRH Variables]: https://github.com/wgough/CATS-Methods-Materials/wiki/PRH-Variables
 [GPSMethod]: https://github.com/wgough/CATS-Methods-Materials/wiki/GPS,-pseudotracks,-netCDF-and-trackplot
 [QL]: https://github.com/wgough/CATS-Methods-Materials/wiki/Quicklook
+[VideoOverlay]: 
 [TagGuide]: https://github.com/wgough/CATS-Methods-Materials/wiki/Tag-Guide
 [Equipment List]: https://github.com/cadede/CATS-Methods-Materials/wiki/Sample-Equipment-List
 [Beacon]: https://github.com/wgough/CATS-Methods-Materials/wiki/Beacon-Setup
