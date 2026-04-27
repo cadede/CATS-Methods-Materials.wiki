@@ -10,6 +10,7 @@
 # Initial Processing Steps
 * [Importing CATS Data][ImportCATS]
 * [Raw Video/Audio Processing][VidAudio]
+* [Notes on newer tags with separate audio][NewAudio]
 # Creating PRH File
 * [Data Import and INFO File Creation][PRH Cell 2]
 * [Truncation][PRH Cell 3]
@@ -40,6 +41,7 @@
 [SPOT]: https://github.com/wgough/CATS-Methods-Materials/wiki/SPOT-Tag-Setup
 [ImportCATS]: https://github.com/wgough/CATS-Methods-Materials/wiki/Importing-CATS-Data
 [VidAudio]: https://github.com/wgough/CATS-Methods-Materials/wiki/Raw-Video-And-Audio-Processing
+[NewAudio]: https://github.com/cadede/CATS-Methods-Materials/wiki/Notes-on-synching-newer-tags-with-downloadable-audio-files
 [PRH Cell 2]: https://github.com/wgough/CATS-Methods-Materials/wiki/Data-Import-and-INFO-File-Creation-(MainCATSprhTool-Script-Cell-2)
 [PRH Cell 3]: https://github.com/wgough/CATS-Methods-Materials/wiki/Truncation-(MatlabCATSprhTool-Script-Cell-3)
 [PRH Cell 4]: https://github.com/wgough/CATS-Methods-Materials/wiki/Syncing-Video-and-Data-(MainCATSprhTool-Script-Cell-4)
