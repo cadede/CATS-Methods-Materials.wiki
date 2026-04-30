@@ -28,7 +28,7 @@ There are two parts to this. The first part, _synching the audio with the imu da
 
 <img width="2052" height="1183" alt="image" src="https://github.com/user-attachments/assets/e1953d72-9d38-47ca-899c-f6af40dfc424" />
 
-<img width="2057" height="1141" alt="image" src="https://github.com/user-attachments/assets/f1500475-f182-4528-9834-2fa70ef32a5e" />
+![](https://github.com/user-attachments/assets/f1500475-f182-4528-9834-2fa70ef32a5e)
 
 The next part of the synch process has 3 options you can select for "synchstyle" in the top of cell 5:
 
