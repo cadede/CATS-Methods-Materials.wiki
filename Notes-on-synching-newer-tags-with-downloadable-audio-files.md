@@ -24,7 +24,11 @@ After you choose the spots to truncate your data (which, if there are any gaps i
 
 **Synch vid and audio step (MainCATSprhtool step 5)**
 
-There are two parts to this. The first part, _synching the audio with the imu data_, will be offered as long as nocam = false or audioonly = true. A prompt will ask "Synch audio files with data?". Select 1 = yes. _Note: if you need to rerun this cell later, you do not have to resynch the audio since the files are renamed, so can choose "no" at that point._ This synch procedure is set up to use for some place where an impulsive movement will line up the accelerometer and the sound. For many deployments (like suction cup tagging cetaceans), the tag on time is ideal for this and so the prompt will ask you if you want to use the tag on period. The script then reads the audio file and plots the amplitude of 1/3 octave bands. Select the acceleration peak that matches the synch point in the top graph, then select the peak in the audio spectrum int he bottom graph. The bottom graph will slide to align the points. If you are happy with the synch point continue.
+There are two parts to this. The first part, _synching the audio with the imu data_, will be offered as long as nocam = false or audioonly = true. A prompt will ask "Synch audio files with data?". Select 1 = yes. _Note: if you need to rerun this cell later, you do not have to resynch the audio since the files are renamed, so can choose "no" at that point._ This synch procedure is set up to use for some place where an impulsive movement will line up the accelerometer and the sound. For many deployments (like suction cup tagging cetaceans), the tag on time is ideal for this and so the prompt will ask you if you want to use the tag on period. The script then reads the audio file and plots the amplitude of 1/3 octave bands. Select the acceleration peak that matches the synch point in the top graph, then select the peak in the audio spectrum in the bottom graph. The bottom graph will slide to align the points. If you are happy with the synch point continue.
+
+<img width="2052" height="1183" alt="image" src="https://github.com/user-attachments/assets/e1953d72-9d38-47ca-899c-f6af40dfc424" />
+
+<img width="2057" height="1141" alt="image" src="https://github.com/user-attachments/assets/f1500475-f182-4528-9834-2fa70ef32a5e" />
 
 The next part of the synch process has 3 options you can select for "synchstyle" in the top of cell 5:
 
