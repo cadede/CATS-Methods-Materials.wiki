@@ -27,5 +27,11 @@ After you choose the spots to truncate your data (which, if there are any gaps i
 There are two parts to this. The first part, _synching the audio with the imu data_, will be offered as long as nocam = false or audioonly = true. A prompt will ask "Synch audio files with data?". Select 1 = yes. _Note: if you need to rerun this cell later, you do not have to resynch the audio since the files are renamed, so can choose "no" at that point._ This synch procedure is set up to use for some place where an impulsive movement will line up the accelerometer and the sound. For many deployments (like suction cup tagging cetaceans), the tag on time is ideal for this and so the prompt will ask you if you want to use the tag on period. The script then reads the audio file and plots the amplitude of 1/3 octave bands. Select the acceleration peak that matches the synch point in the top graph, then select the peak in the audio spectrum int he bottom graph. The bottom graph will slide to align the points. If you are happy with the synch point continue.
 
 The next part of the synch process has 3 options you can select for "synchstyle" in the top of cell 5:
-"Timestamps" just uses the existing vidDN variables created from the movie files by reading the start time of each movie from the file names. This is the simplest method and assumes the start times are accurate. In some tag types, this is sufficient, but we recommend doing a thorough check to ensure good synchronization.
-"
+
+"timestamps" just uses the existing vidDN variables created from the movie files by reading the start time of each movie from the file names. This is the simplest method and assumes the start times are accurate. In some tag types, this is sufficient, but we recommend doing a thorough check to ensure good synchronization.
+
+"surfacings" is the original camera/data synching method, where the timestamps of several surfacings per video are recorded in the xls header file and these are lined up with peaks in the pressure sensor data.
+
+**NEW RECOMMENDED METHOD:** "audio" uses the audio recorded directly on the movie files and lines it up with the audio from the hydrophone. It cycles through surfacing periods one by one and allows the user to select a peak from the hydrophone and a corresponding peak in the video audio stream. The data are then lined up. You should see the bottom graph synch with the middle graph, and after a couple of surfacings, once you've done enough synch points that the synchroziation doesn't change any more with the addition of a new point, you can move onto the next video. The end result of this is a new vidDN variable that has the new, corrected start times of each video.
+
+
